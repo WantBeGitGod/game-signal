@@ -1,0 +1,39 @@
+{
+  "slug": "traymon-world-taskbar-monster-rpg",
+  "appid": "5045040",
+  "name": "Traymon World: Taskbar Monster RPG",
+  "name_cn": null,
+  "description": "世界上最小的放置类怪物收集 RPG。从蛋里孵出特别的怪物，与世界各地的玩家交易。战斗会自动进行，在组建出最强小队之前，不要停下！",
+  "release_date": "2026-11-25",
+  "genres": [
+    "休闲",
+    "独立",
+    "角色扮演",
+    "免费"
+  ],
+  "tags": [
+    "单人",
+    "Steam 成就",
+    "可以仅用鼠标",
+    "#category_playable_at_your_own_pace",
+    "无需应对快速反应事件",
+    "随时保存",
+    "家庭共享"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Kniv Studio Co., Ltd., OFFtheREAL",
+  "publisher": "Kniv Studio Co., Ltd.",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721",
+  "steam_url": "https://store.steampowered.com/app/5045040",
+  "product_family_identity": "appid:5045040",
+  "product_family_appid": "5045040",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-11-27",
+      "peak": 4533
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-27",
+  "title": "11.27 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 4.08,
+    "fact_summary": "Traymon World: Taskbar Monster RPG 今日观测峰值 4,533，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-25",
+      "current_release_date": "2026-11-25",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-27 17:50:16",
+      "current_peak": 4533,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 4533,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 4.08,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 4.08,
+      "event_adjusted_score": 4.08,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 4.08,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 4.08,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 2,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "免费"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-25",
+      "release_event_age_days": 2,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-27",
+          "peak": 4533
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5045040"
+      }
+    ],
+    "game": {
+      "slug": "traymon-world-taskbar-monster-rpg",
+      "appid": "5045040",
+      "name": "Traymon World: Taskbar Monster RPG",
+      "name_cn": null,
+      "description": "世界上最小的放置类怪物收集 RPG。从蛋里孵出特别的怪物，与世界各地的玩家交易。战斗会自动进行，在组建出最强小队之前，不要停下！",
+      "release_date": "2026-11-25",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "免费"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "可以仅用鼠标",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "随时保存",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Kniv Studio Co., Ltd., OFFtheREAL",
+      "publisher": "Kniv Studio Co., Ltd.",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721",
+      "steam_url": "https://store.steampowered.com/app/5045040",
+      "product_family_identity": "appid:5045040",
+      "product_family_appid": "5045040",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-27",
+          "peak": 4533
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Traymon World》把一支三只怪兽的队伍摆到任务栏边。你去干别的，它们自己探图打怪，回来时再看带了什么蛋和装备。",
+      "reference_frame": "《TBH：Task Bar Hero》玩家熟悉这种节奏，平时余光看着小队跑，真要动手时才停下来换配置。TBH 的配置主要围着职业和掉落装备转。这次你可以从蛋里孵出替补，回来看新怪兽的元素、种族和职责能不能补上三人队里的空缺。",
+      "for_players": "适合白天想在电脑上留支小队，隔一段时间回来看看又收了什么，愿意为了凑一队自己喜欢的怪兽多试几次的人。",
+      "not_for_players": "如果你玩怪兽 RPG 最喜欢每回合亲自选招、看对手出什么再临场反应，这里的主要操作发生在出战前和结算后，等待时间会很长。",
+      "star_reason": "11 月 27 日本作以 4,533 的本地观测峰值首次进入当前观察窗口。前序候选未通过发布资格检查后，本作顺延摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "先挑三只怪兽出发，看看属性和职责能怎么配。让它们自动探索和战斗，打到首领再看这套阵容过不过得去。",
+        "回来检查蛋、装备和资源。孵出新怪兽后试换一个位置，再让队伍跑下一轮。驯兽师熟练度也提供可选效果。",
+        "想另找一只合适的怪兽时，可以到 Steam 社区市场看其他玩家挂出的怪兽、装备或鉴定过的蛋。"
+      ],
+      "content_length": 489
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:20:11+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 2,
+          "inspected_count": 17,
+          "top_views": 31,
+          "search_url": "https://www.youtube.com/results?search_query=Traymon%20World%3A%20Taskbar%20Monster%20RPG",
+          "sources": [
+            {
+              "title": "Traymon World: Taskbar Monster RPG - Official Release Date Trailer",
+              "url": "https://www.youtube.com/watch?v=XjxOOgn5IQ0",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "Traymon World: Taskbar Monster RPG - Out NOW on Steam!",
+              "url": "https://www.youtube.com/watch?v=e7HcJK-h6lg",
+              "published_on": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Traymon%20World%3A%20Taskbar%20Monster%20RPG",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 4.08,
+    "fact_summary": "Traymon World: Taskbar Monster RPG 今日观测峰值 4,533，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-25",
+      "current_release_date": "2026-11-25",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-27 17:50:16",
+      "current_peak": 4533,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 4533,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 4.08,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 4.08,
+      "event_adjusted_score": 4.08,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 4.08,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 4.08,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 2,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "免费"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-25",
+      "release_event_age_days": 2,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-27",
+          "peak": 4533
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5045040"
+      }
+    ],
+    "game": {
+      "slug": "traymon-world-taskbar-monster-rpg",
+      "appid": "5045040",
+      "name": "Traymon World: Taskbar Monster RPG",
+      "name_cn": null,
+      "description": "世界上最小的放置类怪物收集 RPG。从蛋里孵出特别的怪物，与世界各地的玩家交易。战斗会自动进行，在组建出最强小队之前，不要停下！",
+      "release_date": "2026-11-25",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "免费"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "可以仅用鼠标",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "随时保存",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Kniv Studio Co., Ltd., OFFtheREAL",
+      "publisher": "Kniv Studio Co., Ltd.",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721",
+      "steam_url": "https://store.steampowered.com/app/5045040",
+      "product_family_identity": "appid:5045040",
+      "product_family_appid": "5045040",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-27",
+          "peak": 4533
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Traymon World》把一支三只怪兽的队伍摆到任务栏边。你去干别的，它们自己探图打怪，回来时再看带了什么蛋和装备。",
+      "reference_frame": "《TBH：Task Bar Hero》玩家熟悉这种节奏，平时余光看着小队跑，真要动手时才停下来换配置。TBH 的配置主要围着职业和掉落装备转。这次你可以从蛋里孵出替补，回来看新怪兽的元素、种族和职责能不能补上三人队里的空缺。",
+      "for_players": "适合白天想在电脑上留支小队，隔一段时间回来看看又收了什么，愿意为了凑一队自己喜欢的怪兽多试几次的人。",
+      "not_for_players": "如果你玩怪兽 RPG 最喜欢每回合亲自选招、看对手出什么再临场反应，这里的主要操作发生在出战前和结算后，等待时间会很长。",
+      "star_reason": "11 月 27 日本作以 4,533 的本地观测峰值首次进入当前观察窗口。前序候选未通过发布资格检查后，本作顺延摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "先挑三只怪兽出发，看看属性和职责能怎么配。让它们自动探索和战斗，打到首领再看这套阵容过不过得去。",
+        "回来检查蛋、装备和资源。孵出新怪兽后试换一个位置，再让队伍跑下一轮。驯兽师熟练度也提供可选效果。",
+        "想另找一只合适的怪兽时，可以到 Steam 社区市场看其他玩家挂出的怪兽、装备或鉴定过的蛋。"
+      ],
+      "content_length": 489
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:20:11+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 2,
+          "inspected_count": 17,
+          "top_views": 31,
+          "search_url": "https://www.youtube.com/results?search_query=Traymon%20World%3A%20Taskbar%20Monster%20RPG",
+          "sources": [
+            {
+              "title": "Traymon World: Taskbar Monster RPG - Official Release Date Trailer",
+              "url": "https://www.youtube.com/watch?v=XjxOOgn5IQ0",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "Traymon World: Taskbar Monster RPG - Out NOW on Steam!",
+              "url": "https://www.youtube.com/watch?v=e7HcJK-h6lg",
+              "published_on": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Traymon%20World%3A%20Taskbar%20Monster%20RPG",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
