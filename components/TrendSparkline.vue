@@ -65,23 +65,23 @@ function formatNumber(value: number) {
 .trend-readout { display: flex; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 12px; }
 .trend-readout > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; }
 .trend-readout span { font: 12px var(--mono); color: var(--muted); }
-.trend-readout strong { font: 600 22px var(--mono); font-variant-numeric: tabular-nums; }
+.trend-readout strong { font: 600 var(--section) var(--mono); font-variant-numeric: tabular-nums; }
 .trend-readout small { font: 12px var(--sans); }
 .trend-readout .trend-hint { font: 12px var(--sans); text-align: right; }
 .trend-chart { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; }
-.trend-scale { height: 180px; display: flex; flex-direction: column; justify-content: space-between; padding: 5px 0; text-align: right; font: 11px/14px var(--mono); color: var(--muted); }
+.trend-scale { height: 180px; display: flex; flex-direction: column; justify-content: space-between; padding: 5px 0; text-align: right; font: var(--meta)/14px var(--mono); color: var(--muted); }
 .trend-plot { position: relative; min-width: 0; cursor: crosshair; }
 .trend-plot svg { width: 100%; height: 180px; overflow: visible; border: 0; }
 .trend-grid { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .trend-cursor { stroke: currentColor; opacity: 0.3; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
 .trend-dot { position: absolute; width: 9px; height: 9px; border: 2px solid var(--paper-bright, white); background: currentColor; border-radius: 50%; transform: translate(-50%, -50%); pointer-events: none; }
-.trend-dates { display: flex; justify-content: space-between; margin: 5px 0 0 74px; font: 11px var(--mono); color: var(--muted); }
+.trend-dates { display: flex; justify-content: space-between; margin: 5px 0 0 74px; font: var(--meta) var(--mono); color: var(--muted); }
 .trend-scrubber { display: block; width: calc(100% - 74px); margin: 10px 0 0 74px; height: 22px; accent-color: var(--blue); cursor: pointer; }
 .trend-scrubber:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-.trend-empty { font-size: 14px; color: var(--muted); }
+.trend-empty { font-size: var(--body); color: var(--muted); }
 @media (max-width: 600px) {
   .trend-readout { align-items: start; flex-direction: column; gap: 5px; }
-  .trend-readout strong { font-size: 20px; }
+  .trend-readout strong { font-size: var(--section); }
   .trend-readout .trend-hint { text-align: left; }
 }
 </style>

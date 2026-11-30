@@ -1,8 +1,7 @@
 <template>
   <div class="page-shell">
     <header class="page-intro case-intro">
-      <p class="eyebrow">WEEKLY ISSUES</p>
-      <h1>发行人的电子周刊</h1>
+      <h1>游戏周刊</h1>
       <p>把一周的今日之星重新排在一起：先看谁稳定出现，再用两篇完整文章回答它为什么值得继续追。</p>
     </header>
     <div v-if="manifest?.issues.length" class="weekly-shelf">
@@ -16,7 +15,6 @@
       </NuxtLink>
     </div>
     <div v-else class="empty-state">
-      <p class="eyebrow">FIRST WEEKLY IN PROGRESS</p>
       <h2>第一期周刊编辑包正在准备。</h2>
     </div>
   </div>

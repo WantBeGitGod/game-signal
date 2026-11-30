@@ -2,7 +2,7 @@
   <section v-if="status" class="status-strip">
     <div>
       <span>数据状态</span>
-      <strong>{{ status.data_state === "live" ? "LIVE" : "LEGACY PREVIEW" }}</strong>
+      <strong>{{ status.data_state === "live" ? "实时" : "历史预览" }}</strong>
     </div>
     <div>
       <span>最近采集</span>
@@ -10,7 +10,7 @@
     </div>
     <div>
       <span>连续运行</span>
-      <strong>{{ status.continuous_live_days }} DAYS</strong>
+      <strong>{{ status.continuous_live_days }} 天</strong>
     </div>
     <div>
       <span>发布状态</span>

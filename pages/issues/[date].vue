@@ -4,7 +4,6 @@
     <section id="main-signal" class="issue-body">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">TODAY'S STAR</p>
           <h2>今日之星</h2>
         </div>
         <span class="data-note">规则评分 {{ starSignal.score.toFixed(1) }}</span>

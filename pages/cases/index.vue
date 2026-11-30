@@ -1,9 +1,8 @@
 <template>
   <div class="page-shell case-index">
     <header class="page-intro case-intro">
-      <p class="eyebrow">COLLECTION BY GAME</p>
       <h1>游戏档案</h1>
-      <p>每次今日之星和文章发布都会在这里留下一个游戏身份。档案汇总封面、摘星记录与文章入口，但不复制正文。</p>
+      <p>按游戏查阅摘星记录、趋势与相关文章。</p>
     </header>
     <div v-if="archive?.games.length" class="game-archive-index">
       <NuxtLink v-for="entry in archive?.games" :key="entry.game.slug" :to="`/games/${entry.game.slug}`" class="game-archive-card">
@@ -11,7 +10,7 @@
           :src="entry.game.cover_image_url"
           :title="displayGameName(entry.game)"
           :appid="entry.game.appid"
-          label="GAME ARCHIVE"
+
         />
         <div class="game-archive-copy">
           <div class="game-archive-meta">
@@ -28,7 +27,6 @@
       </NuxtLink>
     </div>
     <div v-else class="empty-state">
-      <p class="eyebrow">FIRST ARTICLE IN PROGRESS</p>
       <h2>第一篇文章正在进行来源核验与人工编辑。</h2>
     </div>
   </div>

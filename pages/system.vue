@@ -1,13 +1,11 @@
 <template>
   <div class="page-shell">
     <header class="page-intro">
-      <p class="eyebrow">MAKING SYSTEM</p>
       <h1>今日之星和周刊是怎样被做出来的</h1>
       <p>采集与排序自动运行；AI 帮助准备研究材料；公开判断始终经过来源核验与人工编辑。</p>
     </header>
     <section class="pipeline">
-      <article v-for="(step, index) in steps" :key="step.title">
-        <span>{{ String(index + 1).padStart(2, "0") }}</span>
+      <article v-for="step in steps" :key="step.title">
         <component :is="step.icon" :size="24" />
         <h2>{{ step.title }}</h2>
         <p>{{ step.text }}</p>

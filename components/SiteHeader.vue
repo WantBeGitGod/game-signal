@@ -1,10 +1,7 @@
 <template>
   <header class="site-header">
     <NuxtLink to="/" class="brand" aria-label="Game Signal 首页">
-      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
-        <rect width="44" height="44" rx="12" fill="#5144ce" />
-        <path d="M10 26h6l4-13 5 20 4-13h5" fill="none" stroke="#faf8f2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
-      </svg>
+      <Activity class="brand-mark" :size="25" aria-hidden="true" />
       <span>
         <strong>游戏信号</strong>
         <small>GAME SIGNAL</small>
@@ -27,5 +24,5 @@
 </template>
 
 <script setup lang="ts">
-import { UserRound } from "lucide-vue-next"
+import { Activity, UserRound } from "lucide-vue-next"
 </script>

@@ -1,12 +1,6 @@
 <template>
   <article class="daily-quick-take">
-    <header class="daily-quick-take-head">
-      <div>
-        <p class="eyebrow">1–2 MINUTE GAME FIT</p>
-        <h2>两分钟看懂它适不适合你</h2>
-      </div>
-      <span>{{ brief.content_length }} 字</span>
-    </header>
+    <h2>游戏速读</h2>
 
     <div class="daily-quick-intro" :class="{ 'intro-continued': positioningShown }">
       <p v-if="!positioningShown">{{ brief.positioning }}</p>
@@ -16,8 +10,7 @@
     <section class="daily-loop">
       <p class="daily-quick-label">你会反复做什么</p>
       <ol>
-        <li v-for="(step, index) in brief.core_loop" :key="step">
-          <span>{{ String(index + 1).padStart(2, "0") }}</span>
+        <li v-for="step in brief.core_loop" :key="step">
           <p>{{ step }}</p>
         </li>
       </ol>
@@ -57,22 +50,3 @@ import type { DailyStarQuickTake, Signal } from "~/types/public"
 
 defineProps<{ brief: DailyStarQuickTake; positioningShown?: boolean; selectionNote?: string; selectionContext?: Signal['selection_context'] }>()
 </script>
-
-<style scoped>
-.daily-star-reason .selection-note {
-  margin-top: 0.65rem;
-  font-size: 0.8rem;
-  line-height: 1.6;
-  color: var(--muted, #686868);
-  font-weight: 400;
-}
-
-.selection-detail { margin-top: 0.35rem; font-size: 0.8rem; color: var(--muted, #686868); }
-.selection-detail summary { cursor: pointer; width: fit-content; text-decoration: underline; text-underline-offset: 3px; }
-.selection-detail summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.selection-leader { margin-top: 0.6rem; padding-left: 0.8rem; border-left: 2px solid currentColor; line-height: 1.7; }
-.selection-leader p { margin: 0 0 0.25rem; }
-.selection-leader strong { color: var(--ink, #242424); overflow-wrap: anywhere; }
-.selection-leader span { display: inline-block; margin-left: 0.7rem; white-space: nowrap; }
-.selection-leader a { text-underline-offset: 3px; }
-</style>

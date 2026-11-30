@@ -6,7 +6,6 @@
         <span class="source-credit">IMAGE: STEAM CDN</span>
       </div>
       <div class="game-profile-copy">
-        <p class="eyebrow">SELECTED GAME SIGNAL</p>
         <h1>{{ displayGameName(game) }}</h1>
         <p class="game-description">{{ game.description || "暂无公开简介。" }}</p>
         <div class="tag-row">
@@ -32,7 +31,6 @@
     </header>
     <section class="trend-panel">
       <div>
-        <p class="eyebrow">OBSERVED TREND</p>
         <h2>公开趋势序列</h2>
         <p>图中只展示进入今日之星或周刊时使用的整理后趋势数据。</p>
       </div>

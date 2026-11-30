@@ -1,25 +1,18 @@
-# Frontend design and rollback
+# 前端设计、预览与回退
 
-## Homepage and navigation
+## 当前版面
 
-The September 2026 frontend keeps the content-first layout and adds electric violet and yellow color blocks, outlined cards and small star accents. The dark-green article bridge and minimal footer remain quiet. Daily quick-take body copy is 20px on desktop and 18px on mobile (the introductory paragraph is 22px on desktop). Cover images use their intrinsic proportions, without letterboxing or cropping; image credits sit outside the artwork. The shared visual system applies to daily issues, weekly issues and charts, articles, game archives, teams and informational pages.
+视觉规范见仓库根目录的 [DESIGN.md](../DESIGN.md)。
 
-Homepage order:
+首页先展示今日之星、刊期、游戏原图、定位和三项指标。桌面端左侧进入完整游戏速读，右侧列出近期不同游戏的摘星记录和平台关注样本。手机端先读封面和速读，再依次进入往日之星和平台关注。读者可从速读末尾查看当期数据、来源和 Steam 页面。近期有符合条件的资讯时，首页继续展示资讯，随后为文章、周刊入口与采集状态。
 
-1. Latest published daily star: game name, positioning, artwork and supporting metrics.
-2. Complete two-minute quick take: reference frame, core loop, player fit and selection reason. Positioning is already visible in the cover and is not repeated. If a historical issue lacks a quick take, the page shows the existing description and a clear pending label.
-3. Data/source and Steam links.
-4. Up to three recent distinct games, excluding the homepage star, and a full-width archive action on mobile. AppID is the deduplication key, with slug as a legacy fallback. Historical archive entries are unchanged.
-5. Two recent article previews, the article index and weekly index links.
-6. Collection status and footer.
+资讯按日期分组，保留范围、类别、主题和关键词筛选。时间轴按年份和日期排列，节点详情保留官方依据。文章、往日之星、周刊与游戏档案使用同一套标题、正文和辅助文字层级。宽表在表格区域内横向滚动，长文章保持较窄的阅读宽度。
 
-The home page reads the existing public manifest and quick-take schema. It does not generate or change editorial judgments, scores, historical facts or access controls. Daily issue detail pages retain their data, sources and complete quick take.
+顶部品牌返回首页。主导航包含资讯、时间轴、周刊、往日之星、文章、游戏档案和团队。制作系统、分析方法与作者入口在页脚。
 
-Weekly titles use natural, balanced wrapping instead of punctuation-split blocks. English words and hyphenated names stay intact, punctuation stays with its neighbouring word, and font size follows the title container. The feature layout switches to a single column below 1000px. One or two lines are preferred; exceptionally long titles remain fully visible rather than being clipped.
+## 本次改版的 Git 基线
 
-The daily archive reserves the full copy column for the game title: date above, peak below. Titles use container-based sizing and natural word wrapping. Violet collection headers and uniform neutral archive rows let the artwork lead. The interface limits accent families to violet, yellow and the existing dark-green reading bridge; no alternating row colors or apricot cards. Cover artwork retains its original colors.
-
-The logo returns home. Primary navigation: 周刊, 往日之星, 文章, 游戏档案, 团队. Author, methodology and system links remain available. Existing URLs and legacy article redirects are retained.
+本地标签 `baseline/site-before-de-slop-20261201` 指向改版前的 `72eceef`。本次设计使用 `codex/site-editorial-redesign` 分支。用 `git diff baseline/site-before-de-slop-20261201...codex/site-editorial-redesign` 查看改版内容。合入后如需回退，可对设计提交执行 `git revert <设计提交>`，随后重新生成站点。这会保留同一期间发布的游戏内容。
 
 ## Local review
 
