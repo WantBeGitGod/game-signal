@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T21:34:24",
+  "generated_at": "2026-11-30T22:52:19",
   "games": [
     {
       "game": {
@@ -53,9 +53,11 @@
         "product_family_appid": "1799840",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "queen-s-domain"
+      ],
+      "article_title": "女王魔域-拿到这把剑，整座岛都得再看一遍",
+      "article_published_at": "2026-11-30",
       "star_dates": [
         "2026-11-29",
         "2026-11-28"
@@ -63,7 +65,7 @@
       "member_appids": [
         "1799840"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-11-29"
     },
     {
