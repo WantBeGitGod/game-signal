@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-25",
+  "title": "11.25 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 8.94,
+    "fact_summary": "No Asteroids 今日观测峰值 9,937，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-24",
+      "current_release_date": "2026-11-24",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-25 17:50:21",
+      "current_peak": 9937,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 9937,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 8.94,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 8.94,
+      "event_adjusted_score": 8.94,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 8.94,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 8.94,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-24",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 9937
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5527800"
+      }
+    ],
+    "game": {
+      "slug": "no-asteroids",
+      "appid": "5527800",
+      "name": "No Asteroids",
+      "name_cn": null,
+      "description": "90 天后，一颗小行星将撞上地球。政府招标，来投标的只有一个矿工，自带矿镐。他分文不取，说小行星会自己买单。以第一人称挖掉 500 万立方米，卖掉矿石，给飞船买舰炮，让它们在你挖矿时一起开火。可单人游玩，也支持最多 8 人在线合作。",
+      "release_date": "2026-11-24",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "跨平台多人",
+        "Steam 成就",
+        "完全支持控制器",
+        "视角舒适度",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Unruled Games",
+      "publisher": "Unruled Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1795785016",
+      "steam_url": "https://store.steampowered.com/app/5527800",
+      "product_family_identity": "appid:5527800",
+      "product_family_appid": "5527800",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 9937
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《No Asteroids》把拯救地球做成了一桩采矿生意。离小行星撞地球还有 90 天，你带着自备的镐上工，卖掉挖出来的矿，再拿钱买更快的工具。",
+      "reference_frame": "玩过《Ore Factory Squad》，大概记得第一次把采矿赚的钱花回设备上，下一趟活就好干多了。这里省去了把矿石送进产线、加工交货的那一段。你把矿带回船上直接卖，拿收入给飞船装炮，船会在你下地挖矿时继续削掉岩石。",
+      "for_players": "适合享受从一镐一镐敲，到头顶的炮也在帮忙，最后回头发现整块岩石少了一大截的人。",
+      "not_for_players": "如果你想规划输送线与库存，或者希望每次落地都有不同任务，重复出船、挖矿和清空同一块岩石可能很快就会腻。",
+      "star_reason": "11 月 25 日，本作以 9,937 的本地观测峰值首次进入当前观察窗口，前序候选触及重复曝光限制后顺延摘星。当天缺少可靠评价，口碑倍率按中性计算。",
+      "core_loop": [
+        "每次出船前看余量，落地就抓紧氧气还够的时间挖矿，及时搭着登陆舱带货回去。",
+        "卖掉这趟带回来的矿，决定升级手上的工具，还是先给飞船买一门自己开火的炮。下一趟再看小行星剩余体积掉得有多快。",
+        "最多八人联机时，大家挖的矿进同一个钱包。出发和回船都得看队友齐没齐，没赶上返航的人会丢掉这趟货。"
+      ],
+      "content_length": 474
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:10:18+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 0,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=No%20Asteroids",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 12,
+          "inspected_count": 30,
+          "top_views": 56000,
+          "search_url": "https://search.bilibili.com/all?keyword=No%20Asteroids",
+          "sources": [
+            {
+              "title": "【新游试玩】近期已发售最优增量爽游！内容体量足、挖掘手感佳！支持八人联机，挖掉一整颗小行星！通关后还能继续爽挖！增量自动化挖矿爽游《 No Asteroids 》",
+              "url": "https://www.bilibili.com/video/BV1K317zZEQR/",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "没有小行星 No Asteroids [Demo] 1",
+              "url": "https://www.bilibili.com/video/BV1S712zjEZy/",
+              "published_on": "2026-11-30"
+            },
+            {
+              "title": "儿子BOT8人联机合作《挖掉小行星》+DLSS5画面增强 No Asteroids 优秀太空挖矿题材增量游戏，花样多，飞船装备炮台也能挖矿，可挂机，后期比较爽，",
+              "url": "https://www.bilibili.com/video/BV19T1yzLEW3/",
+              "published_on": "2026-11-30"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 8.94,
+    "fact_summary": "No Asteroids 今日观测峰值 9,937，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-24",
+      "current_release_date": "2026-11-24",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-25 17:50:21",
+      "current_peak": 9937,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 9937,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 8.94,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 8.94,
+      "event_adjusted_score": 8.94,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 8.94,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 8.94,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-24",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 9937
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5527800"
+      }
+    ],
+    "game": {
+      "slug": "no-asteroids",
+      "appid": "5527800",
+      "name": "No Asteroids",
+      "name_cn": null,
+      "description": "90 天后，一颗小行星将撞上地球。政府招标，来投标的只有一个矿工，自带矿镐。他分文不取，说小行星会自己买单。以第一人称挖掉 500 万立方米，卖掉矿石，给飞船买舰炮，让它们在你挖矿时一起开火。可单人游玩，也支持最多 8 人在线合作。",
+      "release_date": "2026-11-24",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "跨平台多人",
+        "Steam 成就",
+        "完全支持控制器",
+        "视角舒适度",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Unruled Games",
+      "publisher": "Unruled Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1795785016",
+      "steam_url": "https://store.steampowered.com/app/5527800",
+      "product_family_identity": "appid:5527800",
+      "product_family_appid": "5527800",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 9937
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《No Asteroids》把拯救地球做成了一桩采矿生意。离小行星撞地球还有 90 天，你带着自备的镐上工，卖掉挖出来的矿，再拿钱买更快的工具。",
+      "reference_frame": "玩过《Ore Factory Squad》，大概记得第一次把采矿赚的钱花回设备上，下一趟活就好干多了。这里省去了把矿石送进产线、加工交货的那一段。你把矿带回船上直接卖，拿收入给飞船装炮，船会在你下地挖矿时继续削掉岩石。",
+      "for_players": "适合享受从一镐一镐敲，到头顶的炮也在帮忙，最后回头发现整块岩石少了一大截的人。",
+      "not_for_players": "如果你想规划输送线与库存，或者希望每次落地都有不同任务，重复出船、挖矿和清空同一块岩石可能很快就会腻。",
+      "star_reason": "11 月 25 日，本作以 9,937 的本地观测峰值首次进入当前观察窗口，前序候选触及重复曝光限制后顺延摘星。当天缺少可靠评价，口碑倍率按中性计算。",
+      "core_loop": [
+        "每次出船前看余量，落地就抓紧氧气还够的时间挖矿，及时搭着登陆舱带货回去。",
+        "卖掉这趟带回来的矿，决定升级手上的工具，还是先给飞船买一门自己开火的炮。下一趟再看小行星剩余体积掉得有多快。",
+        "最多八人联机时，大家挖的矿进同一个钱包。出发和回船都得看队友齐没齐，没赶上返航的人会丢掉这趟货。"
+      ],
+      "content_length": 474
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:10:18+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 0,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=No%20Asteroids",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 12,
+          "inspected_count": 30,
+          "top_views": 56000,
+          "search_url": "https://search.bilibili.com/all?keyword=No%20Asteroids",
+          "sources": [
+            {
+              "title": "【新游试玩】近期已发售最优增量爽游！内容体量足、挖掘手感佳！支持八人联机，挖掉一整颗小行星！通关后还能继续爽挖！增量自动化挖矿爽游《 No Asteroids 》",
+              "url": "https://www.bilibili.com/video/BV1K317zZEQR/",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "没有小行星 No Asteroids [Demo] 1",
+              "url": "https://www.bilibili.com/video/BV1S712zjEZy/",
+              "published_on": "2026-11-30"
+            },
+            {
+              "title": "儿子BOT8人联机合作《挖掉小行星》+DLSS5画面增强 No Asteroids 优秀太空挖矿题材增量游戏，花样多，飞船装备炮台也能挖矿，可挂机，后期比较爽，",
+              "url": "https://www.bilibili.com/video/BV19T1yzLEW3/",
+              "published_on": "2026-11-30"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
