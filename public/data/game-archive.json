@@ -1,7 +1,38 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T21:29:40",
+  "generated_at": "2026-11-30T21:34:24",
   "games": [
+    {
+      "game": {
+        "slug": "shred-a-billion",
+        "appid": "5472080",
+        "name": "SHRED A BILLION",
+        "name_cn": null,
+        "description": "SHRED A BILLION是一款关于钱山的第一人称增量游戏！徒手抓钞票，用水桶舀钱，不断升级，把十亿美元统统喂进碎钞机。只剩9亿9999万9999张钞票了！",
+        "genres": [
+          "休闲",
+          "独立",
+          "模拟"
+        ],
+        "developer": "ImSoTiredStudio",
+        "publisher": "LightTriadGames",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795992769",
+        "product_family_identity": "appid:5472080",
+        "product_family_appid": "5472080",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-11-30"
+      ],
+      "member_appids": [
+        "5472080"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-11-30"
+    },
     {
       "game": {
         "slug": "queen-s-domain",

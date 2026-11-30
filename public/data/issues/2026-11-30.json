@@ -1,0 +1,601 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-30",
+  "title": "11.30 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 4.51,
+    "fact_summary": "SHRED A BILLION 今日观测峰值 5,009，未超过过往最高峰值 5,303，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-24",
+      "current_release_date": "2026-11-24",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-30 17:50:15",
+      "current_peak": 5009,
+      "previous_peak": 5303,
+      "previous_record_peak": 5303,
+      "growth_rate": -0.0554,
+      "record_growth_rate": -0.0554,
+      "scoring_peak": 5009,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 4.51,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.045,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.045,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 4.51,
+      "event_adjusted_score": 4.51,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 4.51,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 4.51,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 6,
+      "steam_release_age_days": 6,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-24",
+      "release_event_age_days": 6,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 3077
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3785
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3705
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 4776
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 5303
+        },
+        {
+          "date": "2026-11-30",
+          "peak": 5009
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5472080"
+      }
+    ],
+    "game": {
+      "slug": "shred-a-billion",
+      "appid": "5472080",
+      "name": "SHRED A BILLION",
+      "name_cn": null,
+      "description": "SHRED A BILLION是一款关于钱山的第一人称增量游戏！徒手抓钞票，用水桶舀钱，不断升级，把十亿美元统统喂进碎钞机。只剩9亿9999万9999张钞票了！",
+      "release_date": "2026-11-24",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "完全支持控制器",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "随时保存",
+        "立体声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "ImSoTiredStudio",
+      "publisher": "LightTriadGames",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795992769",
+      "steam_url": "https://store.steampowered.com/app/5472080",
+      "product_family_identity": "appid:5472080",
+      "product_family_appid": "5472080",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 3077
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3785
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3705
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 4776
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 5303
+        },
+        {
+          "date": "2026-11-30",
+          "peak": 5009
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《SHRED A BILLION》是个第一人称增量游戏。你进了一座被钞票埋满的金库，工作是把钱搬到碎纸机里。从一张一张捡起，直到把金库清空。",
+      "reference_frame": "《幻兽帕鲁》里，把采集和运输交给帕鲁之后，你就能腾手做别的。这里让无人机接手挖钱和搬运，同时保留玩家用铲子或吸尘器自己下场的机会。要照看的东西也收得很集中，眼前只有一座金库和越堆越快的碎纸机进料。",
+      "for_players": "适合喜欢看杂物消失、设备越换越省力的人。数钱和数进度是两回事，最直观的是回头看见脚下多清出了一层。",
+      "not_for_players": "如果你希望解谜、跑图或战斗经常换一套玩法，从拾取到搬运再到碎纸的反复循环可能很快就会失去新鲜感。",
+      "star_reason": "11 月 30 日本地观测峰值为 5,009，与此前的 5,303 接近。前序候选未通过发布资格检查，本作顺延首次摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "起初只能用手捡钱，攒够就换桶、铲子和吸尘器。每换一次工具，都能直观看到原本几趟才搬完的纸堆，多久就见底了。",
+        "把钞票倒进碎纸机，用收益在工具、碎纸机和无人机之间挑升级。机器吃得够快时，就试着多派一台无人机去搬。",
+        "往金库更深处清，那里有面额更大的钞票。最多四人可以一起清同一座金库，进度共用，谁买下一件升级可以商量。"
+      ],
+      "content_length": 489
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:33:33+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 13,
+          "inspected_count": 20,
+          "top_views": 87685,
+          "search_url": "https://www.youtube.com/results?search_query=SHRED%20A%20BILLION",
+          "sources": [
+            {
+              "title": "Shred Money To MAKE Money! Shred A Billion",
+              "url": "https://www.youtube.com/watch?v=IszO-bzyvTY",
+              "published_on": "2026-11-27"
+            },
+            {
+              "title": "I Played 100% of SHRED A BILLION 💸",
+              "url": "https://www.youtube.com/watch?v=SpYRzls-g_A",
+              "published_on": "2026-11-25"
+            },
+            {
+              "title": "Fall Asleep While I 100% Shred A Billion Dollars",
+              "url": "https://www.youtube.com/watch?v=uCqtTSL-Vlg",
+              "published_on": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 10,
+          "inspected_count": 30,
+          "top_views": 12000,
+          "search_url": "https://search.bilibili.com/all?keyword=SHRED%20A%20BILLION",
+          "sources": [
+            {
+              "title": "碎钱增量。别加了，真碎不完了！《 Shred a Billion 》钱多到让人绝望，我从解压玩到了破防",
+              "url": "https://www.bilibili.com/video/BV16uy2zZEXE/",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "【销毁十亿美金】4K 单手单人 最高画质 全流程 SHRED A BILLION",
+              "url": "https://www.bilibili.com/video/BV1SqyUz7Ekh/",
+              "published_on": "2026-11-27"
+            },
+            {
+              "title": "【 Shred a Billion 】暴风吸入钞票",
+              "url": "https://www.bilibili.com/video/BV1fx1LzzE9N/",
+              "published_on": "2026-11-29"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.18,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 4.51,
+    "fact_summary": "SHRED A BILLION 今日观测峰值 5,009，未超过过往最高峰值 5,303，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-24",
+      "current_release_date": "2026-11-24",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-30 17:50:15",
+      "current_peak": 5009,
+      "previous_peak": 5303,
+      "previous_record_peak": 5303,
+      "growth_rate": -0.0554,
+      "record_growth_rate": -0.0554,
+      "scoring_peak": 5009,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 4.51,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.045,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.045,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 4.51,
+      "event_adjusted_score": 4.51,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 4.51,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 4.51,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 6,
+      "steam_release_age_days": 6,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-24",
+      "release_event_age_days": 6,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 3077
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3785
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3705
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 4776
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 5303
+        },
+        {
+          "date": "2026-11-30",
+          "peak": 5009
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5472080"
+      }
+    ],
+    "game": {
+      "slug": "shred-a-billion",
+      "appid": "5472080",
+      "name": "SHRED A BILLION",
+      "name_cn": null,
+      "description": "SHRED A BILLION是一款关于钱山的第一人称增量游戏！徒手抓钞票，用水桶舀钱，不断升级，把十亿美元统统喂进碎钞机。只剩9亿9999万9999张钞票了！",
+      "release_date": "2026-11-24",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "完全支持控制器",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "随时保存",
+        "立体声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "ImSoTiredStudio",
+      "publisher": "LightTriadGames",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795992769",
+      "steam_url": "https://store.steampowered.com/app/5472080",
+      "product_family_identity": "appid:5472080",
+      "product_family_appid": "5472080",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-25",
+          "peak": 3077
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3785
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3705
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 4776
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 5303
+        },
+        {
+          "date": "2026-11-30",
+          "peak": 5009
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《SHRED A BILLION》是个第一人称增量游戏。你进了一座被钞票埋满的金库，工作是把钱搬到碎纸机里。从一张一张捡起，直到把金库清空。",
+      "reference_frame": "《幻兽帕鲁》里，把采集和运输交给帕鲁之后，你就能腾手做别的。这里让无人机接手挖钱和搬运，同时保留玩家用铲子或吸尘器自己下场的机会。要照看的东西也收得很集中，眼前只有一座金库和越堆越快的碎纸机进料。",
+      "for_players": "适合喜欢看杂物消失、设备越换越省力的人。数钱和数进度是两回事，最直观的是回头看见脚下多清出了一层。",
+      "not_for_players": "如果你希望解谜、跑图或战斗经常换一套玩法，从拾取到搬运再到碎纸的反复循环可能很快就会失去新鲜感。",
+      "star_reason": "11 月 30 日本地观测峰值为 5,009，与此前的 5,303 接近。前序候选未通过发布资格检查，本作顺延首次摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "起初只能用手捡钱，攒够就换桶、铲子和吸尘器。每换一次工具，都能直观看到原本几趟才搬完的纸堆，多久就见底了。",
+        "把钞票倒进碎纸机，用收益在工具、碎纸机和无人机之间挑升级。机器吃得够快时，就试着多派一台无人机去搬。",
+        "往金库更深处清，那里有面额更大的钞票。最多四人可以一起清同一座金库，进度共用，谁买下一件升级可以商量。"
+      ],
+      "content_length": 489
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:33:33+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 13,
+          "inspected_count": 20,
+          "top_views": 87685,
+          "search_url": "https://www.youtube.com/results?search_query=SHRED%20A%20BILLION",
+          "sources": [
+            {
+              "title": "Shred Money To MAKE Money! Shred A Billion",
+              "url": "https://www.youtube.com/watch?v=IszO-bzyvTY",
+              "published_on": "2026-11-27"
+            },
+            {
+              "title": "I Played 100% of SHRED A BILLION 💸",
+              "url": "https://www.youtube.com/watch?v=SpYRzls-g_A",
+              "published_on": "2026-11-25"
+            },
+            {
+              "title": "Fall Asleep While I 100% Shred A Billion Dollars",
+              "url": "https://www.youtube.com/watch?v=uCqtTSL-Vlg",
+              "published_on": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 10,
+          "inspected_count": 30,
+          "top_views": 12000,
+          "search_url": "https://search.bilibili.com/all?keyword=SHRED%20A%20BILLION",
+          "sources": [
+            {
+              "title": "碎钱增量。别加了，真碎不完了！《 Shred a Billion 》钱多到让人绝望，我从解压玩到了破防",
+              "url": "https://www.bilibili.com/video/BV16uy2zZEXE/",
+              "published_on": "2026-11-26"
+            },
+            {
+              "title": "【销毁十亿美金】4K 单手单人 最高画质 全流程 SHRED A BILLION",
+              "url": "https://www.bilibili.com/video/BV1SqyUz7Ekh/",
+              "published_on": "2026-11-27"
+            },
+            {
+              "title": "【 Shred a Billion 】暴风吸入钞票",
+              "url": "https://www.bilibili.com/video/BV1fx1LzzE9N/",
+              "published_on": "2026-11-29"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.18,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
