@@ -1,0 +1,881 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-29",
+  "title": "11.29 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.01,
+    "fact_summary": "Queen's Domain 今日观测峰值 6,555，未超过过往最高峰值 8,359，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-10-30",
+      "current_release_date": "2026-10-30",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-29 18:52:23",
+      "current_peak": 6555,
+      "previous_peak": 8359,
+      "previous_record_peak": 8359,
+      "growth_rate": -0.2158,
+      "record_growth_rate": -0.2158,
+      "scoring_peak": 6555,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 5.9,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.1118,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1118,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 5.9,
+      "event_adjusted_score": 5.9,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 5.9,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 5.01,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 29,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 30,
+      "steam_release_age_days": 30,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-10-30",
+      "release_event_age_days": 30,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-10-31",
+          "peak": 3504
+        },
+        {
+          "date": "2026-11-01",
+          "peak": 3988
+        },
+        {
+          "date": "2026-11-02",
+          "peak": 6732
+        },
+        {
+          "date": "2026-11-03",
+          "peak": 6676
+        },
+        {
+          "date": "2026-11-04",
+          "peak": 7181
+        },
+        {
+          "date": "2026-11-05",
+          "peak": 7967
+        },
+        {
+          "date": "2026-11-06",
+          "peak": 7506
+        },
+        {
+          "date": "2026-11-07",
+          "peak": 8359
+        },
+        {
+          "date": "2026-11-08",
+          "peak": 6334
+        },
+        {
+          "date": "2026-11-09",
+          "peak": 4455
+        },
+        {
+          "date": "2026-11-10",
+          "peak": 4473
+        },
+        {
+          "date": "2026-11-11",
+          "peak": 4817
+        },
+        {
+          "date": "2026-11-12",
+          "peak": 4232
+        },
+        {
+          "date": "2026-11-13",
+          "peak": 4205
+        },
+        {
+          "date": "2026-11-14",
+          "peak": 5923
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 6514
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 4341
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 4379
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 3989
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 4199
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 5924
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 6238
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 4122
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 3886
+        },
+        {
+          "date": "2026-11-25",
+          "peak": 3891
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3727
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3917
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 5315
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 6555
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/1799840"
+      }
+    ],
+    "game": {
+      "slug": "queen-s-domain",
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "name_cn": null,
+      "description": "一款主打硬核战斗与穿行探索的复古奇幻动作RPG。踏上冒险旅程，前往神秘的尼亚希德岛，寻找你失踪的父王。此乃邪恶势力盘踞之地，处处藏有奥秘玄机，而沉睡的女王也已渐渐苏醒……",
+      "release_date": "2026-10-30",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Freshly Baked Games LLC",
+      "publisher": "Future Friends Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795428375",
+      "steam_url": "https://store.steampowered.com/app/1799840",
+      "product_family_identity": "appid:1799840",
+      "product_family_appid": "1799840",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-10-31",
+          "peak": 3504
+        },
+        {
+          "date": "2026-11-01",
+          "peak": 3988
+        },
+        {
+          "date": "2026-11-02",
+          "peak": 6732
+        },
+        {
+          "date": "2026-11-03",
+          "peak": 6676
+        },
+        {
+          "date": "2026-11-04",
+          "peak": 7181
+        },
+        {
+          "date": "2026-11-05",
+          "peak": 7967
+        },
+        {
+          "date": "2026-11-06",
+          "peak": 7506
+        },
+        {
+          "date": "2026-11-07",
+          "peak": 8359
+        },
+        {
+          "date": "2026-11-08",
+          "peak": 6334
+        },
+        {
+          "date": "2026-11-09",
+          "peak": 4455
+        },
+        {
+          "date": "2026-11-10",
+          "peak": 4473
+        },
+        {
+          "date": "2026-11-11",
+          "peak": 4817
+        },
+        {
+          "date": "2026-11-12",
+          "peak": 4232
+        },
+        {
+          "date": "2026-11-13",
+          "peak": 4205
+        },
+        {
+          "date": "2026-11-14",
+          "peak": 5923
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 6514
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 4341
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 4379
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 3989
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 4199
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 5924
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 6238
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 4122
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 3886
+        },
+        {
+          "date": "2026-11-25",
+          "peak": 3891
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3727
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3917
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 5315
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 6555
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Queen’s Domain》是一款第一人称奇幻动作 RPG。你带着能让自己飞起来的圣剑探索一座相连的岛，原来只看得见的对岸，升级之后可能就能到了。",
+      "reference_frame": "看过《恶魔城：贝尔蒙特的诅咒》用鞭子打怪和移动，就容易理解为什么一件武器也能改变你看地图的方式。恶魔城在横向场景里看跳点和落点。这座岛从你的眼睛里看出去，先得认清对面的平台，再判断现在这把剑能不能让你飞到那里。",
+      "for_players": "适合进一张图会先找一找哪里能攀、哪里能绕，也愿意停下来比较两把武器出手差异的人。",
+      "not_for_players": "如果你对找路和第一人称跳跃没兴趣，只想把连续战斗打到底，这里的几次往返可能会打断节奏。",
+      "star_reason": "11 月 29 日本地观测峰值为 6,555，高于前一天的 5,315，仍低于此前纪录 8,359。前序候选未通过发布资格检查，本作顺延取得第二次摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "看见有落脚处的断层，先用圣剑试着跨过去。距离不够就记下位置，等剑能飞得更远再回来。",
+        "沿新路找近战武器和配饰，遇到难缠的敌人时试试蓄力、武器专属招式和各类投掷武器，给自己留足下次出手的体力。",
+        "把经验和装备变成下一段路的准备，再回去翻看早先经过的岔口。眼前解决的是敌人，手上的新能力也可能解开另一段路。"
+      ],
+      "content_length": 496
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:28:50+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 0,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Queen%27s%20Domain",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.01,
+    "fact_summary": "Queen's Domain 今日观测峰值 6,555，未超过过往最高峰值 8,359，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-10-30",
+      "current_release_date": "2026-10-30",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-29 18:52:23",
+      "current_peak": 6555,
+      "previous_peak": 8359,
+      "previous_record_peak": 8359,
+      "growth_rate": -0.2158,
+      "record_growth_rate": -0.2158,
+      "scoring_peak": 6555,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 5.9,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.1118,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1118,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 5.9,
+      "event_adjusted_score": 5.9,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 5.9,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 5.01,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 29,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 30,
+      "steam_release_age_days": 30,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-10-30",
+      "release_event_age_days": 30,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-10-31",
+          "peak": 3504
+        },
+        {
+          "date": "2026-11-01",
+          "peak": 3988
+        },
+        {
+          "date": "2026-11-02",
+          "peak": 6732
+        },
+        {
+          "date": "2026-11-03",
+          "peak": 6676
+        },
+        {
+          "date": "2026-11-04",
+          "peak": 7181
+        },
+        {
+          "date": "2026-11-05",
+          "peak": 7967
+        },
+        {
+          "date": "2026-11-06",
+          "peak": 7506
+        },
+        {
+          "date": "2026-11-07",
+          "peak": 8359
+        },
+        {
+          "date": "2026-11-08",
+          "peak": 6334
+        },
+        {
+          "date": "2026-11-09",
+          "peak": 4455
+        },
+        {
+          "date": "2026-11-10",
+          "peak": 4473
+        },
+        {
+          "date": "2026-11-11",
+          "peak": 4817
+        },
+        {
+          "date": "2026-11-12",
+          "peak": 4232
+        },
+        {
+          "date": "2026-11-13",
+          "peak": 4205
+        },
+        {
+          "date": "2026-11-14",
+          "peak": 5923
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 6514
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 4341
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 4379
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 3989
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 4199
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 5924
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 6238
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 4122
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 3886
+        },
+        {
+          "date": "2026-11-25",
+          "peak": 3891
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3727
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3917
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 5315
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 6555
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/1799840"
+      }
+    ],
+    "game": {
+      "slug": "queen-s-domain",
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "name_cn": null,
+      "description": "一款主打硬核战斗与穿行探索的复古奇幻动作RPG。踏上冒险旅程，前往神秘的尼亚希德岛，寻找你失踪的父王。此乃邪恶势力盘踞之地，处处藏有奥秘玄机，而沉睡的女王也已渐渐苏醒……",
+      "release_date": "2026-10-30",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Freshly Baked Games LLC",
+      "publisher": "Future Friends Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795428375",
+      "steam_url": "https://store.steampowered.com/app/1799840",
+      "product_family_identity": "appid:1799840",
+      "product_family_appid": "1799840",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-10-31",
+          "peak": 3504
+        },
+        {
+          "date": "2026-11-01",
+          "peak": 3988
+        },
+        {
+          "date": "2026-11-02",
+          "peak": 6732
+        },
+        {
+          "date": "2026-11-03",
+          "peak": 6676
+        },
+        {
+          "date": "2026-11-04",
+          "peak": 7181
+        },
+        {
+          "date": "2026-11-05",
+          "peak": 7967
+        },
+        {
+          "date": "2026-11-06",
+          "peak": 7506
+        },
+        {
+          "date": "2026-11-07",
+          "peak": 8359
+        },
+        {
+          "date": "2026-11-08",
+          "peak": 6334
+        },
+        {
+          "date": "2026-11-09",
+          "peak": 4455
+        },
+        {
+          "date": "2026-11-10",
+          "peak": 4473
+        },
+        {
+          "date": "2026-11-11",
+          "peak": 4817
+        },
+        {
+          "date": "2026-11-12",
+          "peak": 4232
+        },
+        {
+          "date": "2026-11-13",
+          "peak": 4205
+        },
+        {
+          "date": "2026-11-14",
+          "peak": 5923
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 6514
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 4341
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 4379
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 3989
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 4199
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 5924
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 6238
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 4122
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 3886
+        },
+        {
+          "date": "2026-11-25",
+          "peak": 3891
+        },
+        {
+          "date": "2026-11-26",
+          "peak": 3727
+        },
+        {
+          "date": "2026-11-27",
+          "peak": 3917
+        },
+        {
+          "date": "2026-11-28",
+          "peak": 5315
+        },
+        {
+          "date": "2026-11-29",
+          "peak": 6555
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Queen’s Domain》是一款第一人称奇幻动作 RPG。你带着能让自己飞起来的圣剑探索一座相连的岛，原来只看得见的对岸，升级之后可能就能到了。",
+      "reference_frame": "看过《恶魔城：贝尔蒙特的诅咒》用鞭子打怪和移动，就容易理解为什么一件武器也能改变你看地图的方式。恶魔城在横向场景里看跳点和落点。这座岛从你的眼睛里看出去，先得认清对面的平台，再判断现在这把剑能不能让你飞到那里。",
+      "for_players": "适合进一张图会先找一找哪里能攀、哪里能绕，也愿意停下来比较两把武器出手差异的人。",
+      "not_for_players": "如果你对找路和第一人称跳跃没兴趣，只想把连续战斗打到底，这里的几次往返可能会打断节奏。",
+      "star_reason": "11 月 29 日本地观测峰值为 6,555，高于前一天的 5,315，仍低于此前纪录 8,359。前序候选未通过发布资格检查，本作顺延取得第二次摘星。当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "看见有落脚处的断层，先用圣剑试着跨过去。距离不够就记下位置，等剑能飞得更远再回来。",
+        "沿新路找近战武器和配饰，遇到难缠的敌人时试试蓄力、武器专属招式和各类投掷武器，给自己留足下次出手的体力。",
+        "把经验和装备变成下一段路的准备，再回去翻看早先经过的岔口。眼前解决的是敌人，手上的新能力也可能解开另一段路。"
+      ],
+      "content_length": 496
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:28:50+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 0,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Queen%27s%20Domain",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
