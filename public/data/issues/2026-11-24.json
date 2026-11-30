@@ -1,0 +1,633 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-24",
+  "title": "11.24 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.21,
+    "fact_summary": "Zombies Aren't Real 今日观测峰值 6,807，未超过过往最高峰值 9,676，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-13",
+      "current_release_date": "2026-11-13",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-24 18:00:48",
+      "current_peak": 6807,
+      "previous_peak": 9676,
+      "previous_record_peak": 9676,
+      "growth_rate": -0.2965,
+      "record_growth_rate": -0.2965,
+      "scoring_peak": 6807,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 6.13,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.1498,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1498,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 6.13,
+      "event_adjusted_score": 6.13,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 6.13,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 5.21,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 11,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 11,
+      "steam_release_age_days": 11,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-13",
+      "release_event_age_days": 11,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 9,
+      "trend": [
+        {
+          "date": "2026-11-14",
+          "peak": 3442
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 5761
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 7775
+        },
+        {
+          "date": "2026-11-17",
+          "peak": 7370
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 9676
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 8612
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 7538
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 7389
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 8158
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 8225
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 6807
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5185890"
+      }
+    ],
+    "game": {
+      "slug": "zombies-aren-t-real",
+      "appid": "5185890",
+      "name": "Zombies Aren't Real",
+      "name_cn": null,
+      "description": "Zombies Aren't Real is a horde-defense, strategy game where you deploy military forces in an attempt to quell a quick-spreading zombie infection and save as many civilians as you can!",
+      "release_date": "2026-11-13",
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "可调整文字大小",
+        "视角舒适度",
+        "可选颜色",
+        "自定义音量控制",
+        "可调整难度",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "Steam 排行榜",
+        "包含关卡编辑器",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Jogamedev",
+      "publisher": "Jogamedev",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185890/cd54755b9d15a2cad33471464fb630d6a5363ff0/header.jpg?t=1795454637",
+      "steam_url": "https://store.steampowered.com/app/5185890",
+      "product_family_identity": "appid:5185890",
+      "product_family_appid": "5185890",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-14",
+          "peak": 3442
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 5761
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 7775
+        },
+        {
+          "date": "2026-11-17",
+          "peak": 7370
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 9676
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 8612
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 7538
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 7389
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 8158
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 8225
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 6807
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Zombies Aren’t Real》让你从城市上空调度防线。清掉尸潮才能过关，最后救下几个人，才是这一局的成绩。",
+      "reference_frame": "布防时可以慢慢看地图，等你准备好，感染才开始蔓延。平民会跑，丧尸也会散开。就算主路上的炮塔守住了，一条没顾上的街也能让整片街区失守。钱花在哪儿，得同时考虑拦住尸潮和给人留出逃生路线。",
+      "for_players": "适合愿意盯着地图找漏点、输了还想换个布阵再来一次的人。能和一位朋友合作，各管自己的预算，再商量怎么把相邻的防线接起来。",
+      "not_for_players": "如果你玩丧尸题材主要是为了亲自开枪冲过街区，这里的乐趣更多来自观察和调度。游戏仍在抢先体验，愿不愿意重打同一关，对游玩感受影响很大。",
+      "star_reason": "11 月 24 日本地观测峰值为 6,807，低于此前的 9,676。前序候选触及重复曝光限制后，本作顺延取得第二次摘星。当天缺少可靠评价，口碑倍率按中性计算。",
+      "core_loop": [
+        "先看感染从哪里起，挑好平民安全区和出入口，再把有限预算分给守关键路口的炮塔、狙击手或迫击炮小队。",
+        "尸潮冲破防线时，再决定要在哪里叫空中支援。轰炸可以救急，落点离平民太近也会伤到他们。",
+        "打完一局，看看哪处最先失守。下次重开，先调整那条街的守军或安全区位置，试试看能不能多救一批人。"
+      ],
+      "content_length": 485
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:05:58+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 9,
+          "inspected_count": 20,
+          "top_views": 165771,
+          "search_url": "https://www.youtube.com/results?search_query=Zombies%20Aren%27t%20Real",
+          "sources": [
+            {
+              "title": "Defending the US Capitol from a Million, Zillion Zombies! | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=r3eZs82uaL4",
+              "published_on": "2026-11-29"
+            },
+            {
+              "title": "I Defended Tokyo Against 100,000 Zombies | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=fetccYOvnGw",
+              "published_on": "2026-11-25"
+            },
+            {
+              "title": "The Perfect Defense Strategy for San Francisco | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=KtNUQ1u4ldc",
+              "published_on": "2026-11-30"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 9。",
+    "selection_context": {
+      "model_rank": 9,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.21,
+    "fact_summary": "Zombies Aren't Real 今日观测峰值 6,807，未超过过往最高峰值 9,676，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-13",
+      "current_release_date": "2026-11-13",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-11-24 18:00:48",
+      "current_peak": 6807,
+      "previous_peak": 9676,
+      "previous_record_peak": 9676,
+      "growth_rate": -0.2965,
+      "record_growth_rate": -0.2965,
+      "scoring_peak": 6807,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 6.13,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.1498,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1498,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 6.13,
+      "event_adjusted_score": 6.13,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 6.13,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 5.21,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 11,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 11,
+      "steam_release_age_days": 11,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-11-13",
+      "release_event_age_days": 11,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 9,
+      "trend": [
+        {
+          "date": "2026-11-14",
+          "peak": 3442
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 5761
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 7775
+        },
+        {
+          "date": "2026-11-17",
+          "peak": 7370
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 9676
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 8612
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 7538
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 7389
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 8158
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 8225
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 6807
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5185890"
+      }
+    ],
+    "game": {
+      "slug": "zombies-aren-t-real",
+      "appid": "5185890",
+      "name": "Zombies Aren't Real",
+      "name_cn": null,
+      "description": "Zombies Aren't Real is a horde-defense, strategy game where you deploy military forces in an attempt to quell a quick-spreading zombie infection and save as many civilians as you can!",
+      "release_date": "2026-11-13",
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "可调整文字大小",
+        "视角舒适度",
+        "可选颜色",
+        "自定义音量控制",
+        "可调整难度",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "Steam 排行榜",
+        "包含关卡编辑器",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Jogamedev",
+      "publisher": "Jogamedev",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185890/cd54755b9d15a2cad33471464fb630d6a5363ff0/header.jpg?t=1795454637",
+      "steam_url": "https://store.steampowered.com/app/5185890",
+      "product_family_identity": "appid:5185890",
+      "product_family_appid": "5185890",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-11-14",
+          "peak": 3442
+        },
+        {
+          "date": "2026-11-15",
+          "peak": 5761
+        },
+        {
+          "date": "2026-11-16",
+          "peak": 7775
+        },
+        {
+          "date": "2026-11-17",
+          "peak": 7370
+        },
+        {
+          "date": "2026-11-18",
+          "peak": 9676
+        },
+        {
+          "date": "2026-11-19",
+          "peak": 8612
+        },
+        {
+          "date": "2026-11-20",
+          "peak": 7538
+        },
+        {
+          "date": "2026-11-21",
+          "peak": 7389
+        },
+        {
+          "date": "2026-11-22",
+          "peak": 8158
+        },
+        {
+          "date": "2026-11-23",
+          "peak": 8225
+        },
+        {
+          "date": "2026-11-24",
+          "peak": 6807
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Zombies Aren’t Real》让你从城市上空调度防线。清掉尸潮才能过关，最后救下几个人，才是这一局的成绩。",
+      "reference_frame": "布防时可以慢慢看地图，等你准备好，感染才开始蔓延。平民会跑，丧尸也会散开。就算主路上的炮塔守住了，一条没顾上的街也能让整片街区失守。钱花在哪儿，得同时考虑拦住尸潮和给人留出逃生路线。",
+      "for_players": "适合愿意盯着地图找漏点、输了还想换个布阵再来一次的人。能和一位朋友合作，各管自己的预算，再商量怎么把相邻的防线接起来。",
+      "not_for_players": "如果你玩丧尸题材主要是为了亲自开枪冲过街区，这里的乐趣更多来自观察和调度。游戏仍在抢先体验，愿不愿意重打同一关，对游玩感受影响很大。",
+      "star_reason": "11 月 24 日本地观测峰值为 6,807，低于此前的 9,676。前序候选触及重复曝光限制后，本作顺延取得第二次摘星。当天缺少可靠评价，口碑倍率按中性计算。",
+      "core_loop": [
+        "先看感染从哪里起，挑好平民安全区和出入口，再把有限预算分给守关键路口的炮塔、狙击手或迫击炮小队。",
+        "尸潮冲破防线时，再决定要在哪里叫空中支援。轰炸可以救急，落点离平民太近也会伤到他们。",
+        "打完一局，看看哪处最先失守。下次重开，先调整那条街的守军或安全区位置，试试看能不能多救一批人。"
+      ],
+      "content_length": 485
+    },
+    "platform_attention": {
+      "sampled_at": "2026-11-30T13:05:58+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 9,
+          "inspected_count": 20,
+          "top_views": 165771,
+          "search_url": "https://www.youtube.com/results?search_query=Zombies%20Aren%27t%20Real",
+          "sources": [
+            {
+              "title": "Defending the US Capitol from a Million, Zillion Zombies! | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=r3eZs82uaL4",
+              "published_on": "2026-11-29"
+            },
+            {
+              "title": "I Defended Tokyo Against 100,000 Zombies | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=fetccYOvnGw",
+              "published_on": "2026-11-25"
+            },
+            {
+              "title": "The Perfect Defense Strategy for San Francisco | Zombies Aren't Real",
+              "url": "https://www.youtube.com/watch?v=KtNUQ1u4ldc",
+              "published_on": "2026-11-30"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 9。",
+    "selection_context": {
+      "model_rank": 9,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
