@@ -4,7 +4,7 @@
     <div class="page-shell">
       <div class="reading-layout">
         <section id="quick-take" class="home-reading">
-          <DailyStarQuickTake v-if="starSignal?.quick_take" :brief="starSignal.quick_take" :selection-note="starSignal.selection_note" :selection-context="starSignal.selection_context" positioning-shown />
+          <DailyStarQuickTake v-if="starSignal?.quick_take" :brief="starSignal.quick_take" positioning-shown />
           <div v-else class="quick-take-unavailable"><h2>游戏速读整理中</h2><p>{{ starSignal?.game.description || starSignal?.fact_summary }}</p></div>
           <CommunityNotes v-if="starSignal" :issue-date="issue.date" :appid="starSignal.game.appid" />
           <div class="reading-links">

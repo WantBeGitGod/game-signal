@@ -5,7 +5,6 @@
       <div class="daily-lead">
         <figure v-if="art && !mainCoverFailed" class="lead-art">
           <img :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
-          <figcaption v-if="!issue.hero_image">图片来自 Steam 商店</figcaption>
         </figure>
         <div class="daily-cover-copy">
           <div class="cover-kicker">
