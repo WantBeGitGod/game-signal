@@ -1,6 +1,14 @@
 <template>
   <div class="page-shell news-page">
-    <header class="page-intro"><h1>游戏资讯</h1></header>
+    <header class="news-front">
+      <div class="news-nameplate"><h1>游戏资讯</h1><span class="news-transmitter" aria-hidden="true" /></div>
+      <NuxtLink v-if="deskPick" :to="`/news/${deskPick.id}`" class="desk-pick">
+        <span>编辑精选 · {{ newsTimestamp(newsTime(deskPick)) }}</span>
+        <h2>{{ deskPick.title }}</h2>
+        <p>{{ deskPick.summary }}</p>
+        <ArrowUpRight :size="22" aria-hidden="true" />
+      </NuxtLink>
+    </header>
     <div class="news-layout"><div class="news-main">
       <nav class="news-tabs" aria-label="资讯范围"><button v-for="tab in tabs" :key="tab.value" :aria-pressed="view === tab.value" @click="view = tab.value">{{ tab.label }}<small>{{ counts[tab.value] }}</small></button></nav>
       <p class="news-scope">{{ scopeNote }}</p>
@@ -15,7 +23,7 @@
 </template>
 <script setup lang="ts">
 import { ArrowUpRight, Radio, Search, X } from 'lucide-vue-next'
-import { groupNews, newsCategories, newsTimestamp, selectNews } from '~/utils/newsFeed'
+import { groupNews, newsCategories, newsTime, newsTimestamp, selectNews } from '~/utils/newsFeed'
 useSeoMeta({ title: '游戏资讯', description: '按事件阅读游戏新闻、重点精选、后续进展与原始来源。' })
 const { data } = await useNews()
 const route = useRoute(), router = useRouter()
@@ -25,6 +33,7 @@ const view = ref(scalar('view') || 'all'), search = ref(scalar('q')), topic = re
 const category = ref(readCategory())
 const tabs = [{ value: 'all', label: '近期动态' }, { value: 'featured', label: '精选' }, { value: 'history', label: '历史资讯' }]
 const newsNow = useNewsNow()
+const deskPick = computed(() => selectNews(data.value?.events || [], { view: 'featured', now: newsNow.value })[0])
 const scopedEvents = computed(() => selectNews(data.value?.events || [], { view: view.value, now: newsNow.value }))
 const counts = computed(() => Object.fromEntries(tabs.map(t => [t.value, selectNews(data.value?.events || [], { view: t.value, now: newsNow.value }).length])))
 const categoryChoices = computed(() => newsCategories.map(c => ({ ...c, count: selectNews(scopedEvents.value, { view: view.value, category: c.value, now: newsNow.value }).length })))

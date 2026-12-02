@@ -2,10 +2,7 @@
   <header class="site-header">
     <NuxtLink to="/" class="brand" aria-label="Game Signal 首页">
       <img src="~/assets/images/signal-press.webp" alt="" class="brand-mark" width="74" height="74" />
-      <span>
-        <strong>游戏信号</strong>
-        <small>GAME SIGNAL</small>
-      </span>
+      <img src="~/assets/images/masthead.svg" alt="游戏信号 GAME SIGNAL" class="brand-type" width="194" height="64" />
     </NuxtLink>
     <nav aria-label="主导航">
       <NuxtLink to="/news">资讯</NuxtLink>

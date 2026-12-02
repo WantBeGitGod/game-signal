@@ -40,7 +40,10 @@
           <p v-if="!articles?.length">新的游戏文章正在整理中。</p>
         </div>
       </section>
-      <NuxtLink to="/weekly" class="text-link">阅读周刊 <ArrowRight :size="16" /></NuxtLink>
+      <nav class="home-editions" aria-label="更多栏目">
+        <NuxtLink to="/weekly">游戏周刊 <ArrowRight :size="18" /></NuxtLink>
+        <NuxtLink to="/timeline">大作时间轴 <ArrowRight :size="18" /></NuxtLink>
+      </nav>
       <StatusStrip :status="status" />
     </div>
   </div>

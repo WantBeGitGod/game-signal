@@ -1,7 +1,8 @@
 <template>
-  <section v-if="picks.length" class="home-news">
-    <div class="section-heading"><h2>游戏资讯</h2><NuxtLink to="/news">近期动态 <ArrowUpRight :size="18" /></NuxtLink></div>
-    <div class="home-news-grid"><NewsCard v-for="event in picks" :key="event.id" :event="event" /></div>
+  <section class="home-news">
+    <div class="section-heading"><h2>游戏资讯</h2><NuxtLink :to="picks.length ? '/news' : '/news?view=history'">{{ picks.length ? '近期动态' : '历史资讯' }} <ArrowUpRight :size="18" /></NuxtLink></div>
+    <p v-if="!picks.length" class="news-scope">近十五天暂无新报道。</p>
+    <div v-else class="home-news-grid"><NewsCard v-for="event in picks" :key="event.id" :event="event" /></div>
   </section>
 </template>
 <script setup lang="ts">

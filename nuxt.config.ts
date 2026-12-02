@@ -37,7 +37,7 @@ export default defineNuxtConfig({
     appManifest: false
   },
   modules: ["@nuxt/content"],
-  css: ["~/assets/css/main.css"],
+  css: ["~/assets/css/main.css", "~/assets/css/constructivist.css"],
   app: {
     head: {
       htmlAttrs: { lang: "zh-CN" },
@@ -47,7 +47,7 @@ export default defineNuxtConfig({
       ],
       meta: [
         { name: "description", content: "从 Steam 异动中寻找值得发行人继续追问的游戏信号。" },
-        { name: "theme-color", content: "#ffffff" }
+        { name: "theme-color", content: "#f7f4ea" }
       ]
     }
   },

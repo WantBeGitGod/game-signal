@@ -1,13 +1,13 @@
 <template>
   <div class="page-shell chronicle">
     <header class="timeline-intro">
-      <div class="page-intro">
-        <h1>大作时间轴</h1>
-        <p>按官方公布的时间查阅游戏亮相、发售和 DLC 安排。</p>
+      <div class="timeline-poster-type">
+        <h1>大作<br>时间轴</h1>
+        <a href="#chronicle-events">沿时间轴阅读 <ArrowDown :size="18" /></a>
       </div>
       <button v-if="leadNode" class="timeline-lead" @click="openMoment(leadNode)">
-        <img :key="leadNode.id" v-if="artFor(leadNode)?.image_url" :src="artFor(leadNode)?.image_url" alt="" @error="hideFailedImage">
-        <span><small>{{ timelineDate(leadNode.date_value) }} · {{ kinds[leadNode.kind] }}</small><strong>{{ leadNode.game_name }} <ArrowUpRight :size="16" /></strong></span>
+        <TimelinePlate :artwork="artFor(leadNode)" :title="leadNode.game_name" lead />
+        <span class="timeline-lead-caption"><small>{{ timelineDate(leadNode.date_value) }} · {{ kinds[leadNode.kind] }}</small><strong>{{ leadNode.game_name }} <ArrowUpRight :size="18" /></strong></span>
       </button>
     </header>
     <section id="chronicle-events" class="chronicle-body">
@@ -38,15 +38,17 @@
         </nav>
       </details>
       <div v-if="nodes.length" class="chronicle-track">
+        <div class="time-spine" aria-hidden="true" />
         <section v-for="group in groups" :key="group.year" class="chapter">
           <h2>{{ group.year }}</h2>
-          <article v-for="node in group.nodes" :id="`moment-${node.id}`" :key="node.id" class="moment">
+          <article v-for="(node, index) in group.nodes" :id="`moment-${node.id}`" :key="node.id" class="moment" :class="{ reverse: index % 2 === 1 }">
+            <i class="axis-node" aria-hidden="true" />
             <div class="moment-date">
               <time :datetime="dateTime(node)">{{ shortDate(node) }}</time>
               <small>{{ kinds[node.kind] || '官方安排' }} · {{ node.date_precision !== 'day' ? '官宣窗口' : isFuture(node) ? '即将到来' : '已过日期' }}</small>
             </div>
             <button type="button" class="work-card" @click="openMoment(node)">
-              <img v-if="artFor(node)?.image_url" :src="artFor(node)?.image_url" :style="{ objectPosition: artFor(node)?.image_position, objectFit: artFor(node)?.card_fit }" alt="" loading="lazy" @error="hideFailedImage">
+              <TimelinePlate :artwork="artFor(node)" :title="node.game_name" />
               <span class="work-copy">
                 <strong>{{ node.game_name }}</strong>
                 <span>{{ node.label }}</span>
@@ -67,7 +69,7 @@
 </template>
 
 <script setup lang="ts">
-import { ArrowUp, ArrowUpRight, CalendarDays, Plus, X } from 'lucide-vue-next'
+import { ArrowDown, ArrowUp, ArrowUpRight, CalendarDays, Plus, X } from 'lucide-vue-next'
 import type { TimelineNode } from '~/types/news'
 import type { TimelineArtwork } from '~/types/timeline'
 useSeoMeta({ title: '大作时间轴', description: '沿时间线探索游戏大作的官方宣发、发售与 DLC 节点。' })

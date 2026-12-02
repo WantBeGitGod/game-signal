@@ -1,5 +1,5 @@
 <template>
-  <div class="page-shell case-index">
+  <div class="page-shell case-index articles-index">
     <header class="page-intro case-intro">
       <h1>文章</h1>
       <p>玩法设计、玩家表现与发行观察。</p>

@@ -72,8 +72,6 @@ summary { width: fit-content; }
 .brand { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; line-height: 1; }
 .brand:hover { text-decoration: none; }
 .brand-mark { display: block; width: 74px; height: 74px; object-fit: contain; }
-.brand strong { display: block; font: 750 var(--title)/1 var(--headline); letter-spacing: -.035em; }
-.brand small { display: block; margin-top: 3px; font: 600 var(--meta)/1 var(--mono); letter-spacing: .22em; }
 .site-header nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 34px); margin-left: auto; }
 .site-header nav a { padding-block: 6px; white-space: nowrap; font-weight: 650; }
 .site-header nav .router-link-active { color: var(--blue); }
@@ -329,7 +327,6 @@ dt { color: var(--muted); }
 @media (max-width: 900px) {
   .site-header { gap: 20px; }
   .brand-mark { width: 52px; height: 52px; }
-  .brand strong { font-size: var(--section); }
   .site-header nav { gap: 14px; }
   .daily-lead, .reading-layout { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; }
   .weekly-notes, .home-news-grid { grid-template-columns: 1fr; }
@@ -344,7 +341,6 @@ dt { color: var(--muted); }
   .site-header nav { order: 1; width: 100%; overflow-x: auto; gap: 18px; padding: 0 1px 6px; }
   .site-header .icon-link { margin-left: auto; }
   .site-header nav a { font-size: var(--meta); }
-  .brand strong { font-size: var(--title); }
   .cover-spread { padding-block: 16px 20px; }
   .daily-dateline { margin-bottom: 12px; }
   .daily-lead, .reading-layout, .news-layout, .event-layout, .game-profile, .case-article-layout,

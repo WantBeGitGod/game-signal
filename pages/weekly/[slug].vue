@@ -1,11 +1,16 @@
 <template>
   <div v-if="issue" class="page-shell weekly-page">
     <header class="weekly-hero">
-      <p class="eyebrow">游戏周刊 · 第 {{ String(issue.issue_number).padStart(3, "0") }} 期</p>
-      <h1>{{ formatWeeklyTitle(issue.title) }}</h1>
-      <p class="weekly-issue-meta">{{ issue.week_start }} — {{ issue.week_end }}</p>
-      <p>{{ issue.summary }}</p>
-      <p v-if="coverageNote" class="weekly-coverage-note">{{ coverageNote }}</p>
+      <div class="weekly-plate">
+        <NuxtLink to="/weekly">游戏周刊</NuxtLink>
+        <span class="plate-number" :aria-label="`第 ${issue.issue_number} 期`">{{ String(issue.issue_number).padStart(3, '0') }}</span>
+        <time>{{ issue.week_start }} — {{ issue.week_end }}</time>
+      </div>
+      <div class="weekly-opening">
+        <h1>{{ formatWeeklyTitle(issue.title) }}</h1>
+        <p>{{ issue.summary }}</p>
+        <p v-if="coverageNote" class="weekly-coverage-note">{{ coverageNote }}</p>
+      </div>
     </header>
 
     <section class="weekly-deep-section">
