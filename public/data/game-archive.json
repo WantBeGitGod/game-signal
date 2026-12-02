@@ -1,7 +1,40 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T23:45:46",
+  "generated_at": "2026-12-02T22:09:07",
   "games": [
+    {
+      "game": {
+        "slug": "traymon-world-taskbar-monster-rpg",
+        "appid": "5045040",
+        "name": "Traymon World: Taskbar Monster RPG",
+        "name_cn": null,
+        "description": "世界上最小的放置类怪物收集 RPG。从蛋里孵出特别的怪物，与世界各地的玩家交易。战斗会自动进行，在组建出最强小队之前，不要停下！",
+        "genres": [
+          "休闲",
+          "独立",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "Kniv Studio Co., Ltd., OFFtheREAL",
+        "publisher": "Kniv Studio Co., Ltd.",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721",
+        "product_family_identity": "appid:5045040",
+        "product_family_appid": "5045040",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-01",
+        "2026-11-27"
+      ],
+      "member_appids": [
+        "5045040"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-01"
+    },
     {
       "game": {
         "slug": "shred-a-billion",
@@ -67,38 +100,6 @@
       ],
       "article_count": 1,
       "latest_star_date": "2026-11-29"
-    },
-    {
-      "game": {
-        "slug": "traymon-world-taskbar-monster-rpg",
-        "appid": "5045040",
-        "name": "Traymon World: Taskbar Monster RPG",
-        "name_cn": null,
-        "description": "世界上最小的放置类怪物收集 RPG。从蛋里孵出特别的怪物，与世界各地的玩家交易。战斗会自动进行，在组建出最强小队之前，不要停下！",
-        "genres": [
-          "休闲",
-          "独立",
-          "角色扮演",
-          "免费"
-        ],
-        "developer": "Kniv Studio Co., Ltd., OFFtheREAL",
-        "publisher": "Kniv Studio Co., Ltd.",
-        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045040/726c32358aca78abd26e706530dc40e96bdfebf4/header.jpg?t=1795655721",
-        "product_family_identity": "appid:5045040",
-        "product_family_appid": "5045040",
-        "product_family_role": "full"
-      },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
-      "star_dates": [
-        "2026-11-27"
-      ],
-      "member_appids": [
-        "5045040"
-      ],
-      "article_count": 0,
-      "latest_star_date": "2026-11-27"
     },
     {
       "game": {
