@@ -1,0 +1,499 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-02",
+  "title": "12.02 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 3.17,
+    "fact_summary": "SCRAPSCRAP 今日观测峰值 3,526，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-01",
+      "current_release_date": "2026-12-01",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-02 17:50:13",
+      "current_peak": 3526,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 3526,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 3.17,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 3.17,
+      "event_adjusted_score": 3.17,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 3.17,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 3.17,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-01",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-12-02",
+          "peak": 3526
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5279840"
+      }
+    ],
+    "game": {
+      "slug": "scrapscrap",
+      "appid": "5279840",
+      "name": "SCRAPSCRAP",
+      "name_cn": null,
+      "description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
+      "release_date": "2026-12-01",
+      "genres": [
+        "模拟"
+      ],
+      "tags": [
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "完全支持控制器",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "可调整难度",
+        "无需应对快速反应事件",
+        "随时保存",
+        "立体声",
+        "环绕声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Maison Bap",
+      "publisher": "Maison Bap",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a9c8fd60a0024e6875d7c30a2b66dbe996623bd5/header.jpg?t=1796141133",
+      "steam_url": "https://store.steampowered.com/app/5279840",
+      "product_family_identity": "appid:5279840",
+      "product_family_appid": "5279840",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-02",
+          "peak": 3526
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《SCRAPSCRAP》让你当一台留在废弃星球上的清洁机器人。砸烂旧汽车、炉子和电视，把满地废铁压成块，再用回收的材料换更省力的工具。",
+      "reference_frame": "《幻兽帕鲁》玩家熟悉把采集交给伙伴、自己再去处理瓶颈的节奏。这里接手劳动的是小机器人，玩家仍能亲手拆垃圾；没有抓宠这一步，目标集中在把眼前的废品山一点点清掉。",
+      "for_players": "适合喜欢拆东西、清空场地，再花收益把下一轮劳动变轻松的人。进步能直接看见：旧物越堆越少，工具和帮手越来越好用。",
+      "not_for_players": "如果你希望频繁遇到新谜题、精细战斗或剧情分支，反复拆解、搬运和升级可能很快变成重复劳动。",
+      "star_reason": "12 月 2 日本地观测峰值为 3,526，首次进入当前观察窗口。前序候选触及重复摘星限制后，本作顺延首次摘星。当天快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "先把大件垃圾打碎，再搬到压机里压成垃圾块。原本挡路的东西变成材料，地面也随之露出来。",
+        "把垃圾块叠上动力压机，用材料升级搬运量和拆解能力。想快点清空下一片，就看看该先增强自己，还是造机器人帮手。",
+        "继续拆更大一堆废品，试用磁铁和冲击波等工具；也可以喊上两位朋友，三个人一起收拾。"
+      ],
+      "content_length": 452
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-02T14:10:40+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 9,
+          "inspected_count": 13,
+          "top_views": 321637,
+          "search_url": "https://www.youtube.com/results?search_query=SCRAPSCRAP",
+          "sources": [
+            {
+              "title": "I Played 100% of SCRAPSCRAP",
+              "url": "https://www.youtube.com/watch?v=ifbuQxm5qGw",
+              "published_on": "2026-12-02"
+            },
+            {
+              "title": "I Built a Bot Army to Clean Up a Scrapyard | ScrapScrap Playtest",
+              "url": "https://www.youtube.com/watch?v=MfPqvSjK1k0",
+              "published_on": "2026-11-30"
+            },
+            {
+              "title": "I Cleaned 100% Of Earh's Trash In SCRAPSCRAP",
+              "url": "https://www.youtube.com/watch?v=8-KgamrrNZI",
+              "published_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 2,
+          "inspected_count": 30,
+          "top_views": 258,
+          "search_url": "https://search.bilibili.com/all?keyword=SCRAPSCRAP",
+          "sources": [
+            {
+              "title": "《 SCRAPSCRAP 》废料废料 12.2日新游 支持双人联机游玩 扮演一台被留下来清理人类全部垃圾的孤独机器人",
+              "url": "https://www.bilibili.com/video/BV1ZM1zzuESM/",
+              "published_on": "2026-12-02"
+            },
+            {
+              "title": "致敬机器人总动员！新游 SCRAPSCRAP 怎么玩 游戏介绍+下载教程+联机掉线/进不去房间/卡顿延迟高解决办法",
+              "url": "https://www.bilibili.com/video/BV15B16zBE8K/",
+              "published_on": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 3.17,
+    "fact_summary": "SCRAPSCRAP 今日观测峰值 3,526，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-01",
+      "current_release_date": "2026-12-01",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-02 17:50:13",
+      "current_peak": 3526,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 3526,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 3.17,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 3.17,
+      "event_adjusted_score": 3.17,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 3.17,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 3.17,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-01",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-12-02",
+          "peak": 3526
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5279840"
+      }
+    ],
+    "game": {
+      "slug": "scrapscrap",
+      "appid": "5279840",
+      "name": "SCRAPSCRAP",
+      "name_cn": null,
+      "description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
+      "release_date": "2026-12-01",
+      "genres": [
+        "模拟"
+      ],
+      "tags": [
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "完全支持控制器",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "可调整难度",
+        "无需应对快速反应事件",
+        "随时保存",
+        "立体声",
+        "环绕声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Maison Bap",
+      "publisher": "Maison Bap",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a9c8fd60a0024e6875d7c30a2b66dbe996623bd5/header.jpg?t=1796141133",
+      "steam_url": "https://store.steampowered.com/app/5279840",
+      "product_family_identity": "appid:5279840",
+      "product_family_appid": "5279840",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-02",
+          "peak": 3526
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《SCRAPSCRAP》让你当一台留在废弃星球上的清洁机器人。砸烂旧汽车、炉子和电视，把满地废铁压成块，再用回收的材料换更省力的工具。",
+      "reference_frame": "《幻兽帕鲁》玩家熟悉把采集交给伙伴、自己再去处理瓶颈的节奏。这里接手劳动的是小机器人，玩家仍能亲手拆垃圾；没有抓宠这一步，目标集中在把眼前的废品山一点点清掉。",
+      "for_players": "适合喜欢拆东西、清空场地，再花收益把下一轮劳动变轻松的人。进步能直接看见：旧物越堆越少，工具和帮手越来越好用。",
+      "not_for_players": "如果你希望频繁遇到新谜题、精细战斗或剧情分支，反复拆解、搬运和升级可能很快变成重复劳动。",
+      "star_reason": "12 月 2 日本地观测峰值为 3,526，首次进入当前观察窗口。前序候选触及重复摘星限制后，本作顺延首次摘星。当天快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "先把大件垃圾打碎，再搬到压机里压成垃圾块。原本挡路的东西变成材料，地面也随之露出来。",
+        "把垃圾块叠上动力压机，用材料升级搬运量和拆解能力。想快点清空下一片，就看看该先增强自己，还是造机器人帮手。",
+        "继续拆更大一堆废品，试用磁铁和冲击波等工具；也可以喊上两位朋友，三个人一起收拾。"
+      ],
+      "content_length": 452
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-02T14:10:40+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 9,
+          "inspected_count": 13,
+          "top_views": 321637,
+          "search_url": "https://www.youtube.com/results?search_query=SCRAPSCRAP",
+          "sources": [
+            {
+              "title": "I Played 100% of SCRAPSCRAP",
+              "url": "https://www.youtube.com/watch?v=ifbuQxm5qGw",
+              "published_on": "2026-12-02"
+            },
+            {
+              "title": "I Built a Bot Army to Clean Up a Scrapyard | ScrapScrap Playtest",
+              "url": "https://www.youtube.com/watch?v=MfPqvSjK1k0",
+              "published_on": "2026-11-30"
+            },
+            {
+              "title": "I Cleaned 100% Of Earh's Trash In SCRAPSCRAP",
+              "url": "https://www.youtube.com/watch?v=8-KgamrrNZI",
+              "published_on": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 2,
+          "inspected_count": 30,
+          "top_views": 258,
+          "search_url": "https://search.bilibili.com/all?keyword=SCRAPSCRAP",
+          "sources": [
+            {
+              "title": "《 SCRAPSCRAP 》废料废料 12.2日新游 支持双人联机游玩 扮演一台被留下来清理人类全部垃圾的孤独机器人",
+              "url": "https://www.bilibili.com/video/BV1ZM1zzuESM/",
+              "published_on": "2026-12-02"
+            },
+            {
+              "title": "致敬机器人总动员！新游 SCRAPSCRAP 怎么玩 游戏介绍+下载教程+联机掉线/进不去房间/卡顿延迟高解决办法",
+              "url": "https://www.bilibili.com/video/BV15B16zBE8K/",
+              "published_on": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Desktop Wallet Heroes",
+        "appid": "5052450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/5052450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
