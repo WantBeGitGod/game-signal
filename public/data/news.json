@@ -1,7 +1,305 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-10T10:08:47.911335+00:00",
+  "generated_at": "2026-12-02T14:10:02.028998+00:00",
   "events": [
+    {
+      "id": 218,
+      "title": "《World of Warcraft: Midnight》12.1.7更新“Echos des Weltenkerns”上线",
+      "summary": "《World of Warcraft: Midnight》推出12.1.7内容更新“Echos des Weltenkerns”：新增重返Dornogal的故事战役，玩家与Arator、Brinthe、Dagran、Brann同行，准备在Worldsoul直面Xal'atath；另加入围绕Jaina、Thrall、泰坦与Tyr的角色故事线，以及为期八周的Timewalking副本轮换。",
+      "topics": [
+        "Blizzard Entertainment",
+        "World of Warcraft: Midnight"
+      ],
+      "kind": "major_update",
+      "created_at": "2026-12-02T14:09:22.991345+00:00",
+      "updated_at": "2026-12-02T14:09:22.991345+00:00",
+      "content_updated_at": "2026-12-02T14:09:22.991345+00:00",
+      "reported_at": "2026-12-02T13:14:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gameswelt.de/world-of-warcraft/news/echos-des-weltenkerns-das-steckt-im-neuen-inhalts-update-335646",
+          "title": "World of WarCraft: Midnight - Echos des Weltenkerns - das steckt im neuen Inhalts-Update",
+          "published_at": "2026-12-02T13:14:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 228,
+          "text": "《World of WarCraft: Midnight》推出内容更新12.1.7“Echos des Weltenkerns”，加入重返Dornogal的新故事战役，玩家将与Arator、Brinthe、Dagran、Brann同行，准备直面Xal'atath；同时新增围绕Jaina、Thrall、泰坦与Tyr的“Lehrensuche”，玩家与Li Li Sturmbräu一同了解这些角色与历史人物的故事；Timewalking副本轮换回归，为期八周。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gameswelt.de/world-of-warcraft/news/echos-des-weltenkerns-das-steckt-im-neuen-inhalts-update-335646",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:09:22.991461+00:00",
+          "source_published_at": "2026-12-02T13:14:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "title": "《Blasphemous II》宣布 2027 年 3 月登陆 iOS 和 Android",
+      "summary": "The Game Kitchen 宣布《Blasphemous II》将于 2027 年 3 月推出 iOS 和 Android 版本，移动版将直接包含 Mea Culpa 扩展内容，故事围绕忏悔者在新奇迹之子诞生后展开。",
+      "topics": [
+        "Blasphemous II",
+        "The Game Kitchen"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-02T14:09:17.740418+00:00",
+      "updated_at": "2026-12-02T14:09:17.740418+00:00",
+      "content_updated_at": "2026-12-02T14:09:17.740418+00:00",
+      "reported_at": "2026-12-02T13:16:11+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://noisypixel.net/blasphemous-ii-ios-android-march-2027-mea-culpa/",
+          "title": "Blasphemous II Launches on iOS and Android in March 2027 With Mea Culpa Expansion Included",
+          "published_at": "2026-12-02T13:16:11+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 227,
+          "text": "开发商 The Game Kitchen 宣布《Blasphemous II》将于 2027 年 3 月登陆 iOS 和 Android；移动版从一开始就包含 Mea Culpa 扩展内容，剧情延续忏悔者（Penitent One）在新奇迹之子诞生传闻后的故事。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://noisypixel.net/blasphemous-ii-ios-android-march-2027-mea-culpa/",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:09:17.740577+00:00",
+          "source_published_at": "2026-12-02T13:16:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "title": "Xbox Game Pass 公布 2026 年 12 月上半月 12 款入库游戏",
+      "summary": "微软确认 Xbox Game Pass 在 2026 年 12 月上半月新增 12 款游戏。《The Outer Worlds 2》于 12 月 2 日入库，覆盖云端、Xbox Series X/S、掌机与 PC；《The Precinct》12 月 8 日、《Schedule I》12 月 10 日、《Doki Doki Literature Club Plus!》12 月 15 日陆续加入。《The Outlast Trials》与《Hela: of Mice & Magic》现已可玩，订阅玩家可据此安排回归与试玩时间。",
+      "topics": [
+        "Xbox Game Pass",
+        "Microsoft",
+        "The Outer Worlds 2",
+        "The Precinct",
+        "Schedule I",
+        "Doki Doki Literature Club Plus!"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-02T14:09:05.202305+00:00",
+      "updated_at": "2026-12-02T14:09:05.202305+00:00",
+      "content_updated_at": "2026-12-02T14:09:05.202305+00:00",
+      "reported_at": "2026-12-02T13:36:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gameswelt.de/xbox-series-x-s/news/the-outer-worlds-2-mehr-erste-neuzugaenge-im-dezember-335647",
+          "title": "Xbox Game Pass - The Outer Worlds 2 & mehr - erste Neuzugänge im Dezember",
+          "published_at": "2026-12-02T13:36:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 226,
+          "text": "微软确认 Xbox Game Pass 在 2026 年 12 月上半月新增 12 款游戏，包括《The Outer Worlds 2》（12 月 2 日，云端、Xbox Series X/S、掌机、PC）、《The Precinct》（12 月 8 日）、《Schedule I》（12 月 10 日）、《Doki Doki Literature Club Plus!》（12 月 15 日）等；《The Outlast Trials》《Hela: of Mice & Magic》已可游玩。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gameswelt.de/xbox-series-x-s/news/the-outer-worlds-2-mehr-erste-neuzugaenge-im-dezember-335647",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:09:05.202460+00:00",
+          "source_published_at": "2026-12-02T13:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "title": "分析称 Steam 生成式 AI 披露游戏数量持续上升，11 月新游中 83% 未达 10 人同时在线",
+      "summary": "据 Eurogamer 引述 Alinea Analytics 的分析，2026 年 11 月 Steam 发行 11,127 款游戏，其中 230 款在商店页披露使用生成式 AI；该数字自 2025 年 1 月的 40 款增长约六倍，且披露属自愿，实际数量可能更多。报道同时指出，当月仅 17% 的新游曾达到同时在线 10 人以上，认为新作数量膨胀加剧了 Steam 的发现难题。",
+      "topics": [
+        "Valve",
+        "Steam",
+        "Alinea Analytics"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-02T14:08:56.219445+00:00",
+      "updated_at": "2026-12-02T14:08:56.219445+00:00",
+      "content_updated_at": "2026-12-02T14:08:56.219445+00:00",
+      "reported_at": "2026-12-02T13:44:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+          "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+          "published_at": "2026-12-02T13:44:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 225,
+          "text": "据 Alinea Analytics 分析，2026 年 11 月 Steam 上共发行 11,127 款游戏，其中 230 款在商店页标注了生成式 AI 使用披露；该数据自 2025 年 1 月的 40 款起持续追踪，披露数量已增长约六倍，且披露为自愿性质，实际含 AI 内容的游戏预计更多。同月仅 17% 的新游达到同时在线 10 人以上，83% 未达这一低门槛。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:08:56.220066+00:00",
+          "source_published_at": "2026-12-02T13:44:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "title": "《Another Eden》将于12月3日推出《SaGa》联动活动",
+      "summary": "《Another Eden: The Cat Beyond Time and Space》将在2026年12月3日随3.18.0版本上线《SaGa》系列联动活动「SaGa of the Shrouded Spire」，通关主线第13章后可参与，活动五年内可玩。玩家能通过任务招募Asellus、Polka与Gustave，并在通关后挑战Seven Heroes。官方直播还提到未来将加入剧情三倍速、Cat Express Deluxe及队伍编成界面改版等便利功能。",
+      "topics": [
+        "Another Eden: The Cat Beyond Time and Space",
+        "SaGa",
+        "Wright Flyer Studios",
+        "Square Enix"
+      ],
+      "kind": "major_update",
+      "created_at": "2026-12-02T14:08:49.705487+00:00",
+      "updated_at": "2026-12-02T14:08:49.705487+00:00",
+      "content_updated_at": "2026-12-02T14:08:49.705487+00:00",
+      "reported_at": "2026-12-02T14:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.siliconera.com/another-eden-getting-saga-characters-and-crossover/",
+          "title": "Another Eden Getting SaGa Characters and Crossover",
+          "published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 224,
+          "text": "《Another Eden: The Cat Beyond Time and Space》将于2026年12月3日随3.18.0版本推出与《SaGa》系列的联动活动「SaGa of the Shrouded Spire」，玩家需通关主线第13章才能参与，活动开启后五年内可游玩；活动中可通过任务招募Asellus、Polka与Gustave，并解锁与Seven Heroes的战斗。官方直播同时公布未来将加入剧情三倍速（订阅Guide of the Heavens）、Cat Express Deluxe与队伍编成界面改版等便利功能。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.siliconera.com/another-eden-getting-saga-characters-and-crossover/",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:08:49.705980+00:00",
+          "source_published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "title": "Women-Led Games Showcase 12 月 9 日回归，五款全球首发随 TGA 版本登场",
+      "summary": "Women-Led Games Showcase 将于 2026 年 12 月 9 日举办 The Game Awards 版本，展示 40 多款女性主导或女性占多数团队开发的游戏，包含五款全球首发和新作公布，六款作品随展会 Steam 活动同步发售；直播于太平洋时间下午 4 点在 Women-Led Games 与 TGA 的 YouTube、Twitch 频道播出，并在 IGN、GameSpot 同步转播。Heidi's Legacy、Ledgerbound、Oh Apollo!、Lost & Found: A This Bed We Made Story 等将带来更新，Drawnsters 与 Wish Upon a Llama 确认直播期间发售。",
+      "topics": [
+        "Women-Led Games Showcase",
+        "The Game Awards",
+        "Humble Reeds",
+        "OmniMegaSuperCorp",
+        "Pillow Fight",
+        "Imugi",
+        "Blue Backpack",
+        "Lowbirth Games",
+        "Whitethorn Games",
+        "Landfall Publishing",
+        "Patch Magazine"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-02T14:08:44.711129+00:00",
+      "updated_at": "2026-12-02T14:08:44.711129+00:00",
+      "content_updated_at": "2026-12-02T14:08:44.711129+00:00",
+      "reported_at": "2026-12-02T14:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://gamesbeat.com/women-led-games-showcase-announces-five-world-premieres-for-the-game-awards-edition-2026/",
+          "title": "Women-led games showcase announces five world premieres for The Game Awards edition 2026",
+          "published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 223,
+          "text": "Women-Led Games Showcase 将于 2026 年 12 月 9 日回归，作为 The Game Awards 版本，展示 40 多款由女性主导或女性占多数的开发团队制作的游戏，包含五款全球首发、新作公布，以及六款随展会 Steam 活动同步发售的作品；直播从太平洋时间下午 4 点（东部时间晚 7 点）开始，在 Women-Led Games 与 The Game Awards 的 YouTube、Twitch 频道播出，并在 IGN、GameSpot 同步转播；由 Estefi Varela 主持，将带来 Heidi's Legacy、Ledgerbound、Oh Apollo!、Lost & Found: A This Bed We Made Story 等作品更新，Imugi 也将带来一款全球首发；Pillow Fight 的 Drawnsters 与 Whitethorn Games 的 Wish Upon a Llama 确认在直播期间发售；Patch Magazine 将通过限时 Patch Pack 活动送出奖品。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://gamesbeat.com/women-led-games-showcase-announces-five-world-premieres-for-the-game-awards-edition-2026/",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:08:44.711226+00:00",
+          "source_published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "title": "GamesRadar 编辑试玩《Grand Theft Auto VI》15小时体验：世界反应与警察系统",
+      "summary": "GamesRadar 作者撰文讲述首次游玩《Grand Theft Auto VI》约15小时的体验：开场 Jason 与 Lucia 的感情戏与电影化演出出乎意料，Leonida 会对玩家行为产生连锁反应——偷走动物公园面包车后被追、误入围栏遭鳄鱼袭击并引来警察；车辆手感厚重、驾驶有难度，被激怒的警察会找掩体、呼叫增援并追踪车辆与外貌，作者称在无作为情况下拿到4颗通缉星。文章为个人试玩体验，未给出评分。",
+      "topics": [
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "GamesRadar"
+      ],
+      "kind": "review",
+      "created_at": "2026-12-02T14:08:35.990180+00:00",
+      "updated_at": "2026-12-02T14:08:35.990180+00:00",
+      "content_updated_at": "2026-12-02T14:08:35.990180+00:00",
+      "reported_at": "2026-12-02T14:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/after-15-hours-in-gta-6-im-falling-in-love-with-a-series-ive-avoided-my-whole-life/",
+          "title": "After 15 hours in GTA 6, I’m falling in love with a series I've avoided my whole life",
+          "published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 222,
+          "text": "GamesRadar 作者在游玩《Grand Theft Auto VI》约15小时后写出体验文章，称此前一直回避该系列，实际游玩后对系列的负面印象被打破；文中称游戏开场的 Jason 与 Lucia 感情戏和电影化表现出乎意料，Leonida 世界会对玩家行为产生连锁反应，偷走动物公园面包车后遭追赶、误入围栏被鳄鱼袭击并引来警察，驾车手感厚重且驾驶有难度，被激怒的警察会找掩体、呼叫增援并追踪车辆与外貌，文中也提到自己在没有作为的情况下拿到4颗通缉星。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gamesradar.com/games/grand-theft-auto/after-15-hours-in-gta-6-im-falling-in-love-with-a-series-ive-avoided-my-whole-life/",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:08:35.990857+00:00",
+          "source_published_at": "2026-12-02T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "title": "《ARMED FRAME》宣布通过 Steam 发布审核，进入打磨阶段",
+      "summary": "个人开发者HitryLogy在X上宣布，PC（Steam）机甲动作游戏《ARMED FRAME》已获得商店发布批准，内部已可随时发布，但当前仍先进行打磨以保证无压力游玩。该作原定2027年推出，至今仍面向2027年PC（Steam）开发中，报道据此推测发售临近。",
+      "topics": [
+        "HitryLogy",
+        "ARMED FRAME",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-02T14:08:27.658667+00:00",
+      "updated_at": "2026-12-02T14:08:27.658667+00:00",
+      "content_updated_at": "2026-12-02T14:08:27.658667+00:00",
+      "reported_at": "2026-12-02T14:00:02+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/02/175602.html",
+          "title": "ムフフな一人称視点で話題のメカACT『ARMED FRAME』ストアのリリース承認を報告！ブラッシュアップ段階に移行で発売近いか",
+          "published_at": "2026-12-02T14:00:02+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 221,
+          "text": "个人开发者HitryLogy（匕）在X上宣布，PC（Steam）机甲动作游戏《ARMED FRAME》已获得商店发布批准，商店内部已处于随时可发布状态，但开发者表示接下来会进行打磨，以带来无压力的游玩体验；该作原定2027年发售，现仍面向2027年PC（Steam）开发中。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/02/175602.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-02T14:08:27.658836+00:00",
+          "source_published_at": "2026-12-02T14:00:02+00:00"
+        }
+      ]
+    },
     {
       "id": 209,
       "title": "Nexon 公布 2026 第三季度财报，《ARC Raiders》累计销量突破 1700 万份",
