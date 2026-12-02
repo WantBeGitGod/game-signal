@@ -1,44 +1,46 @@
 <template>
   <section class="daily-cover">
-    <header class="daily-dateline"><strong>今日之星</strong><time :datetime="issue.date">{{ issue.date }}</time></header>
-    <div class="daily-lead">
-      <figure v-if="art && !mainCoverFailed" class="lead-art">
-        <img :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
-        <figcaption v-if="!issue.hero_image">图片来自 Steam 商店</figcaption>
-      </figure>
-      <div class="daily-cover-copy">
-        <div class="cover-kicker">
-          <SignalTag :type="starSignal.type" :label="starSignal.label" />
-          <SignalTag v-for="label in starSignal.secondary_labels || []" :key="label" :type="starSignal.type" :label="label" secondary />
-        </div>
-        <h1>{{ displayGameName(starSignal.game) }}</h1>
-        <p class="cover-deck">{{ home && starSignal.quick_take ? starSignal.quick_take.positioning : starSignal.fact_summary }}</p>
-        <div class="cover-metrics">
-          <div>
-            <span>{{ peakMetricLabel }}</span>
-            <strong>{{ formatNumber(Number(starSignal.metrics.current_peak)) }}</strong>
+    <div class="cover-spread">
+      <header class="daily-dateline"><strong><Star :size="18" fill="currentColor" aria-hidden="true" />今日之星</strong><time :datetime="issue.date">{{ issue.date }}</time></header>
+      <div class="daily-lead">
+        <figure v-if="art && !mainCoverFailed" class="lead-art">
+          <img :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
+          <figcaption v-if="!issue.hero_image">图片来自 Steam 商店</figcaption>
+        </figure>
+        <div class="daily-cover-copy">
+          <div class="cover-kicker">
+            <SignalTag :type="starSignal.type" :label="starSignal.label" />
+            <SignalTag v-for="label in starSignal.secondary_labels || []" :key="label" :type="starSignal.type" :label="label" secondary />
           </div>
-          <div>
-            <span>规则评分</span>
-            <strong>{{ starSignal.score.toFixed(1) }}</strong>
+          <h1>{{ displayGameName(starSignal.game) }}</h1>
+          <p class="cover-deck">{{ home && starSignal.quick_take ? starSignal.quick_take.positioning : starSignal.fact_summary }}</p>
+          <div class="cover-metrics">
+            <div>
+              <span>{{ peakMetricLabel }}</span>
+              <strong>{{ formatNumber(Number(starSignal.metrics.current_peak)) }}</strong>
+            </div>
+            <div>
+              <span>规则评分</span>
+              <strong>{{ starSignal.score.toFixed(1) }}</strong>
+            </div>
+            <div>
+              <span>累计摘星</span>
+              <strong>{{ starAppearanceLabel }}</strong>
+            </div>
           </div>
-          <div>
-            <span>累计摘星</span>
-            <strong>{{ starAppearanceLabel }}</strong>
-          </div>
-        </div>
 
-        <NuxtLink v-if="!home" :to="`/issues/${issue.date}#main-signal`" class="command-link">
-          查看数据与速读
-          <ArrowUpRight :size="18" />
-        </NuxtLink>
+          <NuxtLink v-if="!home" :to="`/issues/${issue.date}#main-signal`" class="command-link">
+            查看数据与速读
+            <ArrowUpRight :size="18" />
+          </NuxtLink>
+        </div>
       </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import { ArrowUpRight } from "lucide-vue-next"
+import { ArrowUpRight, Star } from "lucide-vue-next"
 import type { DailyIssue } from "~/types/public"
 
 const props = defineProps<{ issue: DailyIssue; home?: boolean }>()

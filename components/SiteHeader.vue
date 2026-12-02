@@ -1,7 +1,7 @@
 <template>
   <header class="site-header">
     <NuxtLink to="/" class="brand" aria-label="Game Signal 首页">
-      <Activity class="brand-mark" :size="25" aria-hidden="true" />
+      <img src="~/assets/images/signal-press.webp" alt="" class="brand-mark" width="74" height="74" />
       <span>
         <strong>游戏信号</strong>
         <small>GAME SIGNAL</small>
@@ -24,5 +24,5 @@
 </template>
 
 <script setup lang="ts">
-import { Activity, UserRound } from "lucide-vue-next"
+import { UserRound } from "lucide-vue-next"
 </script>

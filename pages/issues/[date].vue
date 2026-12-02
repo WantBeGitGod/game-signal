@@ -1,22 +1,24 @@
 <template>
-  <div v-if="issue" class="page-shell">
+  <div v-if="issue">
     <DailyCover :issue="issue" />
-    <section id="main-signal" class="issue-body">
-      <div class="section-heading">
-        <div>
-          <h2>今日之星</h2>
+    <div class="page-shell">
+      <section id="main-signal" class="issue-body">
+        <div class="section-heading">
+          <div>
+            <h2>今日之星</h2>
+          </div>
+          <span class="data-note">规则评分 {{ starSignal.score.toFixed(1) }}</span>
         </div>
-        <span class="data-note">规则评分 {{ starSignal.score.toFixed(1) }}</span>
-      </div>
-      <SignalCard :signal="starSignal" />
-      <PlatformAttention v-if="starSignal.platform_attention" :attention="starSignal.platform_attention" />
-      <DailyStarQuickTake v-if="starSignal.quick_take" :brief="starSignal.quick_take" :selection-note="starSignal.selection_note" :selection-context="starSignal.selection_context" />
-      <CommunityNotes :issue-date="issue.date" :appid="starSignal.game.appid" />
-    </section>
-    <aside class="source-note">
-      <Database :size="20" />
-      <p>公开日更只保留一个今日之星。候选池进入私有编辑包和周刊复选，只有入选游戏才会获得完整 Article。</p>
-    </aside>
+        <SignalCard :signal="starSignal" />
+        <PlatformAttention v-if="starSignal.platform_attention" :attention="starSignal.platform_attention" />
+        <DailyStarQuickTake v-if="starSignal.quick_take" :brief="starSignal.quick_take" :selection-note="starSignal.selection_note" :selection-context="starSignal.selection_context" />
+        <CommunityNotes :issue-date="issue.date" :appid="starSignal.game.appid" />
+      </section>
+      <aside class="source-note">
+        <Database :size="20" />
+        <p>公开日更只保留一个今日之星。候选池进入私有编辑包和周刊复选，只有入选游戏才会获得完整 Article。</p>
+      </aside>
+    </div>
   </div>
 </template>
 

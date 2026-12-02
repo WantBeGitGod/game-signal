@@ -4,7 +4,11 @@
 
 视觉规范见仓库根目录的 [DESIGN.md](../DESIGN.md)。
 
+共用刊头由原创木刻风电视刊标、中英文刊名和主导航组成。首页头条采用通栏深紫底，读到正文时回到纸白底。编号仅用于真实刊期。
+
 首页先展示今日之星、刊期、游戏原图、定位和三项指标。桌面端左侧进入完整游戏速读，右侧列出近期不同游戏的摘星记录和平台关注样本。手机端先读封面和速读，再依次进入往日之星和平台关注。读者可从速读末尾查看当期数据、来源和 Steam 页面。近期有符合条件的资讯时，首页继续展示资讯，随后为文章、周刊入口与采集状态。
+
+参考了 2011 年 Kill Screen 的主文与侧栏关系、Rock Paper Shotgun 在 2018 年对大图和手机阅读的处理，以及创刊于 2018 年的 APWOT 以插画建立刊物身份的做法。[Kill Screen 网页存档](https://www.supremecourt.gov/opinions/URLs_Cited/OT2010/08-1448/08-1448-2.PDF) · [RPS 主编访谈](https://www.pcgamesinsider.biz/interviews-and-opinion/67468/from-1873-to-2018-why-rock-paper-shotgun-has-gone-for-a-new-look/) · [APWOT 的前两期](https://apwot.com/about)
 
 资讯按日期分组，保留范围、类别、主题和关键词筛选。时间轴按年份和日期排列，节点详情保留官方依据。文章、往日之星、周刊与游戏档案使用同一套标题、正文和辅助文字层级。宽表在表格区域内横向滚动，长文章保持较窄的阅读宽度。
 
@@ -12,7 +16,7 @@
 
 ## 本次改版的 Git 基线
 
-本地标签 `baseline/site-before-de-slop-20261201` 指向改版前的 `72eceef`。本次设计使用 `codex/site-editorial-redesign` 分支。用 `git diff baseline/site-before-de-slop-20261201...codex/site-editorial-redesign` 查看改版内容。合入后如需回退，可对设计提交执行 `git revert <设计提交>`，随后重新生成站点。这会保留同一期间发布的游戏内容。
+本轮视觉调整以前的纯排版版为 `53e3973`。本地标签 `baseline/site-before-de-slop-20261201` 指向改版前的 `72eceef`。本次设计使用 `codex/site-editorial-redesign` 分支。用 `git diff baseline/site-before-de-slop-20261201...codex/site-editorial-redesign` 查看改版内容。合入后如需回退，可对设计提交执行 `git revert <设计提交>`，随后重新生成站点。这会保留同一期间发布的游戏内容。
 
 ## Local review
 

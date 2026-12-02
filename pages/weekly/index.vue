@@ -6,12 +6,12 @@
     </header>
     <div v-if="manifest?.issues.length" class="weekly-shelf">
       <NuxtLink v-for="issue in manifest.issues" :key="issue.slug" :to="`/weekly/${issue.slug}`" class="weekly-cover-card">
+        <span class="weekly-folio"><span>第</span> <b>{{ String(issue.issue_number).padStart(3, "0") }}</b> <span>期</span></span>
         <div class="weekly-cover-heading">
-          <span>第 {{ String(issue.issue_number).padStart(3, "0") }} 期</span>
           <h2>{{ formatWeeklyTitle(issue.title) }}</h2>
+          <p>{{ issue.summary }}</p>
+          <time>{{ issue.week_start }} — {{ issue.week_end }}</time>
         </div>
-        <p>{{ issue.summary }}</p>
-        <strong>覆盖 {{ issue.week_start }} - {{ issue.week_end }}</strong>
       </NuxtLink>
     </div>
     <div v-else class="empty-state">
