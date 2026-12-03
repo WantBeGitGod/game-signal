@@ -1,7 +1,154 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T14:10:02.028998+00:00",
+  "generated_at": "2026-12-03T10:10:34.154769+00:00",
   "events": [
+    {
+      "id": 225,
+      "title": "Rob Nelson 谈《Grand Theft Auto VI》从三主角转向情侣主角的设计演变",
+      "summary": "Rockstar North 联合工作室负责人 Rob Nelson 在接受 Slate 采访时表示，团队最初计划像《GTA 5》那样为《Grand Theft Auto VI》设计三名各有独立生活的主角，随后改为单一主角，最终定为 Jason 与 Lucia 一对情侣，并称这是决定游戏的“顿悟时刻”。Eurogamer 指出，本作叙事围绕这对情侣展开，而非多条独立故事线偶尔交汇。",
+      "topics": [
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "Rockstar North",
+        "Rob Nelson"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-03T10:10:24.171801+00:00",
+      "updated_at": "2026-12-03T10:10:24.171801+00:00",
+      "content_updated_at": "2026-12-03T10:10:24.171801+00:00",
+      "reported_at": "2026-12-03T09:32:20+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+          "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+          "published_at": "2026-12-03T09:32:20+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 235,
+          "text": "Rockstar North 联合工作室负责人 Rob Nelson 在接受 Slate 采访时透露，团队最初打算像《GTA 5》一样为《Grand Theft Auto VI》设计三名各有独立生活的主角，后来转向“只有一名主角”再转向“一对情侣”，并称这是决定游戏的“顿悟时刻”；Eurogamer 称游戏叙事围绕 Jason 与 Lucia 这对情侣展开，而非两条偶尔交汇的独立故事线。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+          "action": "create_event",
+          "recorded_at": "2026-12-03T10:10:24.172357+00:00",
+          "source_published_at": "2026-12-03T09:32:20+00:00"
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "title": "《雷曼：传奇再叙》实机评测：3D 重制保留原作关卡，新增第六国度与音乐关卡",
+      "summary": "GameCores 作者游玩 Steam 版《雷曼：传奇再叙》十余小时后给出正面评价：Snowdrop 引擎的 3D 重制基本保留原版五个国度的关卡结构，光影与纵深增强且不影响平台辨识度，运行稳定；新增四个音乐关卡、四个骑龙轨道射击关卡和第六国度“青灰死地”及“仙女光辉”能力；加入黄金之心、仙女辅助等降低门槛的机制，支持四人本地合作与“功夫足球EVO”，全程中文配音，并附赠增强版《雷曼：起源》。作者认为新增内容足以成为老玩家重温的理由，文章未给出评分。",
+      "topics": [
+        "Ubisoft",
+        "Rayman Legends",
+        "雷曼：传奇再叙"
+      ],
+      "kind": "review",
+      "created_at": "2026-12-03T10:10:13.547507+00:00",
+      "updated_at": "2026-12-03T10:10:13.547507+00:00",
+      "content_updated_at": "2026-12-03T10:10:13.547507+00:00",
+      "reported_at": "2026-12-03T09:47:11+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223077",
+          "title": "有些快乐并不过时：小评《雷曼：传奇再叙》",
+          "published_at": "2026-12-03T09:47:11+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 234,
+          "text": "GameCores 作者在 Steam 版《雷曼：传奇再叙》上游玩十余小时后给出正面评价：Snowdrop 引擎的 3D 重制基本保留原版五个国度的关卡结构，光影与纵深增强且不影响平台辨识度，运行表现稳定；新增四个音乐关卡、四个骑龙轨道射击关卡与第六国度“青灰死地”及“仙女光辉”能力；加入黄金之心与仙女辅助等降低难度的手段；支持最多四人本地合作与规则自定义的“功夫足球EVO”，全程中文配音，并附赠增强版《雷曼：起源》（首次官方中文）。作者认为新增内容足以成为老玩家重温的理由，但文章未给出评分。",
+          "evidence_kind": "review",
+          "source_url": "https://www.gcores.com/articles/223077",
+          "action": "create_event",
+          "recorded_at": "2026-12-03T10:10:13.548070+00:00",
+          "source_published_at": "2026-12-03T09:47:11+00:00"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "title": "PlayStation Partner Awards 2026 Japan Asia 获奖名单公布",
+      "summary": "索尼互动娱乐于12月3日举办第32届 PlayStation Partner Awards 2026 Japan Asia，按2025年10月至2026年9月的销售实绩表彰日本及亚洲开发的 PlayStation 作品，共设7个部门。GRAND AWARD 由《ARC Raiders》《红色沙漠》和《BIOHAZARD requiem》获得，获奖团队均在现场发表感言。其余部门奖项一并公布。",
+      "topics": [
+        "Sony Interactive Entertainment",
+        "PlayStation Partner Awards",
+        "ARC Raiders",
+        "红色沙漠",
+        "生化危机：安魂曲"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-03T10:10:00.518396+00:00",
+      "updated_at": "2026-12-03T10:10:00.518396+00:00",
+      "content_updated_at": "2026-12-03T10:10:00.518396+00:00",
+      "reported_at": "2026-12-03T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/news/2161731.html",
+          "title": "「バイオハザード レクイエム」がGRAND AWARDに輝く！プレステ「パートナーアワード2026」受賞タイトルを一挙公開",
+          "published_at": "2026-12-03T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 231,
+          "text": "索尼互动娱乐于2026年12月3日举办 PlayStation Partner Awards 2026 Japan Asia（第32届），基于2025年10月至2026年9月的销售实绩，对日本及亚洲地区开发的 PlayStation 作品颁奖，共设7个部门。GRAND AWARD 授予《ARC Raiders》（Nexon/Embark Studios）、《红色沙漠》（Pearl Abyss）与《BIOHAZARD requiem》（卡普空）；获奖方在现场发表感言。",
+          "evidence_kind": "syndication",
+          "source_url": "https://game.watch.impress.co.jp/docs/news/2161731.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-03T10:10:00.518763+00:00",
+          "source_published_at": "2026-12-03T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "title": "《红色沙漠》总监称系列化构想存在，开发重心转向《DokeV》",
+      "summary": "Pearl Abyss 开发总监赵永贤在 PlayStation Partner Awards 2026 Japan Asia 的媒体联合采访中表示，《红色沙漠》系列化构想「当然有」，但时期和类型尚未决定。他同时说明主开发团队已把重心移向《DokeV》，今后难以维持与以往相同的更新速度，已有计划待合适时机公布；除《DokeV》外还有 3～4 款作品在准备中。",
+      "topics": [
+        "Pearl Abyss",
+        "红色沙漠",
+        "DokeV"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-03T10:09:48.420209+00:00",
+      "updated_at": "2026-12-03T10:09:48.420209+00:00",
+      "content_updated_at": "2026-12-03T10:09:48.420209+00:00",
+      "reported_at": "2026-12-03T10:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/03/175638.html",
+          "title": "『紅の砂漠』シリーズ化の構想は「もちろんある」―次回作『ドケビ』に開発の比重を移し、さらに3～4本のタイトルも計画中【PS Partner Awardsインタビュー】",
+          "published_at": "2026-12-03T10:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 229,
+          "text": "Pearl Abyss 开发总监赵永贤在 PlayStation Partner Awards 2026 Japan Asia 期间接受媒体联合采访表示，《红色沙漠》系列化构想「当然有」，但时期与类型尚未决定；主开发团队已把开发重心转向《DokeV》，因此今后难以维持此前同样的更新速度，已有多项计划但会在合适时机公布。他还称除《DokeV》外另有 3～4 款作品在准备中。",
+          "evidence_kind": "original_reporting",
+          "source_url": "http://www.gamespark.jp/article/2026/12/03/175638.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-03T10:09:48.420638+00:00",
+          "source_published_at": "2026-12-03T10:00:03+00:00"
+        }
+      ]
+    },
     {
       "id": 218,
       "title": "《World of Warcraft: Midnight》12.1.7更新“Echos des Weltenkerns”上线",
