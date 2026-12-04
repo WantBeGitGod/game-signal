@@ -1,0 +1,48 @@
+{
+  "slug": "warhammer-40-000-dawn-of-war-iv",
+  "appid": "2272360",
+  "name": "Warhammer 40,000: Dawn of War IV",
+  "name_cn": null,
+  "description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
+  "release_date": "2026-12-03",
+  "genres": [
+    "动作",
+    "策略"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "玩家对战",
+    "线上玩家对战",
+    "合作",
+    "在线合作",
+    "Steam 成就",
+    "Steam 集换式卡牌",
+    "视角舒适度",
+    "可选颜色",
+    "自定义音量控制",
+    "可调整难度",
+    "#category_playable_at_your_own_pace",
+    "无需应对快速反应事件",
+    "随时保存",
+    "立体声",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "KING Art",
+  "publisher": "Deep Silver",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796377260",
+  "steam_url": "https://store.steampowered.com/app/2272360",
+  "product_family_identity": "appid:2272360",
+  "product_family_appid": "2272360",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-04",
+      "peak": 62950
+    }
+  ]
+}
