@@ -1,7 +1,232 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T10:10:34.154769+00:00",
+  "generated_at": "2026-12-04T10:11:24.781454+00:00",
   "events": [
+    {
+      "id": 234,
+      "title": "浣熊合作盗窃游戏《Dumpster Gang》登陆 PC 并加入 PC Game Pass",
+      "summary": "Curve Games 于 12 月 4 日发行 Coyote House Games 开发的《Dumpster Gang》，登陆 Steam 与 Microsoft Store，并加入 PC Game Pass。玩家扮演浣熊，单人或在四人合作中潜入住宅、农场、学校、办公室完成堵马桶、煮咖啡等目标并偷走物品，同时躲避会追捕的浣熊驱除业者，被抓两次任务失败。Steam 同时在线峰值约 4600 人，约百条评测中 99% 好评；12 月 18 日前 15% 折扣售价 1062 日元，主机版计划 2027 年 3 月推出。",
+      "topics": [
+        "Curve Games",
+        "Coyote House Games",
+        "Dumpster Gang",
+        "Steam",
+        "Microsoft Store",
+        "PC Game Pass"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-04T10:11:15.388157+00:00",
+      "updated_at": "2026-12-04T10:11:15.388157+00:00",
+      "content_updated_at": "2026-12-04T10:11:15.388157+00:00",
+      "reported_at": "2026-12-04T09:56:06+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261204-482795/",
+          "title": "最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。人様のものを投げて盗む害獣ごっこ、Steam定番マルチプレイの新候補に",
+          "published_at": "2026-12-04T09:56:06+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 245,
+          "text": "Curve Games 于 2026 年 12 月 4 日发行 Coyote House Games 开发的浣熊盗窃沙盒游戏《Dumpster Gang》，登陆 PC（Steam/Microsoft Store）并加入 PC Game Pass；支持单人及最多四人线上合作，玩家需在住宅、农场、学校、办公室等关卡完成倒垃圾箱、堵马桶、煮咖啡等目标并偷走物品带回巢穴，同时躲避巡查的浣熊驱除业者，被抓两次即任务失败。Steam 同时在线峰值约 4600 人，约 100 条用户评测中 99% 好评，12 月 18 日前 15% 折扣售价 1062 日元，主机版计划 2027 年 3 月推出。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://automaton-media.com/articles/newsjp/20261204-482795/",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:11:15.388845+00:00",
+          "source_published_at": "2026-12-04T09:56:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "title": "GPD WIN Mini Ultra 公布 2027 年 2 月日本发售与价格",
+      "summary": "GPD 宣布小型游戏 PC「GPD WIN Mini Ultra」将于 2027 年 2 月 5 日在日本发售，含税价 31 万 8000 日元，已开始接受预订。该机是 GPD WIN Mini 的上级型号，搭载 Intel Arc G3 Extreme，配 8 英寸 120Hz 屏、32GB 内存与 1TB SSD，支持 XeSS 3；GPD 称开启帧生成后可在《Cyberpunk 2077》中跑到 120fps 以上，该数据为厂商宣称。",
+      "topics": [
+        "GPD",
+        "GPD WIN Mini Ultra",
+        "Intel",
+        "Cyberpunk 2077"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-04T10:11:09.756723+00:00",
+      "updated_at": "2026-12-04T10:11:09.756723+00:00",
+      "content_updated_at": "2026-12-04T10:11:09.756723+00:00",
+      "reported_at": "2026-12-04T09:59:25+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/409/G040961/20261204039/",
+          "title": "Intel Arc G3 Extreme搭載の小型ゲームPC「GPD WIN Mini Ultra」の実機をチェック。2027年2月に国内発売",
+          "published_at": "2026-12-04T09:59:25+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 244,
+          "text": "GPD 宣布小型游戏 PC「GPD WIN Mini Ultra」将于 2027 年 2 月 5 日在日本发售，含税价 31 万 8000 日元，已开始接受预订；该机是 GPD WIN Mini 的上级型号，搭载 Intel Arc G3 Extreme SoC，配备 8 英寸 1920×1200、最高 120Hz 的 IPS 屏，32GB 内存与 1TB SSD，并有两个 USB 80Gbps 接口；GPD 称开启 XeSS 3 帧生成后可在《Cyberpunk 2077》中达到 120fps 以上。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.4gamer.net/games/409/G040961/20261204039/",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:11:09.757411+00:00",
+          "source_published_at": "2026-12-04T09:59:25+00:00"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "title": "2026 新物集 BGM 游戏展·上海站 12 月 5-6 日举办，机核发行三款游戏参展",
+      "summary": "2026 新物集 BGM 游戏展·上海站将于 12 月 5 日至 6 日 10:00-19:00 在上海虹桥品汇 B 栋 3 楼举办，现场汇集上百款桌游与上百款电子游戏新作试玩，Steam 同步开启专题线上展。机核发行将带《爱与机器人维修技术》《恶魔召唤》《神力有限公司》三款游戏在 G 区独立游戏展区提供最新版本试玩。",
+      "topics": [
+        "机核发行",
+        "BGM 游戏展",
+        "爱与机器人维修技术",
+        "恶魔召唤",
+        "神力有限公司",
+        "Steam"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-04T10:11:05.558258+00:00",
+      "updated_at": "2026-12-04T10:11:05.558258+00:00",
+      "content_updated_at": "2026-12-04T10:11:05.558258+00:00",
+      "reported_at": "2026-12-04T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223099",
+          "title": "机核发行 BGM 2026 上海站参展确认",
+          "published_at": "2026-12-04T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 243,
+          "text": "2026 新物集 BGM 游戏展·上海站将于 12 月 5 日至 6 日 10:00-19:00 在上海市闵行区丰虹路9号虹桥品汇B栋3楼举办，现场提供上百款桌游与上百款电子游戏新作试玩，Steam 平台同步开启专题线上展。机核发行携《爱与机器人维修技术》《恶魔召唤》《神力有限公司》三款游戏在 G 区独立游戏展区展出最新版本试玩。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gcores.com/articles/223099",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:11:05.558829+00:00",
+          "source_published_at": "2026-12-04T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "title": "印尼民俗宗教恐怖游戏《Iman》定于 2027 年 2 月 3 日登陆 Steam",
+      "summary": "Pondako 宣布，8-bit 风格 2D 宗教恐怖冒险游戏《Iman》将于当地时间 2027 年 2 月 3 日登陆 PC（Steam）。故事设定在 1990 年，玩家扮演移居首都谋生的虔诚青年鲁迪，面对恶灵附身、黑魔法与昆蒂拉纳克、波琼等印尼传说中的灵体。开发者称作品受到《FAITH: The Unholy Trinity》启发。",
+      "topics": [
+        "Pondako",
+        "Iman",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-04T10:10:58.286071+00:00",
+      "updated_at": "2026-12-04T10:10:58.286071+00:00",
+      "content_updated_at": "2026-12-04T10:10:58.286071+00:00",
+      "reported_at": "2026-12-04T10:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/04/175690.html",
+          "title": "インドネシア伝承の霊的存在に立ち向かう2D宗教ホラーアドベンチャー『Iman』2027年2月配信決定！",
+          "published_at": "2026-12-04T10:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 241,
+          "text": "Pondako 宣布 8-bit 风格 2D 宗教恐怖冒险游戏《Iman》将于当地时间 2027 年 2 月 3 日配信，预定登陆 PC（Steam）。游戏以 1990 年为舞台，玩家扮演为谋生移居首都的虔诚青年鲁迪，对抗恶灵附身、黑魔法与神秘存在，昆蒂拉纳克、波琼、根德尔沃、图尤尔等印尼传说中的灵体将登场；开发者称灵感来自 Airdorf Games 的《FAITH: The Unholy Trinity》。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/04/175690.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:10:58.286823+00:00",
+          "source_published_at": "2026-12-04T10:00:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "title": "《STRANGER THAN HEAVEN》公开「南区篇」剧情预告",
+      "summary": "世嘉公开《STRANGER THAN HEAVEN》系列剧情预告第三部「南区篇」，讲述1943年大东真与真城优在大阪演艺界创办公司、结识多惠与白井惠子等人物并引发新纷争。游戏确认2027年1月15日发售，预购现已开启，预购特典为武器「短刀·影切」DLC。",
+      "topics": [
+        "世嘉",
+        "RGG Studio",
+        "STRANGER THAN HEAVEN"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-04T10:10:54.492951+00:00",
+      "updated_at": "2026-12-04T10:10:54.492951+00:00",
+      "content_updated_at": "2026-12-04T10:10:54.492951+00:00",
+      "reported_at": "2026-12-04T10:03:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223162",
+          "title": "­­­《异于天堂 STRANGER THAN HEAVEN》“大阪·南区”剧情预告片现已公开",
+          "published_at": "2026-12-04T10:03:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 240,
+          "text": "世嘉公开《STRANGER THAN HEAVEN》系列剧情预告片第三部「南区篇」，本作主角大东真与真城优在1943年大阪演艺界创业并卷入纷争；游戏将于2027年1月15日发售，预购已开启并附赠武器「短刀·影切」DLC。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gcores.com/articles/223162",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:10:54.493551+00:00",
+          "source_published_at": "2026-12-04T10:03:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "title": "《零境·入侵》公布新时间骇客斯黛拉，2027 年春季发售",
+      "summary": "绿洲工作室旗下 Streetlamp Studio 在 PC Gaming Show: Most Wanted 公布 3D 横版动作肉鸽游戏《零境·入侵》的新角色「时间骇客斯黛拉」。她以双拳和可局部变形的机械手套近身搏击，能抓摔敌人并接地面追击，讲究冲刺与后撤步的贴身节奏；玩家可通过局内权能组合与局外芯片构筑打造她的流派。游戏定于 2027 年春季推出，已在 Steam、PS5 与 Epic 开放愿望单，该角色的社区封闭测试正在进行。",
+      "topics": [
+        "Streetlamp Studio",
+        "零境·入侵",
+        "Steam",
+        "Epic Games Store",
+        "PlayStation 5"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-04T10:10:46.083350+00:00",
+      "updated_at": "2026-12-04T10:10:46.083350+00:00",
+      "content_updated_at": "2026-12-04T10:10:46.083350+00:00",
+      "reported_at": "2026-12-04T10:09:51+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223164",
+          "title": "《零境·入侵》 于 PC Gaming Show公布全新时间骇客斯黛拉",
+          "published_at": "2026-12-04T10:09:51+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 238,
+          "text": "《零境·入侵》在 PC Gaming Show: Most Wanted 公布新可玩角色「时间骇客斯黛拉」，预告展示其双拳与可局部变形机械手套的近身搏击战斗、抓摔压制连招，以及局内权能组合与局外芯片构筑的流派养成；游戏将于 2027 年春季推出，已可在 Steam、PlayStation 5 与 Epic Games Store 加入愿望单，围绕该角色的封闭测试正在社区进行。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gcores.com/articles/223164",
+          "action": "create_event",
+          "recorded_at": "2026-12-04T10:10:46.083773+00:00",
+          "source_published_at": "2026-12-04T10:09:51+00:00"
+        }
+      ]
+    },
     {
       "id": 225,
       "title": "Rob Nelson 谈《Grand Theft Auto VI》从三主角转向情侣主角的设计演变",
