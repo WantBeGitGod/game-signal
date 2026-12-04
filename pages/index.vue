@@ -68,3 +68,5 @@ const { data: recentIssues } = await useAsyncData("home-recent-stars", async () 
 })
 const { data: articles } = await useAsyncData("home-articles", async () => selectHomeArticles(await queryContent("/articles").find()))
 </script>
+
+<style src="~/assets/css/home-spread.css"></style>
