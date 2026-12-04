@@ -5,10 +5,3 @@
 <script setup lang="ts">
 defineProps<{ label: string; type: string; secondary?: boolean }>()
 </script>
-
-<style scoped>
-.signal-tag[data-secondary="true"] {
-  background: var(--blue);
-  color: white;
-}
-</style>

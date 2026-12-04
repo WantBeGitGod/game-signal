@@ -1,9 +1,8 @@
 <template>
-  <div class="page-shell case-index">
+  <div class="page-shell case-index articles-index">
     <header class="page-intro case-intro">
-      <p class="eyebrow">GAME SIGNAL ARTICLES</p>
       <h1>文章</h1>
-      <p>每篇文章只对应一个游戏：先告诉玩家它是什么，再拆设计、数据、成功原因、竞品差异和发行下一步。</p>
+      <p>玩法设计、玩家表现与发行观察。</p>
     </header>
     <div class="article-filters">
       <button type="button" :aria-pressed="featuredOnly" data-article-feature-filter @click="featuredOnly = !featuredOnly">只看精选</button>
@@ -43,11 +42,3 @@ function accessLabel(access?: string) {
   return "免费"
 }
 </script>
-
-<style scoped>
-.article-filters { display: flex; align-items: center; gap: 14px; margin: 0 0 24px; }
-.article-filters button { padding: 8px 14px; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
-.article-filters button[aria-pressed="true"] { border-color: var(--blue); background: var(--blue); color: white; }
-.article-filters button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-.article-filters span, .article-empty { color: var(--muted); font-size: 13px; }
-</style>

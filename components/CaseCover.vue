@@ -16,14 +16,10 @@
         :aria-label="compact ? undefined : imageAlt"
         :aria-hidden="compact ? 'true' : undefined"
       >
-        <span>GAME SIGNAL</span>
         <strong>{{ title }}</strong>
       </div>
     </div>
-    <figcaption>
-      <span>{{ label }}</span>
-      <span v-if="appid">STEAM {{ appid }}</span>
-    </figcaption>
+    <figcaption v-if="!compact && appid">Steam AppID {{ appid }}</figcaption>
   </figure>
 </template>
 
@@ -34,13 +30,11 @@ const props = withDefaults(
     title: string
     appid?: string | null
     compact?: boolean
-    label?: string
   }>(),
   {
     src: null,
     appid: null,
-    compact: false,
-    label: "CASE VISUAL"
+    compact: false
   }
 )
 

@@ -27,9 +27,3 @@ const socialImage = computed(() => {
 })
 useSeoMeta({ title: doc.value.title, description: doc.value.description, ogImage: socialImage })
 </script>
-
-<style scoped>
-.article-selection { display: flex; align-items: flex-start; gap: 12px; margin: 20px 0 12px; color: var(--ink); }
-.article-selection p { margin: 0; font-size: 14px; line-height: 1.7; }
-.article-selection :deep(.article-featured-badge) { flex-shrink: 0; }
-</style>

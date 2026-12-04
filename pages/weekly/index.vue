@@ -1,22 +1,20 @@
 <template>
-  <div class="page-shell">
+  <div class="page-shell weekly-index">
     <header class="page-intro case-intro">
-      <p class="eyebrow">WEEKLY ISSUES</p>
-      <h1>发行人的电子周刊</h1>
+      <h1>游戏周刊</h1>
       <p>把一周的今日之星重新排在一起：先看谁稳定出现，再用两篇完整文章回答它为什么值得继续追。</p>
     </header>
     <div v-if="manifest?.issues.length" class="weekly-shelf">
       <NuxtLink v-for="issue in manifest.issues" :key="issue.slug" :to="`/weekly/${issue.slug}`" class="weekly-cover-card">
+        <span class="weekly-folio"><span>第</span> <b>{{ String(issue.issue_number).padStart(3, "0") }}</b> <span>期</span></span>
         <div class="weekly-cover-heading">
-          <span>第 {{ String(issue.issue_number).padStart(3, "0") }} 期</span>
           <h2>{{ formatWeeklyTitle(issue.title) }}</h2>
+          <p>{{ issue.summary }}</p>
+          <time>{{ issue.week_start }} — {{ issue.week_end }}</time>
         </div>
-        <p>{{ issue.summary }}</p>
-        <strong>覆盖 {{ issue.week_start }} - {{ issue.week_end }}</strong>
       </NuxtLink>
     </div>
     <div v-else class="empty-state">
-      <p class="eyebrow">FIRST WEEKLY IN PROGRESS</p>
       <h2>第一期周刊编辑包正在准备。</h2>
     </div>
   </div>

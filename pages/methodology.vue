@@ -1,25 +1,20 @@
 <template>
   <div class="page-shell article-shell">
     <header class="page-intro">
-      <p class="eyebrow">ANALYSIS METHOD</p>
       <h1 class="balanced-title">
-        <span>什么才算一个</span>
-        <span>值得追问的信号？</span>
+        信号与评分方法
       </h1>
       <p>Game Signal 不把在线人数等同于成功，也不让模型替代排序。今日之星来自一套可解释、可复现、可修改的规则。</p>
     </header>
     <section class="method-grid">
       <article v-for="item in methods" :key="item.code">
-        <span>{{ item.code }}</span>
         <h2>{{ item.title }}</h2>
         <p>{{ item.text }}</p>
       </article>
     </section>
     <section class="method-note">
       <h2 class="balanced-title">
-        <span>评分的作用</span>
-        <span>是缩小问题，</span>
-        <span>不是给出答案。</span>
+        评分依据
       </h2>
       <p>
         系统先判断当天是否存在合格发行事件，再比较峰值规模和是否突破历史高点；连续出现只保留为审计材料，不额外得分。
@@ -29,7 +24,6 @@
     </section>
     <section v-if="scoring" class="scoring-sheet">
       <div>
-        <p class="eyebrow">CURRENT WEIGHTS</p>
         <h2>当前评分权重</h2>
       </div>
       <dl>
@@ -87,7 +81,7 @@
         </div>
         <div>
           <dt>冷却后的复选</dt>
-          <dd>2026-09-23 起，复选以冷却节奏控制，不再强制比上次摘星峰值增长 30%；冷却结束按当日分数竞争。递补入选注明原评分排名，并可展开查看原榜首及未入选原因。</dd>
+          <dd>2026-09-23 起，复选以冷却节奏控制，不再强制比上次摘星峰值增长 30%；冷却结束按当日分数竞争。</dd>
         </div>
       </dl>
     </section>

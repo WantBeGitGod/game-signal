@@ -1,6 +1,5 @@
 <template>
   <article class="signal-card">
-    <div class="signal-card-index">{{ String(signal.rank).padStart(2, "0") }}</div>
     <div class="signal-card-copy">
       <div class="signal-card-meta">
         <span class="signal-card-tags">
@@ -38,11 +37,3 @@ const appearanceCount = computed(() => {
 })
 const appearanceLabel = computed(() => `第 ${appearanceCount.value} 次摘星`)
 </script>
-
-<style scoped>
-.signal-card-tags {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-</style>

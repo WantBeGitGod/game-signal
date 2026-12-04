@@ -1,25 +1,26 @@
-# Frontend design and rollback
+# 前端设计、预览与回退
 
-## Homepage and navigation
+## 构成主义正式版
 
-The September 2026 frontend keeps the content-first layout and adds electric violet and yellow color blocks, outlined cards and small star accents. The dark-green article bridge and minimal footer remain quiet. Daily quick-take body copy is 20px on desktop and 18px on mobile (the introductory paragraph is 22px on desktop). Cover images use their intrinsic proportions, without letterboxing or cropping; image credits sit outside the artwork. The shared visual system applies to daily issues, weekly issues and charts, articles, game archives, teams and informational pages.
+视觉规范见仓库根目录的 [DESIGN.md](../DESIGN.md)。
 
-Homepage order:
+共用刊头由木刻风电视插画、双行字标和主导航组成。中文字标采用站酷小薇体，英文采用 Fraunces。两行使用已对齐的字形轮廓，手机和桌面共用同一份 SVG。字体授权见 `assets/images/licenses/`。首页头条使用炭黑底和朱红斜切面，正文使用暖纸色。
 
-1. Latest published daily star: game name, positioning, artwork and supporting metrics.
-2. Complete two-minute quick take: reference frame, core loop, player fit and selection reason. Positioning is already visible in the cover and is not repeated. If a historical issue lacks a quick take, the page shows the existing description and a clear pending label.
-3. Data/source and Steam links.
-4. Up to three recent distinct games, excluding the homepage star, and a full-width archive action on mobile. AppID is the deduplication key, with slug as a legacy fallback. Historical archive entries are unchanged.
-5. Two recent article previews, the article index and weekly index links.
-6. Collection status and footer.
+首页先展示今日之星、刊期、游戏原图、定位和三项指标。桌面端左侧进入完整游戏速读，右侧列出近期不同游戏的摘星记录和平台关注样本。手机端先读封面和速读，再依次进入往日之星和平台关注。读者可从速读末尾查看当期数据、来源和 Steam 页面。首页资讯取最近十五天的报道。窗口内没有报道时显示历史资讯入口，随后可进入文章、时间轴与周刊。
 
-The home page reads the existing public manifest and quick-take schema. It does not generate or change editorial judgments, scores, historical facts or access controls. Daily issue detail pages retain their data, sources and complete quick take.
+参考了 2011 年 Kill Screen 的主文与侧栏关系、Rock Paper Shotgun 在 2018 年对大图和手机阅读的处理，以及创刊于 2018 年的 APWOT 以插画建立刊物身份的做法。[Kill Screen 网页存档](https://www.supremecourt.gov/opinions/URLs_Cited/OT2010/08-1448/08-1448-2.PDF) · [RPS 主编访谈](https://www.pcgamesinsider.biz/interviews-and-opinion/67468/from-1873-to-2018-why-rock-paper-shotgun-has-gone-for-a-new-look/) · [APWOT 的前两期](https://apwot.com/about)
 
-Weekly titles use natural, balanced wrapping instead of punctuation-split blocks. English words and hyphenated names stay intact, punctuation stays with its neighbouring word, and font size follows the title container. The feature layout switches to a single column below 1000px. One or two lines are preferred; exceptionally long titles remain fully visible rather than being clipped.
+- **资讯**的头条标明原始报道日期。下方按日期分组，可以切换时间范围、类别、主题与关键词。
+- **大作时间轴**在封面下用一条竖线贯穿全部年份，桌面上的日期与作品左右交替，手机把主线移到左侧。官方配图缺失或加载失败时使用游戏名和工作室组成的字版。点击作品可核对平台和官方依据，年份筛选与节点跳转均保留。
+- **周刊**目录按刊期浏览，内页以期号、起止日期和标题开篇，再进入游戏、榜单与图表。宽表在表格区域内横向滚动。
+- **往日之星**以最近一期的大幅封面开篇，后续按刊期双列排列，手机改为单列。
+- **文章**以首篇图文开篇，下接文章目录。长文详情保留较窄的阅读宽度，分节标题使用朱红细线。
 
-The daily archive reserves the full copy column for the game title: date above, peak below. Titles use container-based sizing and natural word wrapping. Violet collection headers and uniform neutral archive rows let the artwork lead. The interface limits accent families to violet, yellow and the existing dark-green reading bridge; no alternating row colors or apricot cards. Cover artwork retains its original colors.
+顶部品牌返回首页。主导航包含资讯、时间轴、周刊、往日之星、文章、游戏档案和团队。制作系统、分析方法与作者入口在页脚。
 
-The logo returns home. Primary navigation: 周刊, 往日之星, 文章, 游戏档案, 团队. Author, methodology and system links remain available. Existing URLs and legacy article redirects are retained.
+## 本次改版的 Git 基线
+
+2026-12-04 确认上线的设计提交为 `5774711`。设计分支为 `codex/constructivist-edition`，从上一版刊物设计 `5a1450d` 分出。可用 `git diff 5a1450d...codex/constructivist-edition` 检查本轮改动。上一版保留在 `codex/site-editorial-redesign`。更早的纯排版版为 `53e3973`，最初备份标签 `baseline/site-before-de-slop-20261201` 指向 `72eceef`。如需撤销已合入的设计，可对相应设计提交执行 `git revert <设计提交>`，再重新生成站点。
 
 ## Local review
 

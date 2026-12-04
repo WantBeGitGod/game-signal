@@ -1,14 +1,8 @@
 <template>
   <header class="site-header">
     <NuxtLink to="/" class="brand" aria-label="Game Signal 首页">
-      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
-        <rect width="44" height="44" rx="12" fill="#5144ce" />
-        <path d="M10 26h6l4-13 5 20 4-13h5" fill="none" stroke="#faf8f2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
-      </svg>
-      <span>
-        <strong>游戏信号</strong>
-        <small>GAME SIGNAL</small>
-      </span>
+      <img src="~/assets/images/signal-press.webp" alt="" class="brand-mark" width="74" height="74" />
+      <img src="~/assets/images/masthead.svg" alt="游戏信号 GAME SIGNAL" class="brand-type" width="194" height="64" />
     </NuxtLink>
     <nav aria-label="主导航">
       <NuxtLink to="/news">资讯</NuxtLink>

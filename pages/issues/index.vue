@@ -1,9 +1,8 @@
 <template>
   <div class="page-shell issue-archive">
     <header class="page-intro">
-      <p class="eyebrow">PAST STARS</p>
       <h1>往日之星</h1>
-      <p>每天只公开一个最值得追问的游戏。排序来自可解释规则，不来自模型直觉。</p>
+      <p>按刊期回看每天选出的一款游戏。</p>
     </header>
     <div class="issue-list">
       <NuxtLink v-for="issue in issues" :key="issue.date" :to="`/issues/${issue.date}`" class="issue-row">
@@ -27,7 +26,7 @@
           :src="starSignal(issue).game.cover_image_url"
           :title="displayGameName(starSignal(issue).game)"
           :appid="starSignal(issue).game.appid"
-          label="DAILY STAR"
+
           compact
         />
         <ArrowUpRight class="issue-row-arrow" :size="22" />
