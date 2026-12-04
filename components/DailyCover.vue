@@ -4,7 +4,7 @@
       <header class="daily-dateline"><strong><Star :size="18" fill="currentColor" aria-hidden="true" />今日之星</strong><time :datetime="issue.date">{{ issue.date }}</time></header>
       <div class="daily-lead">
         <figure v-if="art && !mainCoverFailed" class="lead-art">
-          <img :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
+          <img ref="coverImage" :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
         </figure>
         <div class="daily-cover-copy">
           <div class="cover-kicker">
@@ -44,6 +44,11 @@ import type { DailyIssue } from "~/types/public"
 
 const props = defineProps<{ issue: DailyIssue; home?: boolean }>()
 const mainCoverFailed = ref(false)
+const coverImage = ref<HTMLImageElement>()
+onMounted(() => {
+  // A prerendered image can fail before Vue attaches its error listener.
+  if (coverImage.value?.complete && !coverImage.value.naturalWidth) mainCoverFailed.value = true
+})
 const starSignal = computed(() => props.issue.star_signal || props.issue.main_signal)
 const art = computed(() => props.issue.hero_image ? publicAsset(props.issue.hero_image) : starSignal.value.game.cover_image_url)
 watch(art, () => { mainCoverFailed.value = false })
