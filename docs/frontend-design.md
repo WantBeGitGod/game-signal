@@ -18,6 +18,10 @@
 
 顶部品牌返回首页。主导航包含资讯、时间轴、周刊、往日之星、文章、游戏档案和团队。制作系统、分析方法与作者入口在页脚。
 
+## 首页斜排实验
+
+预览分支 `codex/home-diagonal-proof` 只在首页启用斜排封面。桌面以纸色排标题和导语，右侧游戏原图与左侧栏签同向上扬；手机按栏签、主图、游戏名和导语排列。刊期、指标与正文保持水平。
+
 ## 本次改版的 Git 基线
 
 2026-12-04 确认上线的设计提交为 `5774711`。设计分支为 `codex/constructivist-edition`，从上一版刊物设计 `5a1450d` 分出。可用 `git diff 5a1450d...codex/constructivist-edition` 检查本轮改动。上一版保留在 `codex/site-editorial-redesign`。更早的纯排版版为 `53e3973`，最初备份标签 `baseline/site-before-de-slop-20261201` 指向 `72eceef`。如需撤销已合入的设计，可对相应设计提交执行 `git revert <设计提交>`，再重新生成站点。
