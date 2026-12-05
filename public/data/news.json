@@ -1,7 +1,80 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:11:24.781454+00:00",
+  "generated_at": "2026-12-05T10:09:12.469623+00:00",
   "events": [
+    {
+      "id": 236,
+      "title": "失传手游《Kingdom Hearts Coded》被粉丝完整抢救恢复",
+      "summary": "据 Vandal 报道，被认为失传的日本手机章节式游戏《Kingdom Hearts Coded》（2008–2010 年在 Docomo PRIME 运营）被保存者 Yuvi 完整抢救恢复。他通过 2024 年获赠的一台仍装有该游戏的手机取得数据，称经数月工作、花费 2000 美元完成，并发布了长段实机视频；目前有译者正将文本翻译为英文。该作剧情发生在《Kingdom Hearts 2》之后，此前只有 Nintendo DS 的重制版《Re:Coded》。",
+      "topics": [
+        "Kingdom Hearts Coded",
+        "Square Enix",
+        "Yuvi"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-05T10:09:10.394428+00:00",
+      "updated_at": "2026-12-05T10:09:10.394428+00:00",
+      "content_updated_at": "2026-12-05T10:09:10.394428+00:00",
+      "reported_at": "2026-12-05T09:15:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://vandal.elespanol.com/noticia/2026339005/recuperan-un-kingdom-hearts-que-se-creia-perdido-y-lo-salvan-de-la-desaparicion-total/",
+          "title": "Recuperan un Kingdom Hearts que se creía perdido y lo salvan de la desaparición total",
+          "published_at": "2026-12-05T09:15:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 247,
+          "text": "据 Vandal 报道，曾被认为已失传的日本手机平台章节式游戏《Kingdom Hearts Coded》（2008–2010 年在 Docomo PRIME 运营）被名为 Yuvi 的保存者完整抢救出来，他通过 2024 年获赠的一台仍装有该游戏的手机取得数据，并称经数月工作、花费 2000 美元完成；目前有译者正把文本翻译为英文。",
+          "evidence_kind": "syndication",
+          "source_url": "https://vandal.elespanol.com/noticia/2026339005/recuperan-un-kingdom-hearts-que-se-creia-perdido-y-lo-salvan-de-la-desaparicion-total/",
+          "action": "create_event",
+          "recorded_at": "2026-12-05T10:09:10.394940+00:00",
+          "source_published_at": "2026-12-05T09:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "title": "开放世界生存建造《Lost Isle》2027 年 2 月 5 日开启 Steam 抢先体验",
+      "summary": "Wunder Entertainment 与 2P Games 宣布，第一人称开放世界生存建造游戏《Lost Isle》将于 2027 年 2 月 5 日在 Steam 开启抢先体验，预计持续约两年。专用服务器最多支持 200 人，PvE 可结伴探索遗迹，PvP 可攻打敌方据点；世界重置会改变地形、生物群系、探索点与装备性能。首发仅含丛林生物群系，沙漠与苔原计划免费更新追加。即日起至 12 月 8 日可通过官方 Discord 参加测试。",
+      "topics": [
+        "Wunder Entertainment",
+        "2P Games",
+        "Lost Isle",
+        "Steam"
+      ],
+      "kind": "release_schedule",
+      "created_at": "2026-12-05T10:09:06.156730+00:00",
+      "updated_at": "2026-12-05T10:09:06.156730+00:00",
+      "content_updated_at": "2026-12-05T10:09:06.156730+00:00",
+      "reported_at": "2026-12-05T09:30:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/05/175725.html",
+          "title": "ナイフ1本から成り上がる中世ファンタジーサバイバル『Lost Isle』2月5日早期アクセス開始。専用サーバーには最大200人が参加可能",
+          "published_at": "2026-12-05T09:30:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 246,
+          "text": "Wunder Entertainment 与 2P Games 宣布，第一人称开放世界生存建造游戏《Lost Isle》将于 2027 年 2 月 5 日在 Steam 开启抢先体验，抢先体验期约两年；首发仅含丛林生物群系，沙漠与苔原计划通过免费更新追加。专用服务器最多 200 人参与，PvE 侧重与同伴探索遗迹，PvP 侧重攻打敌方据点；世界重置后地形、生物群系、探索点布置与可拾取装备性能都会变化。玩家可用弓、重装大剑或魔法等不同战斗风格对抗骷髅战士、魔物、森林魔像与巨兽，巨兽掉落稀有素材用于制作强力装备与加固要塞。即日起至 12 月 8 日通过官方 Discord 进行测试。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/05/175725.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-05T10:09:06.157246+00:00",
+          "source_published_at": "2026-12-05T09:30:03+00:00"
+        }
+      ]
+    },
     {
       "id": 234,
       "title": "浣熊合作盗窃游戏《Dumpster Gang》登陆 PC 并加入 PC Game Pass",
