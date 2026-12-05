@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-05",
+  "title": "12.05 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 35.5,
+    "fact_summary": "DRAGON QUEST MONSTERS: The Withered World 今日观测峰值 27,589，较过往最高峰值提升 +71%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-03",
+      "current_release_date": "2026-12-03",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-05 17:50:27",
+      "current_peak": 27589,
+      "previous_peak": 16134,
+      "previous_record_peak": 16134,
+      "growth_rate": 0.71,
+      "record_growth_rate": 0.71,
+      "scoring_peak": 27589,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 20.78,
+      "raw_record_growth_score": 24.85,
+      "growth_score_multiplier": 0.5924,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.4165,
+      "growth_scale_crossing_component": 0.1759,
+      "record_growth_score": 14.72,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 35.5,
+      "event_adjusted_score": 35.5,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 35.5,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 35.5,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 2,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-04",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-04",
+          "peak": 16134
+        },
+        {
+          "date": "2026-12-05",
+          "peak": 27589
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3681610"
+      }
+    ],
+    "game": {
+      "slug": "dragon-quest-monsters-the-withered-world",
+      "appid": "3681610",
+      "name": "DRAGON QUEST MONSTERS: The Withered World",
+      "name_cn": null,
+      "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+      "release_date": "2026-12-03",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "跨平台多人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "自定义音量控制",
+        "推荐使用手柄",
+        "可以仅用键盘",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "随时保存",
+        "部分支持控制器",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Square Enix, TOSE CO., LTD.",
+      "publisher": "Square Enix",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
+      "steam_url": "https://store.steampowered.com/app/3681610",
+      "product_family_identity": "appid:3681610",
+      "product_family_appid": "3681610",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-04",
+          "peak": 16134
+        },
+        {
+          "date": "2026-12-05",
+          "peak": 27589
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《勇者斗恶龙怪物仙境4》是一款把怪物招进队伍、反复培育与配种，再带它们出去冒险的收集养成 RPG。碧安卡与芙萝拉这次当上怪物大师，战斗的主角交给伙伴。",
+      "reference_frame": "玩过《幻兽帕鲁》，你会熟悉寻找新伙伴、培养后重新编队的动力。这里要把注意力放在怪物的能力、特性与技能组合上，再通过配种获得更强个体或新种族；帕鲁那套基地劳动与生产安排，不能直接拿来理解这条养成线。",
+      "for_players": "适合看到新怪物就想带回家、愿意为一支喜欢的队伍慢慢投入的人。喜欢研究组合，通常比只追着剧情跑更能找到事做。",
+      "not_for_players": "如果你讨厌反复培养，或希望每次成长都靠亲自操作打出来，这种围绕伙伴积累的节奏可能不合胃口。",
+      "star_reason": "12 月 5 日本地观测峰值 27,589，较前次观测高点增加约 71%，模型第一名并首次摘星。首发观察已通过；当天评分快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "在原野寻找怪物并招为伙伴，带队战斗，看看现有组合缺少什么。",
+        "培育伙伴、尝试配种，再调整队伍出去挑战，让新的收集目标接上下一轮冒险。"
+      ],
+      "content_length": 407
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-05T10:12:45+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 10,
+          "inspected_count": 20,
+          "top_views": 114020,
+          "search_url": "https://www.youtube.com/results?search_query=DRAGON%20QUEST%20MONSTERS%3A%20The%20Withered%20World",
+          "sources": [
+            {
+              "title": "Dragon Quest Monsters: The Withered World Review",
+              "url": "https://www.youtube.com/watch?v=ECQNf9WAu_E",
+              "published_on": "2026-12-01"
+            },
+            {
+              "title": "Dragon Quest Monsters: The Withered World Review - Ending the Year on a Monster Taming High Note",
+              "url": "https://www.youtube.com/watch?v=7RSSxa9Ul-Q",
+              "published_on": "2026-12-01"
+            },
+            {
+              "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
+              "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8",
+              "published_on": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=DRAGON%20QUEST%20MONSTERS%3A%20The%20Withered%20World",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 35.5,
+    "fact_summary": "DRAGON QUEST MONSTERS: The Withered World 今日观测峰值 27,589，较过往最高峰值提升 +71%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-03",
+      "current_release_date": "2026-12-03",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-05 17:50:27",
+      "current_peak": 27589,
+      "previous_peak": 16134,
+      "previous_record_peak": 16134,
+      "growth_rate": 0.71,
+      "record_growth_rate": 0.71,
+      "scoring_peak": 27589,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 20.78,
+      "raw_record_growth_score": 24.85,
+      "growth_score_multiplier": 0.5924,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.4165,
+      "growth_scale_crossing_component": 0.1759,
+      "record_growth_score": 14.72,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 35.5,
+      "event_adjusted_score": 35.5,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 35.5,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 35.5,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 2,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-04",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-04",
+          "peak": 16134
+        },
+        {
+          "date": "2026-12-05",
+          "peak": 27589
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3681610"
+      }
+    ],
+    "game": {
+      "slug": "dragon-quest-monsters-the-withered-world",
+      "appid": "3681610",
+      "name": "DRAGON QUEST MONSTERS: The Withered World",
+      "name_cn": null,
+      "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+      "release_date": "2026-12-03",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "跨平台多人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "自定义音量控制",
+        "推荐使用手柄",
+        "可以仅用键盘",
+        "#category_playable_at_your_own_pace",
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "随时保存",
+        "部分支持控制器",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Square Enix, TOSE CO., LTD.",
+      "publisher": "Square Enix",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
+      "steam_url": "https://store.steampowered.com/app/3681610",
+      "product_family_identity": "appid:3681610",
+      "product_family_appid": "3681610",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-04",
+          "peak": 16134
+        },
+        {
+          "date": "2026-12-05",
+          "peak": 27589
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《勇者斗恶龙怪物仙境4》是一款把怪物招进队伍、反复培育与配种，再带它们出去冒险的收集养成 RPG。碧安卡与芙萝拉这次当上怪物大师，战斗的主角交给伙伴。",
+      "reference_frame": "玩过《幻兽帕鲁》，你会熟悉寻找新伙伴、培养后重新编队的动力。这里要把注意力放在怪物的能力、特性与技能组合上，再通过配种获得更强个体或新种族；帕鲁那套基地劳动与生产安排，不能直接拿来理解这条养成线。",
+      "for_players": "适合看到新怪物就想带回家、愿意为一支喜欢的队伍慢慢投入的人。喜欢研究组合，通常比只追着剧情跑更能找到事做。",
+      "not_for_players": "如果你讨厌反复培养，或希望每次成长都靠亲自操作打出来，这种围绕伙伴积累的节奏可能不合胃口。",
+      "star_reason": "12 月 5 日本地观测峰值 27,589，较前次观测高点增加约 71%，模型第一名并首次摘星。首发观察已通过；当天评分快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "在原野寻找怪物并招为伙伴，带队战斗，看看现有组合缺少什么。",
+        "培育伙伴、尝试配种，再调整队伍出去挑战，让新的收集目标接上下一轮冒险。"
+      ],
+      "content_length": 407
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-05T10:12:45+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 10,
+          "inspected_count": 20,
+          "top_views": 114020,
+          "search_url": "https://www.youtube.com/results?search_query=DRAGON%20QUEST%20MONSTERS%3A%20The%20Withered%20World",
+          "sources": [
+            {
+              "title": "Dragon Quest Monsters: The Withered World Review",
+              "url": "https://www.youtube.com/watch?v=ECQNf9WAu_E",
+              "published_on": "2026-12-01"
+            },
+            {
+              "title": "Dragon Quest Monsters: The Withered World Review - Ending the Year on a Monster Taming High Note",
+              "url": "https://www.youtube.com/watch?v=7RSSxa9Ul-Q",
+              "published_on": "2026-12-01"
+            },
+            {
+              "title": "DRAGON QUEST Monsters: The Withered World – Launch Trailer – Nintendo Switch 2",
+              "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8",
+              "published_on": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=DRAGON%20QUEST%20MONSTERS%3A%20The%20Withered%20World",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}

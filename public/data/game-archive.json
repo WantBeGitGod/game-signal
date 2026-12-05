@@ -1,7 +1,38 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-04T18:14:33",
+  "generated_at": "2026-12-05T18:13:52",
   "games": [
+    {
+      "game": {
+        "slug": "dragon-quest-monsters-the-withered-world",
+        "appid": "3681610",
+        "name": "DRAGON QUEST MONSTERS: The Withered World",
+        "name_cn": null,
+        "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演"
+        ],
+        "developer": "Square Enix, TOSE CO., LTD.",
+        "publisher": "Square Enix",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
+        "product_family_identity": "appid:3681610",
+        "product_family_appid": "3681610",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-05"
+      ],
+      "member_appids": [
+        "3681610"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-05"
+    },
     {
       "game": {
         "slug": "warhammer-40-000-dawn-of-war-iv",

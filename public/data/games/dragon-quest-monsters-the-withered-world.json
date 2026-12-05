@@ -1,0 +1,55 @@
+{
+  "slug": "dragon-quest-monsters-the-withered-world",
+  "appid": "3681610",
+  "name": "DRAGON QUEST MONSTERS: The Withered World",
+  "name_cn": null,
+  "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+  "release_date": "2026-12-03",
+  "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "玩家对战",
+    "线上玩家对战",
+    "合作",
+    "在线合作",
+    "跨平台多人",
+    "Steam 成就",
+    "Steam 集换式卡牌",
+    "自定义音量控制",
+    "推荐使用手柄",
+    "可以仅用键盘",
+    "#category_playable_at_your_own_pace",
+    "无需应对快速反应事件",
+    "DUALSHOCK 控制器支持",
+    "DualSense 控制器支持",
+    "随时保存",
+    "部分支持控制器",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Square Enix, TOSE CO., LTD.",
+  "publisher": "Square Enix",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
+  "steam_url": "https://store.steampowered.com/app/3681610",
+  "product_family_identity": "appid:3681610",
+  "product_family_appid": "3681610",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-04",
+      "peak": 16134
+    },
+    {
+      "date": "2026-12-05",
+      "peak": 27589
+    }
+  ]
+}
