@@ -1,0 +1,381 @@
+{
+  "schema_version": "2.0.0",
+  "slug": "2026-11-30-week",
+  "issue_number": 28,
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "title": "班照上宝照刷\n刀别停换手接着打",
+  "summary": "11月30日至12月6日，《挂币英雄》拿下五次模型第一，《影之刃零》以六天前五紧随其后，综合分只差2分。一个让小队替你自动打怪，一个要亲手把交锋接下去；到了周末，扩军抢点与怪物配种又挤进榜单。本期覆盖六份已发布日榜，周日没有已发布记录。上期追问的前二发生了变化，但分数更高不等于在线人数更多，排名、摘星和真实观测仍要各自看。",
+  "editorial": {
+    "title_lines": [
+      "班照上宝照刷",
+      "刀别停换手接着打"
+    ],
+    "intro": "11月30日至12月6日，《挂币英雄》拿下五次模型第一，《影之刃零》以六天前五紧随其后，综合分只差2分。一个让小队替你自动打怪，一个要亲手把交锋接下去；到了周末，扩军抢点与怪物配种又挤进榜单。本期覆盖六份已发布日榜，周日没有已发布记录。上期追问的前二发生了变化，但分数更高不等于在线人数更多，排名、摘星和真实观测仍要各自看。",
+    "features": {
+      "5052450": {
+        "heading": "人去上班了小队还在加班",
+        "paragraphs": [
+          "把英雄安排在桌面底部，自动战斗负责积累，玩家回来合并物品、升级技能，再决定下一笔资源投向哪里。《挂币英雄》把刷宝的等待放进工作间隙，最容易让人惦记的时刻，是刚才还缺的材料终于凑齐。喜欢慢慢养队伍的人有了回访理由；如果乐趣主要来自亲手走位与出招，自动化也会拿走一大块参与感。",
+          "它从周一到周五连续模型第一，五次各得5分，合计25分，实际摘星为0。周六在已发布日榜中未进前五，周日则没有已发布记录，两种空格不能混读。上期问它能否继续占住前排，这次已有五天第一作答；是否持续扩大在线规模，本期没有它的刊期曲线，暂时接不上。",
+          "桌面上一直有人打怪，和玩家回来以后还有事想做，是两件需要分别观察的事。我想接着看一次回访究竟留下什么决定：合成改变了队伍，装备让下一关多了一种办法，还是只把库存数字收了一遍。前五次数已经说明本周排名强势，挂机时长与交易活动却不能从这25分里拆出来，更不能直接换成留存。"
+        ]
+      },
+      "4115450": {
+        "heading": "六天都在场换刀还有下一回合",
+        "paragraphs": [
+          "《影之刃零》的换刀发生在一轮交锋里面。格挡消耗煞气，轮换主武器又能回补，刚扛过压力的玩家因此还要判断下一步怎样追。强敌留下兵器，新武装再带来不同距离和节奏；喜欢练动作的人，可以在同一场战斗里尝试更顺的连接。更偏爱故事的人也有走完旅程的目标，两类玩家需要的后续内容未必一样。",
+          "本周六份已发布日榜里，它五次第二、一次第三，排名分为20加3，共23分，没有新增摘星。五天站在《挂币英雄》身后，周六又排在怪物仙境之后，比榜首多一天前五，综合仍差2分。这个差距来自名次累加，不能读成两款游戏规模相近，也不能把没有摘星解释成失去关注。",
+          "上期留下的“还能不能守住前二”，如今可以回答到六天里的五天；通关后还有多少人愿意回来练刀，依旧需要别的证据。本期缺少它的刊期在线曲线，我更愿意先看武器尝试有没有形成具体目标：新兵器让哪一种应对发生变化，重铸与重新投入又能否让试错继续。能把下一次练习说清楚，才容易让一次漂亮交锋变成再开游戏的理由。"
+        ]
+      }
+    },
+    "notes": {
+      "4348910": "深空当铺六天都在前五，前四天第三、后两天第四，合计16分，实际摘星0次。验货、议价与辨认顾客，把开店做成一笔笔带风险的选择。Local CCU实测日内最大值从周一63,077走到周日51,935，中间周五为50,427；它回答了上期缺少的在线方向，尚不能解释熟练老板为什么继续开店，也不等于账户留存。",
+      "2272360": "《Warhammer 40,000: Dawn of War IV》在周五、周六分别排第二和第三，7分排名分加一次摘星的3分，综合第四。基地生产、资源点与小队调动，让后方扩军和前线交火同时找上指挥官。12月4日至6日的实测最大值由62,950到69,310，首个周末仍有更高观测；能否把阵营学习变成持续对局，下周再看。",
+      "3681610": "《勇者斗恶龙怪物仙境4》周五第五、周六第一，6分排名分加一次摘星的3分，综合第五。把怪物招为伙伴，培育、配种，再带新组合出去战斗，收集的下一步总牵着一支队伍。12月4日至6日实测最大值依次为27,589、31,467、32,799；周末规模扩大已有样本支持，周日没有已发布日榜，不能替它再记一次第一。"
+    },
+    "next_watch": [
+      "挂币英雄在周六未进前五之后，下周能回来几天？若恢复同一采样时段的在线观测，五次模型第一对应的规模变化会怎样？",
+      "影之刃零与深空当铺下周还能有几天前五？前者仍缺刊期曲线，后者的在线回落是否会与排名变化同时发生？",
+      "战争黎明IV与怪物仙境4跨过首个周末后，相近时段的在线规模与前五次数如何变化？阵营学习和配种目标分别能留下什么继续玩的理由？"
+    ]
+  },
+  "published_days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+  ],
+  "status": "published",
+  "published_at": "2026-12-07 13:04:23",
+  "signals": [
+    {
+      "rank": 1,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 25.0,
+      "selection_reason": "Desktop Wallet Heroes 在 6 个已保存日榜中进入前五 5 天、前二 5 天，实际摘星 0 次，周复选分 25。",
+      "metrics": {
+        "product_family_identity": "appid:5052450",
+        "actual_star_count": 0,
+        "first_place_days": 5,
+        "second_place_days": 0,
+        "top_two_days": 5,
+        "top_five_days": 5,
+        "average_rank": 1.0,
+        "weekly_score": 25,
+        "coverage_days": 6,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-11-30",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-01",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-02",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-03",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-04",
+            "rank": 1,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-04"
+      },
+      "chart_status": "missing",
+      "article_selected": true,
+      "article_slug": "desktop-wallet-heroes",
+      "chart_path": null,
+      "game": {
+        "slug": "desktop-wallet-heroes",
+        "appid": "5052450",
+        "name": "Desktop Wallet Heroes",
+        "description": "这是一款桌面放置RPG，在符文之地组织远征队，招募英雄，升级装备，打怪掉宝，最关键的是不会妨碍你工作看剧或者玩其他游戏！",
+        "developer": "SUPERCAT",
+        "publisher": "SUPERCAT",
+        "release_date": "2026-11-04",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052450/144ce2695e92a1fecba98523a62d2a7e11733894/header_schinese.jpg?t=1795589372",
+        "steam_url": "https://store.steampowered.com/app/5052450",
+        "product_family_identity": "appid:5052450",
+        "product_family_appid": "5052450",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 2,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 23.0,
+      "selection_reason": "Phantom Blade Zero 在 6 个已保存日榜中进入前五 6 天、前二 5 天，实际摘星 0 次，周复选分 23。",
+      "metrics": {
+        "product_family_identity": "appid:4115450",
+        "actual_star_count": 0,
+        "first_place_days": 0,
+        "second_place_days": 5,
+        "top_two_days": 5,
+        "top_five_days": 6,
+        "average_rank": 2.17,
+        "weekly_score": 23,
+        "coverage_days": 6,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-11-30",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-01",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-02",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-03",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-04",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-05",
+            "rank": 2,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-05"
+      },
+      "chart_status": "missing",
+      "article_selected": true,
+      "article_slug": "phantom-blade-zero",
+      "chart_path": null,
+      "game": {
+        "slug": "phantom-blade-zero",
+        "appid": "4115450",
+        "name": "Phantom Blade Zero",
+        "description": "由灵游坊自主研发及发行，虚幻5引擎打造的暗黑武侠动作冒险游戏。 你将化身心脏遭受重创的剑客，在仅余六十六天的生命里，逃亡于刀光剑影和腥风血雨之间，并粉碎一桩笼罩在整个武林上方的惊天阴谋。在失序末法的武林中以身证道，以命寻心。",
+        "developer": "S-GAME Studio",
+        "publisher": "S-GAME Publishing",
+        "release_date": "2026-10-28",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+        "steam_url": "https://store.steampowered.com/app/4115450",
+        "product_family_identity": "appid:4115450",
+        "product_family_appid": "4115450",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 3,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 16.0,
+      "selection_reason": "Probably Stolen - Cyberpunk Shopkeeper Sim 在 6 个已保存日榜中进入前五 6 天、前二 0 天，实际摘星 0 次，周复选分 16。",
+      "metrics": {
+        "product_family_identity": "appid:4348910",
+        "actual_star_count": 0,
+        "first_place_days": 0,
+        "second_place_days": 0,
+        "top_two_days": 0,
+        "top_five_days": 6,
+        "average_rank": 3.33,
+        "weekly_score": 16,
+        "coverage_days": 6,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-11-30",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-01",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-02",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-03",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-04",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-05",
+            "rank": 4,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-05"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-11-30-week/4348910.json",
+      "game": {
+        "slug": "probably-stolen-cyberpunk-shopkeeper-sim",
+        "appid": "4348910",
+        "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+        "description": "《深空当铺：可能是偷的》是一款设定在反乌托邦空间站内的赛博朋克店铺经营模拟游戏。制造、交易并走私来路不明的货物，在各方派系势力间周旋；看看为了维持生计，你愿意突破多少底线。在不断上涨的租金将你逼入走投无路的绝境之前，赚取足够的利润来彻底买下这间店铺。",
+        "developer": "Questing Goose Studio",
+        "publisher": "tinyBuild",
+        "release_date": "2026-10-28",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/2fedb1211c5892123b8b83efc4661046e4347df1/header_schinese.jpg?t=1795024727",
+        "steam_url": "https://store.steampowered.com/app/4348910",
+        "product_family_identity": "appid:4348910",
+        "product_family_appid": "4348910",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 4,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 10.0,
+      "selection_reason": "Warhammer 40,000: Dawn of War IV 在 6 个已保存日榜中进入前五 2 天、前二 1 天，实际摘星 1 次，周复选分 10。",
+      "metrics": {
+        "product_family_identity": "appid:2272360",
+        "actual_star_count": 1,
+        "first_place_days": 0,
+        "second_place_days": 1,
+        "top_two_days": 1,
+        "top_five_days": 2,
+        "average_rank": 2.5,
+        "weekly_score": 10,
+        "coverage_days": 6,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-04",
+            "rank": 2,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-05",
+            "rank": 3,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-05"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-11-30-week/2272360.json",
+      "game": {
+        "slug": "warhammer-40-000-dawn-of-war-iv",
+        "appid": "2272360",
+        "name": "Warhammer 40,000: Dawn of War IV",
+        "description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
+        "developer": "KING Art",
+        "publisher": "Deep Silver",
+        "release_date": "2026-12-03",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
+        "steam_url": "https://store.steampowered.com/app/2272360",
+        "product_family_identity": "appid:2272360",
+        "product_family_appid": "2272360",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 5,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 9.0,
+      "selection_reason": "DRAGON QUEST MONSTERS: The Withered World 在 6 个已保存日榜中进入前五 2 天、前二 1 天，实际摘星 1 次，周复选分 9。",
+      "metrics": {
+        "product_family_identity": "appid:3681610",
+        "actual_star_count": 1,
+        "first_place_days": 1,
+        "second_place_days": 0,
+        "top_two_days": 1,
+        "top_five_days": 2,
+        "average_rank": 3.0,
+        "weekly_score": 9,
+        "coverage_days": 6,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-04",
+            "rank": 5,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-05",
+            "rank": 1,
+            "actual_star": true
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-05"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-11-30-week/3681610.json",
+      "game": {
+        "slug": "dragon-quest-monsters-the-withered-world",
+        "appid": "3681610",
+        "name": "DRAGON QUEST MONSTERS: The Withered World",
+        "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+        "developer": "Square Enix, TOSE CO., LTD.",
+        "publisher": "Square Enix",
+        "release_date": "2026-12-03",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
+        "steam_url": "https://store.steampowered.com/app/3681610",
+        "product_family_identity": "appid:3681610",
+        "product_family_appid": "3681610",
+        "product_family_role": "full"
+      }
+    }
+  ]
+}
