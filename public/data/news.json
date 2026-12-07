@@ -1,7 +1,152 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T10:09:12.469623+00:00",
+  "generated_at": "2026-12-07T10:17:11.991284+00:00",
   "events": [
+    {
+      "id": 244,
+      "title": "《马拉松》PvE模式 Expedition 实机公开，随 Symbiosis 更新上线",
+      "summary": "Bungie 公开约25分钟的《马拉松》PvE模式“Expedition”实机视频，该模式将在次日随 Symbiosis 更新上线，包含挑战跑与左轮手枪 Maverick。",
+      "topics": [
+        "马拉松",
+        "Bungie"
+      ],
+      "kind": "major_update",
+      "created_at": "2026-12-07T10:17:09.529784+00:00",
+      "updated_at": "2026-12-07T10:17:09.529784+00:00",
+      "content_updated_at": "2026-12-07T10:17:09.529784+00:00",
+      "reported_at": "2026-12-07T08:49:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gameswelt.de/marathon/news/bungie-zeigt-gameplay-zum-pve-modus-expedition-335689",
+          "title": "Marathon - Bungie zeigt Gameplay zum PvE-Modus Expedition",
+          "published_at": "2026-12-07T08:49:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 255,
+          "text": "Bungie 发布约25分钟的《马拉松》PvE模式“Expedition”实机视频，该模式随次日上线的 Symbiosis 更新推出，包含挑战跑（Challenge Runs）与左轮手枪 Maverick。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gameswelt.de/marathon/news/bungie-zeigt-gameplay-zum-pve-modus-expedition-335689",
+          "action": "create_event",
+          "recorded_at": "2026-12-07T10:17:09.530384+00:00",
+          "source_published_at": "2026-12-07T08:49:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "title": "侦探推理游戏《Tells》Steam 体验版上线，支持最多 4 人合作",
+      "summary": "NerdyGuyGames 于 2026 年 12 月 7 日在 Steam 开放 PC 新作《Tells》体验版。玩家在 1950 年代港町经营陷入困境的侦探事务所，每周从报纸委托栏接案，在 2 至 4 名嫌疑人中找出真凶；关键是从嫌疑人视线、抿嘴、吞口水、眉动等细微表现判断谎言，误指过多会让对方要求律师。审讯可用递咖啡等温和手段或拍桌、照灯施压，共 6 种行动。收受贿赂能缓解月底房租，但会招致恶评、黑手党分账乃至指定替罪者，最终分三种结局。游戏支持单人及最多 4 人分工合作，发售日期未定，暂不支持日语显示。",
+      "topics": [
+        "NerdyGuyGames",
+        "Tells",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-07T10:16:57.357438+00:00",
+      "updated_at": "2026-12-07T10:16:57.357438+00:00",
+      "content_updated_at": "2026-12-07T10:16:57.357438+00:00",
+      "reported_at": "2026-12-07T09:38:21+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/064/G106466/20261207033/",
+          "title": "1950年代の港町で探偵事務所を運営しながら，さまざまな事件を解決していく。1〜4人で遊べる「Tells」，体験版配信開始",
+          "published_at": "2026-12-07T09:38:21+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 253,
+          "text": "NerdyGuyGames 于 2026 年 12 月 7 日在 Steam 开放 PC 新作《Tells》体验版；玩家经营 1950 年代港町中陷入经营困难的侦探事务所，每周从报纸委托栏选案，在 2 至 4 名嫌疑人中找出真凶。核心是观察嫌疑人视线、抿嘴、吞口水、眉动等细微表现判断是否说谎；误指多次会耗尽对方耐心并要求律师。询问时可递咖啡甜甜圈等温和手段，也可拍桌、用灯照脸施压，共 6 种行动。嫌疑人可能行贿，收贿可缓解月底房租压力但恶评见报，持续收贿会招来黑手党分账甚至指定替罪者，最终按告发对象与是否收贿分三种结局。支持单人及最多 4 人分工合作（问话、查随身物、隔单向镜观察）；发售日期未定，暂不支持日语显示。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.4gamer.net/games/064/G106466/20261207033/",
+          "action": "create_event",
+          "recorded_at": "2026-12-07T10:16:57.358026+00:00",
+          "source_published_at": "2026-12-07T09:38:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "title": "《Puzzle & Dragons》系列新作《タスクバー＆ドラゴンズ》12 月 23 日 Steam 抢先体验",
+      "summary": "GungHo Online Entertainment 宣布，《Puzzle & Dragons》系列最新作《タスクバー＆ドラゴンズ》将于 12 月 23 日在 Steam 开启抢先体验，基本免费加道具收费。游戏是常驻桌面的放置防守型作品，系列怪物以 Q 版形象在屏幕角落全自动冒险，玩家可组建队伍；关闭游戏期间也积累金币，并支持透过显示融入桌面。",
+      "topics": [
+        "GungHo Online Entertainment",
+        "タスクバー＆ドラゴンズ",
+        "Puzzle & Dragons",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-07T10:16:51.727195+00:00",
+      "updated_at": "2026-12-07T10:16:51.727195+00:00",
+      "content_updated_at": "2026-12-07T10:16:51.727195+00:00",
+      "reported_at": "2026-12-07T09:55:37+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/064/G106464/20261207030/",
+          "title": "「パズル＆ドラゴンズ」シリーズの最新作「タスクバー＆ドラゴンズ」，早期アクセスをSteamで12月23日に開始。基本プレイ無料",
+          "published_at": "2026-12-07T09:55:37+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 252,
+          "text": "GungHo Online Entertainment 于 2026 年 12 月 7 日宣布，《Puzzle & Dragons》系列最新作《タスクバー＆ドラゴンズ》将于 12 月 23 日在 Steam 开启抢先体验，采用基本免费加道具收费模式。该作为常驻桌面的放置型防守游戏，怪物在屏幕角落全自动冒险，支持透过显示，关闭游戏时也会积累金币。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/064/G106464/20261207030/",
+          "action": "create_event",
+          "recorded_at": "2026-12-07T10:16:51.727917+00:00",
+          "source_published_at": "2026-12-07T09:55:37+00:00"
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "title": "Rob Nelson 回顾《GTA6》从三主角构想转为情侣主角",
+      "summary": "Rockstar North 联合工作室负责人 Rob Nelson 在 Slant Magazine 采访中表示，《GTA6》开发初期曾考虑沿用《GTA5》的三主角结构，让三名角色各有独立人生，之后也出现过改回单一主角的方案，最终定为 Jason 与 Lucia 这对情侣担纲主线，并称让两人在开放世界中协作是开发挑战。",
+      "topics": [
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "Rockstar North",
+        "Rob Nelson"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-07T10:16:46.297958+00:00",
+      "updated_at": "2026-12-07T10:16:46.297958+00:00",
+      "content_updated_at": "2026-12-07T10:16:46.297958+00:00",
+      "reported_at": "2026-12-07T10:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/07/175768.html",
+          "title": "『GTA6』開発当初は“3人主人公”の構想だったと開発者語る―1人に戻す案も浮上、最終的にカップルの物語を描くことに",
+          "published_at": "2026-12-07T10:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 251,
+          "text": "Rockstar North 联合工作室负责人 Rob Nelson 在接受 Slant Magazine 采访时透露，《GTA6》开发初期曾考虑像《GTA5》那样设置三名各有独立人生的主角，之后也出现过改回单一主角的方案，最终定为 Jason 与 Lucia 这对情侣为主角，并把两人在开放世界中的协作视为开发挑战。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/07/175768.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-07T10:16:46.298603+00:00",
+          "source_published_at": "2026-12-07T10:00:03+00:00"
+        }
+      ]
+    },
     {
       "id": 236,
       "title": "失传手游《Kingdom Hearts Coded》被粉丝完整抢救恢复",
