@@ -1,7 +1,80 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T10:17:11.991284+00:00",
+  "generated_at": "2026-12-08T10:16:43.394990+00:00",
   "events": [
+    {
+      "id": 247,
+      "title": "增量灭蟑游戏《Too Many Roaches》登陆 Steam 发售",
+      "summary": "Heavy Feather Games 于 12 月 8 日在 Steam 发售 PC 增量游戏《Too Many Roaches》，定价 705 日元，12 月 15 日前八折。玩家从手指拍蟑螂起步，逐步购入 9 种武器与爆竹、轰炸无人机等装置，按五个厨房区域推进，对抗飞行、分裂、装甲等亚种并最终迎战 Boss「King」。精神值「神经」耗尽则当晚收工，残余蟑螂会繁殖变多；通关后开放无尽模式。",
+      "topics": [
+        "Heavy Feather Games",
+        "Too Many Roaches",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-08T10:16:40.539950+00:00",
+      "updated_at": "2026-12-08T10:16:40.539950+00:00",
+      "content_updated_at": "2026-12-08T10:16:40.539950+00:00",
+      "reported_at": "2026-12-08T09:48:40+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/055/G105586/20261208037/",
+          "title": "指一本で始めるゴキブリ駆除が，ミニガンや爆撃ドローンを投入するほど大規模な戦いに。インクリメンタルゲーム「Too Many Roaches」，本日発売",
+          "published_at": "2026-12-08T09:48:40+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 258,
+          "text": "Heavy Feather Games 于 2026 年 12 月 8 日在 Steam 发售 PC 增量游戏《Too Many Roaches》，售价 705 日元（含税），12 月 15 日前 20% 折扣。玩家从用手指拍蟑螂开始，用金币购买拖鞋、电蚊拍、冷冻喷雾、霰弹枪、迷你机枪、火焰喷射器等 9 种武器，以及爆竹、炸药、轰炸无人机、武装扫地机器人等装置，按桌面/水槽与灶台/炉灶与冰箱上方/地板/整个厨房 5 个区域依次推进，区域内有搅拌机、电扇等机关可用。蟑螂有飞行、分裂、装甲等亚种，最终有 Boss「King」。代表精神余裕的「神经」随时间减少，蟑螂爬上手臂会加速削减；耗尽则当晚结束，剩余蟑螂会繁殖增多。通关后开放无尽模式，各区域每轮蟑螂密度递增。体验版已于 11 月 5 日推出，团队据玩家反馈调整了节奏与武器操作。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.4gamer.net/games/055/G105586/20261208037/",
+          "action": "create_event",
+          "recorded_at": "2026-12-08T10:16:40.540641+00:00",
+          "source_published_at": "2026-12-08T09:48:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "title": "《Divinity》获PC Gaming Show: Most Wanted 2026最受期待第1名，开发纪录片公开",
+      "summary": "PC Gamer于日本时间2026年12月4日举办的“PC Gaming Show: Most Wanted 2026”宣布，Larian Studios开发中的新作RPG《Divinity》获评最受期待游戏第1名，并同步公开约10分钟开发纪录片。片中称本作选择与后果之丰富令《Baldur's Gate 3》都显得像一本道游戏，元素互动大幅进化，新引擎能识别水域并让电系魔法带电，物体按材质对火焰等作出反应，还支持实时物理演算；技能总数超过《Baldur's Gate 3》，种族与职业对道具使用的限制被尽量取消。正式发售时间未公布。",
+      "topics": [
+        "Larian Studios",
+        "Divinity",
+        "PC Gamer",
+        "PC Gaming Show: Most Wanted 2026"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-08T10:16:34.523803+00:00",
+      "updated_at": "2026-12-08T10:16:34.523803+00:00",
+      "content_updated_at": "2026-12-08T10:16:34.523803+00:00",
+      "reported_at": "2026-12-08T09:49:49+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/968/G096855/20261208038/",
+          "title": "「Baldur's Gate 3」が一本道のゲームに見えるほどの自由度に。Larian Studiosの新作RPG「Divinity」の開発ドキュメンタリーが公開",
+          "published_at": "2026-12-08T09:49:49+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 257,
+          "text": "PC Gamer于日本时间2026年12月4日举办的线上活动“PC Gaming Show: Most Wanted 2026”中，Larian Studios开发中的新作RPG《Divinity》被选为最受期待游戏第1位，并同期公开了约10分钟的开发纪录片；纪录片称本作自由度之高令《Baldur's Gate 3》都显得像一本道游戏，战斗元素互动大幅进化，新引擎可识别水域与材质反应，正式发售时间未公布。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/968/G096855/20261208038/",
+          "action": "create_event",
+          "recorded_at": "2026-12-08T10:16:34.524417+00:00",
+          "source_published_at": "2026-12-08T09:49:49+00:00"
+        }
+      ]
+    },
     {
       "id": 244,
       "title": "《马拉松》PvE模式 Expedition 实机公开，随 Symbiosis 更新上线",
