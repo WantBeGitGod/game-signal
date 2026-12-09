@@ -1,7 +1,79 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T10:16:43.394990+00:00",
+  "generated_at": "2026-12-09T10:11:35.243289+00:00",
   "events": [
+    {
+      "id": 249,
+      "title": "Nexon 提名姜大贤为下任代表董事社长",
+      "summary": "Nexon 于2026年12月9日宣布提名姜大贤为下任代表董事社长，预计2027年3月定期股东大会及其后董事会正式决定。现任社长李政宪届时退任社长、改任董事再任候选人并担任顾问协助交接。姜大贤在 Nexon 任职超20年，参与《MapleStory》《Arad 战记》等系列成长，并曾任 Nexon Korea 副社长和 Nexon Intelligence Labs 负责人。新体制称将发挥既有 IP 与运营能力并引入 AI 寻求增长。",
+      "topics": [
+        "Nexon",
+        "姜大贤",
+        "李政宪"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-09T10:11:19.713134+00:00",
+      "updated_at": "2026-12-09T10:11:19.713134+00:00",
+      "content_updated_at": "2026-12-09T10:11:19.713134+00:00",
+      "reported_at": "2026-12-09T09:56:05+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/999/G999905/20261209034/",
+          "title": "ネクソン，次期代表取締役社長にカン・デヒョン氏を指名。新体制では，既存IPや長年培ったノウハウを生かし，AIを取り入れてさらなる成長を目指す",
+          "published_at": "2026-12-09T09:56:05+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 260,
+          "text": "Nexon 于2026年12月9日宣布提名姜大贤为下任代表董事社长，将在2027年3月定期股东大会及其后的董事会后正式决定；现任社长李政宪将在股东大会结束时退任社长、改任董事再任候选人，之后担任顾问以协助经营过渡；姜大贤在 Nexon 任职超过20年，曾参与《MapleStory》《Arad 战记》等主力系列成长，并曾任 Nexon Korea 副社长及 Nexon Intelligence Labs 负责人，现与李政宪共同担任联席 CEO 制定当前增长战略；新体制计划在发挥既有 IP、开发经验、全球玩家社区与运营能力的同时引入 AI 寻求增长。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/999/G999905/20261209034/",
+          "action": "create_event",
+          "recorded_at": "2026-12-09T10:11:19.713678+00:00",
+          "source_published_at": "2026-12-09T09:56:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "title": "《Console Archives フロントライン》12月10日登陆 Switch 2 与 PS5",
+      "summary": "Hamster 宣布1985年 Taito 家用机游戏《フロントライン》的复刻版《Console Archives フロントライン》将于2026年12月10日在 Switch 2 与 PS5 配信，售价800日元（含税）。玩家可用手枪、手榴弹穿越山谷、草原与桥梁进攻敌阵，途中可搭乘战车与装甲车，炸毁敌阵最深处即通关。收录本体仅日版，菜单与手册支持含日语在内6种语言；同日还将配信街机版复刻《Arcade Archives 2 フロントライン》。",
+      "topics": [
+        "Hamster",
+        "Taito",
+        "Console Archives フロントライン"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-09T10:11:15.099238+00:00",
+      "updated_at": "2026-12-09T10:11:15.099238+00:00",
+      "content_updated_at": "2026-12-09T10:11:15.099238+00:00",
+      "reported_at": "2026-12-09T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/065/G106527/20261209024/",
+          "title": "戦車や装甲車を乗りこなし，敵陣の破壊を目指す「コンソールアーカイブス フロントライン」，12月10日配信。1985年発売の家庭用ゲームの復刻版",
+          "published_at": "2026-12-09T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 259,
+          "text": "Hamster 宣布《Console Archives フロントライン》将于2026年12月10日在 Switch 2 与 PS5 配信，售价800日元（含税）；本作复刻1985年 Taito 面向8位家用机的《フロントライン》，玩家可使用手枪、手榴弹穿越山谷、草原与桥梁进攻敌阵，途中可搭乘战车与装甲车，用手榴弹炸毁敌阵最深处即通关；收录游戏本体仅日版，选项菜单与手册支持含日语在内的6种语言；同日还将配信街机版复刻《Arcade Archives 2 フロントライン》（Switch 2/PS5/Xbox Series X|S/PC）。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/065/G106527/20261209024/",
+          "action": "create_event",
+          "recorded_at": "2026-12-09T10:11:15.099794+00:00",
+          "source_published_at": "2026-12-09T10:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": 247,
       "title": "增量灭蟑游戏《Too Many Roaches》登陆 Steam 发售",
