@@ -1,7 +1,80 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T10:11:35.243289+00:00",
+  "generated_at": "2026-12-10T10:13:56.846879+00:00",
   "events": [
+    {
+      "id": 253,
+      "title": "Nvidia Reflex 2 在《The Finals》正式上线，宣称最多降低 74% 延迟",
+      "summary": "Nvidia 的 Reflex 2 输入延迟降低技术正式推出，首发仅支持《The Finals》。官方宣称在 RTX 显卡与 RTX Spark 上最多可降低 74% 延迟，该数字尚未经本站实测。Reflex 2 基于 Frame Warp，在帧渲染前用最新输入调整相机并扭曲已有帧，再以预测式渲染填补图像空洞，主要降低鼠标移动与镜头旋转延迟；官方建议 70 fps 以上使用以保持画质。Nvidia 表示即将发布 SDK，供更多开发者接入。",
+      "topics": [
+        "NVIDIA",
+        "The Finals",
+        "Reflex 2"
+      ],
+      "kind": "development",
+      "created_at": "2026-12-10T10:13:52.992285+00:00",
+      "updated_at": "2026-12-10T10:13:52.992285+00:00",
+      "content_updated_at": "2026-12-10T10:13:52.992285+00:00",
+      "reported_at": "2026-12-10T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+          "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+          "published_at": "2026-12-10T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 264,
+          "text": "Nvidia 的 Reflex 2 输入延迟降低技术在《The Finals》中正式上线，首发仅支持该游戏；Nvidia 宣称在 RTX 显卡与 RTX Spark 上最多可降低 74% 延迟，并即将发布 Reflex 2 SDK 供开发者接入。该技术基于 Frame Warp，在帧渲染前用最新的鼠标或手柄输入调整相机位置并扭曲已有帧，再以预测式渲染算法填补扭曲产生的图像空洞，从而降低鼠标移动和镜头旋转延迟；官方建议在 70 fps 以上使用以保持画质。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+          "action": "create_event",
+          "recorded_at": "2026-12-10T10:13:52.992933+00:00",
+          "source_published_at": "2026-12-10T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "title": "《Dead Account ～二つの蒼い炎～》东南亚版先行上线，媒体试玩报告出炉",
+      "summary": "Smilegate已于12月3日推出《Dead Account ～二つの蒼い炎～》东南亚版，涵盖iOS、Android和PC（STOVE），日本版仍在事前登录。AUTOMATON在开发环境提前试玩后介绍，本作是以漫画《Dead Account》为原作的生存类Roguelite RPG，玩家可自由编成5人小队，每关约5分钟，并可用Fever模式反攻；报道还肯定其单手操作轻便、竖屏演出及对原作名场面的还原，认为未读过原作也能上手。",
+      "topics": [
+        "Smilegate",
+        "IAN Games",
+        "Dead Account ～二つの蒼い炎～",
+        "AUTOMATON"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-10T10:13:47.769321+00:00",
+      "updated_at": "2026-12-10T10:13:47.769321+00:00",
+      "content_updated_at": "2026-12-10T10:13:47.769321+00:00",
+      "reported_at": "2026-12-10T10:00:44+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://automaton-media.com/articles/reportjp/dead-account-20261210-483976/",
+          "title": "『デッドアカウント～二つの蒼い炎～』は原作ガン無視の“超ヘンテコチーム”で好き勝手楽しめる。原作に異常にこだわったからこそできる自由さ",
+          "published_at": "2026-12-10T10:00:44+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 263,
+          "text": "Smilegate于12月3日推出《Dead Account ～二つの蒼い炎～》东南亚版先行上线，支持iOS/Android与PC（STOVE），日本版正在事前登录；AUTOMATON在开发环境提前试玩，称其为可5人1队编成、每关约5分钟、带Fever模式的手游/PC生存类Roguelite RPG，并认为其操作轻便、演出与对原作的还原度高。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://automaton-media.com/articles/reportjp/dead-account-20261210-483976/",
+          "action": "create_event",
+          "recorded_at": "2026-12-10T10:13:47.769983+00:00",
+          "source_published_at": "2026-12-10T10:00:44+00:00"
+        }
+      ]
+    },
     {
       "id": 249,
       "title": "Nexon 提名姜大贤为下任代表董事社长",
