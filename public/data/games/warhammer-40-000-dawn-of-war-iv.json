@@ -34,7 +34,7 @@
   "review_total": 0,
   "developer": "KING Art",
   "publisher": "Deep Silver",
-  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796377260",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
   "steam_url": "https://store.steampowered.com/app/2272360",
   "product_family_identity": "appid:2272360",
   "product_family_appid": "2272360",
@@ -43,6 +43,14 @@
     {
       "date": "2026-12-04",
       "peak": 62950
+    },
+    {
+      "date": "2026-12-05",
+      "peak": 63804
+    },
+    {
+      "date": "2026-12-06",
+      "peak": 69310
     }
   ]
 }
