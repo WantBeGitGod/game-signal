@@ -1,0 +1,547 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-08",
+  "title": "12.08 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 12.97,
+    "fact_summary": "Dirt Town 今日观测峰值 14,414，未超过过往最高峰值 18,403，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-04",
+      "current_release_date": "2026-12-04",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-08 17:50:35",
+      "current_peak": 14414,
+      "previous_peak": 18403,
+      "previous_record_peak": 18403,
+      "growth_rate": -0.2168,
+      "record_growth_rate": -0.2168,
+      "scoring_peak": 14414,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 12.97,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.586,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.5419,
+      "growth_scale_crossing_component": 0.0441,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 12.97,
+      "event_adjusted_score": 12.97,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 12.97,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 12.97,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 4,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 4,
+      "steam_release_age_days": 4,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-04",
+      "release_event_age_days": 4,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 6,
+      "trend": [
+        {
+          "date": "2026-12-05",
+          "peak": 10310
+        },
+        {
+          "date": "2026-12-06",
+          "peak": 16139
+        },
+        {
+          "date": "2026-12-07",
+          "peak": 18403
+        },
+        {
+          "date": "2026-12-08",
+          "peak": 14414
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5275590"
+      }
+    ],
+    "game": {
+      "slug": "dirt-town",
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "name_cn": null,
+      "description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+      "release_date": "2026-12-04",
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "部分支持控制器",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Skyturns",
+      "publisher": "Skyturns",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "steam_url": "https://store.steampowered.com/app/5275590",
+      "product_family_identity": "appid:5275590",
+      "product_family_appid": "5275590",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-05",
+          "peak": 10310
+        },
+        {
+          "date": "2026-12-06",
+          "peak": 16139
+        },
+        {
+          "date": "2026-12-07",
+          "peak": 18403
+        },
+        {
+          "date": "2026-12-08",
+          "peak": 14414
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Dirt Town 是一款开着工程机械改造地形的沙盒模拟游戏。你要自己把荒地修成能走重车的路，再把挖出的资源运出去；最多四人可以一起干活。",
+      "reference_frame": "先把它想成一处需要亲手施工的采矿现场：挡路的树和石头要清走，坑洼要填，碎石要运来铺路。沙土、黏土和积水会改变施工与行驶条件，修好的路又会影响下一趟运输。",
+      "for_players": "适合喜欢慢慢摆弄重型机械、看着一片工地在自己手里成形的人。愿意为了让下一趟运输顺一点，回头修路、调整施工顺序，就比较容易找到乐趣。",
+      "not_for_players": "如果你只想高速驾驶，或讨厌重复搬运和处理泥地，这种围绕施工与运输逐步推进的节奏可能不合胃口。",
+      "star_reason": "12 月 8 日本地观测峰值 14,414，低于此前纪录 18,403。前序候选触及重复摘星限制，本作从模型第六名顺延首次摘星；首发观察已通过，当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "开机械清障、推土和挖沟，替运料车打通路线，再寻找并开采资源。",
+        "把资源运出赚取收入，购买更好的机械或传送带，继续向地图深处施工；想换换口味，也能修条越野摩托赛道。"
+      ],
+      "content_length": 418
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-10T12:25:57+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 17,
+          "inspected_count": 20,
+          "top_views": 252885,
+          "search_url": "https://www.youtube.com/results?search_query=Dirt%20Town",
+          "sources": [
+            {
+              "title": "🔴LIVE - DIRT TOWN - BACK TO WORK",
+              "url": "https://www.youtube.com/watch?v=pBTIaHGJkXo",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "We’re Draining an ENTIRE Lake to Build New Roads! | Dirt Town Timelapse",
+              "url": "https://www.youtube.com/watch?v=TLm5GADAzUc",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "Dirt Town – HOW TO BUILD PERFECT ROADS! 10 Tips That Make a Difference",
+              "url": "https://www.youtube.com/watch?v=1Vp8TilByHs",
+              "published_on": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 19,
+          "inspected_count": 30,
+          "top_views": 2769,
+          "search_url": "https://search.bilibili.com/all?keyword=Dirt%20Town",
+          "sources": [
+            {
+              "title": "[双语]坡度桩8种颜色怎么用？ Dirt Town 推土机自动找平造坡道保姆级教学 W5QlxXKK2PE",
+              "url": "https://www.bilibili.com/video/BV1syCMz4E9W/",
+              "published_on": "2026-12-06"
+            },
+            {
+              "title": "Dirt Town 治好了中登电子阳痿",
+              "url": "https://www.bilibili.com/video/BV1VakfzyE8m/",
+              "published_on": "2026-12-08"
+            },
+            {
+              "title": "（附安装包见up主页简介） dirt town （泥土小镇）挖掘机修路",
+              "url": "https://www.bilibili.com/video/BV1FNCBziEZC/",
+              "published_on": "2026-12-10"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 6。",
+    "selection_context": {
+      "model_rank": 6,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 12.97,
+    "fact_summary": "Dirt Town 今日观测峰值 14,414，未超过过往最高峰值 18,403，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-04",
+      "current_release_date": "2026-12-04",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-08 17:50:35",
+      "current_peak": 14414,
+      "previous_peak": 18403,
+      "previous_record_peak": 18403,
+      "growth_rate": -0.2168,
+      "record_growth_rate": -0.2168,
+      "scoring_peak": 14414,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 12.97,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.586,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.5419,
+      "growth_scale_crossing_component": 0.0441,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 12.97,
+      "event_adjusted_score": 12.97,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 12.97,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 12.97,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 4,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 4,
+      "steam_release_age_days": 4,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-04",
+      "release_event_age_days": 4,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 6,
+      "trend": [
+        {
+          "date": "2026-12-05",
+          "peak": 10310
+        },
+        {
+          "date": "2026-12-06",
+          "peak": 16139
+        },
+        {
+          "date": "2026-12-07",
+          "peak": 18403
+        },
+        {
+          "date": "2026-12-08",
+          "peak": 14414
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5275590"
+      }
+    ],
+    "game": {
+      "slug": "dirt-town",
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "name_cn": null,
+      "description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+      "release_date": "2026-12-04",
+      "genres": [
+        "独立",
+        "模拟",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "部分支持控制器",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Skyturns",
+      "publisher": "Skyturns",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "steam_url": "https://store.steampowered.com/app/5275590",
+      "product_family_identity": "appid:5275590",
+      "product_family_appid": "5275590",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-05",
+          "peak": 10310
+        },
+        {
+          "date": "2026-12-06",
+          "peak": 16139
+        },
+        {
+          "date": "2026-12-07",
+          "peak": 18403
+        },
+        {
+          "date": "2026-12-08",
+          "peak": 14414
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Dirt Town 是一款开着工程机械改造地形的沙盒模拟游戏。你要自己把荒地修成能走重车的路，再把挖出的资源运出去；最多四人可以一起干活。",
+      "reference_frame": "先把它想成一处需要亲手施工的采矿现场：挡路的树和石头要清走，坑洼要填，碎石要运来铺路。沙土、黏土和积水会改变施工与行驶条件，修好的路又会影响下一趟运输。",
+      "for_players": "适合喜欢慢慢摆弄重型机械、看着一片工地在自己手里成形的人。愿意为了让下一趟运输顺一点，回头修路、调整施工顺序，就比较容易找到乐趣。",
+      "not_for_players": "如果你只想高速驾驶，或讨厌重复搬运和处理泥地，这种围绕施工与运输逐步推进的节奏可能不合胃口。",
+      "star_reason": "12 月 8 日本地观测峰值 14,414，低于此前纪录 18,403。前序候选触及重复摘星限制，本作从模型第六名顺延首次摘星；首发观察已通过，当天缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "开机械清障、推土和挖沟，替运料车打通路线，再寻找并开采资源。",
+        "把资源运出赚取收入，购买更好的机械或传送带，继续向地图深处施工；想换换口味，也能修条越野摩托赛道。"
+      ],
+      "content_length": 418
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-10T12:25:57+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 17,
+          "inspected_count": 20,
+          "top_views": 252885,
+          "search_url": "https://www.youtube.com/results?search_query=Dirt%20Town",
+          "sources": [
+            {
+              "title": "🔴LIVE - DIRT TOWN - BACK TO WORK",
+              "url": "https://www.youtube.com/watch?v=pBTIaHGJkXo",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "We’re Draining an ENTIRE Lake to Build New Roads! | Dirt Town Timelapse",
+              "url": "https://www.youtube.com/watch?v=TLm5GADAzUc",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "Dirt Town – HOW TO BUILD PERFECT ROADS! 10 Tips That Make a Difference",
+              "url": "https://www.youtube.com/watch?v=1Vp8TilByHs",
+              "published_on": "2026-12-10"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 19,
+          "inspected_count": 30,
+          "top_views": 2769,
+          "search_url": "https://search.bilibili.com/all?keyword=Dirt%20Town",
+          "sources": [
+            {
+              "title": "[双语]坡度桩8种颜色怎么用？ Dirt Town 推土机自动找平造坡道保姆级教学 W5QlxXKK2PE",
+              "url": "https://www.bilibili.com/video/BV1syCMz4E9W/",
+              "published_on": "2026-12-06"
+            },
+            {
+              "title": "Dirt Town 治好了中登电子阳痿",
+              "url": "https://www.bilibili.com/video/BV1VakfzyE8m/",
+              "published_on": "2026-12-08"
+            },
+            {
+              "title": "（附安装包见up主页简介） dirt town （泥土小镇）挖掘机修路",
+              "url": "https://www.bilibili.com/video/BV1FNCBziEZC/",
+              "published_on": "2026-12-10"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 6。",
+    "selection_context": {
+      "model_rank": 6,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.0,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
