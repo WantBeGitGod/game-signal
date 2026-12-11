@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-11T18:20:59",
+  "generated_at": "2026-12-11T20:46:36",
   "games": [
     {
       "game": {
@@ -53,9 +53,11 @@
         "product_family_appid": "4150720",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "drunken-goddess-reflux"
+      ],
+      "article_title": "酒鬼女神的酒诡-这杯下去，规矩也醉了",
+      "article_published_at": "2026-12-11",
       "star_dates": [
         "2026-12-10",
         "2026-12-09"
@@ -63,7 +65,7 @@
       "member_appids": [
         "4150720"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-10"
     },
     {
