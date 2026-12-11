@@ -1,0 +1,503 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-10",
+  "title": "12.10 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 38.73,
+    "fact_summary": "Drunken Goddess Reflux 今日观测峰值 127,381，较过往最高峰值提升 +16%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-08",
+      "current_release_date": "2026-12-08",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-10 17:50:16",
+      "current_peak": 127381,
+      "previous_peak": 109914,
+      "previous_record_peak": 109914,
+      "growth_rate": 0.1589,
+      "record_growth_rate": 0.1589,
+      "scoring_peak": 127381,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 40.0,
+      "raw_record_growth_score": 5.56,
+      "growth_score_multiplier": 1.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 19.3297,
+      "growth_scale_crossing_component": 1.1738,
+      "record_growth_score": 5.56,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 45.56,
+      "event_adjusted_score": 45.56,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 45.56,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 38.73,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 2,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 2,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-08",
+      "release_event_age_days": 2,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-09",
+          "peak": 109914
+        },
+        {
+          "date": "2026-12-10",
+          "peak": 127381
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/4150720"
+      }
+    ],
+    "game": {
+      "slug": "drunken-goddess-reflux",
+      "appid": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "name_cn": null,
+      "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+      "release_date": "2026-12-08",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 输入 API 支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Alliance Arts, WHO YOU",
+      "publisher": " Alliance Arts",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
+      "steam_url": "https://store.steampowered.com/app/4150720",
+      "product_family_identity": "appid:4150720",
+      "product_family_appid": "4150720",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-09",
+          "peak": 109914
+        },
+        {
+          "date": "2026-12-10",
+          "peak": 127381
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《酒鬼女神的酒诡》是一场和恶魔对坐喝酒的单人生存较量。桌上不同酒精度的小酒杯成了俄罗斯轮盘，你要撑过这一夜，先让对面的恶魔醉到吐出灵魂。",
+      "reference_frame": "理解它可以从俄罗斯轮盘的风险感入手：每一杯都有不同分量，喝下去会把自己推向更醉的状态。醉意同时又让你有机会使出打破规则的招数，继续喝的危险和反击的机会绑在了一起。",
+      "for_players": "适合喜欢短规则里的危险选择，也愿意看角色表演、享受荒诞气氛的人。比起自由探索，你更想盯着眼前的对手，看看下一杯会把局势带到哪里。",
+      "not_for_players": "如果你反感大量饮酒和呕吐的表现，或希望靠稳定操作控制所有结果，这种把失控感放在桌面中央的体验可能不合胃口。",
+      "star_reason": "12 月 10 日本地观测峰值 127,381，较此前观测纪录增长约 16%，仍为模型第一名。这是第二次摘星，已计入重复摘星折扣；首发观察通过，当天评分快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "围绕桌上的小酒杯与恶魔推杯换盏，在豪饮较量中推进双方的醉酒状态。",
+        "喝醉后利用能打破规则的招数继续周旋，争取让恶魔先撑不住，再看这一夜走向哪一种结局。"
+      ],
+      "content_length": 428
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-11T10:12:03+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 13,
+          "inspected_count": 20,
+          "top_views": 421210,
+          "search_url": "https://www.youtube.com/results?search_query=Drunken%20Goddess%20Reflux",
+          "sources": [
+            {
+              "title": "Drunken Goddess Reflux - All 11 Endings (Including Secret Endings)",
+              "url": "https://www.youtube.com/watch?v=HT-9xjiah94",
+              "published_on": "2026-12-09"
+            },
+            {
+              "title": "Drunken Goddess Reflux ALL 11 ENDINGS - Outdrink A Demon Girl Or Stay With Her Forever she loves you",
+              "url": "https://www.youtube.com/watch?v=tp1z5udDT4w",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "DRUNKEN GODDESS REFLUX - All Endings (Happy & True Ending)",
+              "url": "https://www.youtube.com/watch?v=32KmxsX9MGY",
+              "published_on": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 8,
+          "inspected_count": 30,
+          "top_views": 13000,
+          "search_url": "https://search.bilibili.com/all?keyword=Drunken%20Goddess%20Reflux",
+          "sources": [
+            {
+              "title": "酒鬼女神的酒诡/ Drunken Goddess Reflux 下载教程",
+              "url": "https://www.bilibili.com/video/BV1gTCqzLEn5/",
+              "published_on": "2026-12-09"
+            },
+            {
+              "title": "[双语]11个结局全解锁！ Drunken Goddess Reflux 全结局流程含隐藏结局触发条件 HT-9xjiah94",
+              "url": "https://www.bilibili.com/video/BV1PECzz1EXQ/",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "【 酒鬼女神中的酒诡 Drunken Goddess Reflux 】初次游玩 病娇女神邀请你参加她的致命酒鬼赌游戏 是生是死掌握在你手中 决定结局命运的走向⚡",
+              "url": "https://www.bilibili.com/video/BV1X3CnzqETB/",
+              "published_on": "2026-12-11"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 38.73,
+    "fact_summary": "Drunken Goddess Reflux 今日观测峰值 127,381，较过往最高峰值提升 +16%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-08",
+      "current_release_date": "2026-12-08",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-10 17:50:16",
+      "current_peak": 127381,
+      "previous_peak": 109914,
+      "previous_record_peak": 109914,
+      "growth_rate": 0.1589,
+      "record_growth_rate": 0.1589,
+      "scoring_peak": 127381,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 40.0,
+      "raw_record_growth_score": 5.56,
+      "growth_score_multiplier": 1.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 19.3297,
+      "growth_scale_crossing_component": 1.1738,
+      "record_growth_score": 5.56,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 45.56,
+      "event_adjusted_score": 45.56,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 45.56,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 0.85,
+      "base_score": 38.73,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 2,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 2,
+      "steam_release_age_days": 2,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-08",
+      "release_event_age_days": 2,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-09",
+          "peak": 109914
+        },
+        {
+          "date": "2026-12-10",
+          "peak": 127381
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/4150720"
+      }
+    ],
+    "game": {
+      "slug": "drunken-goddess-reflux",
+      "appid": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "name_cn": null,
+      "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+      "release_date": "2026-12-08",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "Steam 输入 API 支持",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Alliance Arts, WHO YOU",
+      "publisher": " Alliance Arts",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
+      "steam_url": "https://store.steampowered.com/app/4150720",
+      "product_family_identity": "appid:4150720",
+      "product_family_appid": "4150720",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-09",
+          "peak": 109914
+        },
+        {
+          "date": "2026-12-10",
+          "peak": 127381
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《酒鬼女神的酒诡》是一场和恶魔对坐喝酒的单人生存较量。桌上不同酒精度的小酒杯成了俄罗斯轮盘，你要撑过这一夜，先让对面的恶魔醉到吐出灵魂。",
+      "reference_frame": "理解它可以从俄罗斯轮盘的风险感入手：每一杯都有不同分量，喝下去会把自己推向更醉的状态。醉意同时又让你有机会使出打破规则的招数，继续喝的危险和反击的机会绑在了一起。",
+      "for_players": "适合喜欢短规则里的危险选择，也愿意看角色表演、享受荒诞气氛的人。比起自由探索，你更想盯着眼前的对手，看看下一杯会把局势带到哪里。",
+      "not_for_players": "如果你反感大量饮酒和呕吐的表现，或希望靠稳定操作控制所有结果，这种把失控感放在桌面中央的体验可能不合胃口。",
+      "star_reason": "12 月 10 日本地观测峰值 127,381，较此前观测纪录增长约 16%，仍为模型第一名。这是第二次摘星，已计入重复摘星折扣；首发观察通过，当天评分快照缺少可靠评价，口碑倍率保持中性。",
+      "core_loop": [
+        "围绕桌上的小酒杯与恶魔推杯换盏，在豪饮较量中推进双方的醉酒状态。",
+        "喝醉后利用能打破规则的招数继续周旋，争取让恶魔先撑不住，再看这一夜走向哪一种结局。"
+      ],
+      "content_length": 428
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-11T10:12:03+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 13,
+          "inspected_count": 20,
+          "top_views": 421210,
+          "search_url": "https://www.youtube.com/results?search_query=Drunken%20Goddess%20Reflux",
+          "sources": [
+            {
+              "title": "Drunken Goddess Reflux - All 11 Endings (Including Secret Endings)",
+              "url": "https://www.youtube.com/watch?v=HT-9xjiah94",
+              "published_on": "2026-12-09"
+            },
+            {
+              "title": "Drunken Goddess Reflux ALL 11 ENDINGS - Outdrink A Demon Girl Or Stay With Her Forever she loves you",
+              "url": "https://www.youtube.com/watch?v=tp1z5udDT4w",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "DRUNKEN GODDESS REFLUX - All Endings (Happy & True Ending)",
+              "url": "https://www.youtube.com/watch?v=32KmxsX9MGY",
+              "published_on": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 8,
+          "inspected_count": 30,
+          "top_views": 13000,
+          "search_url": "https://search.bilibili.com/all?keyword=Drunken%20Goddess%20Reflux",
+          "sources": [
+            {
+              "title": "酒鬼女神的酒诡/ Drunken Goddess Reflux 下载教程",
+              "url": "https://www.bilibili.com/video/BV1gTCqzLEn5/",
+              "published_on": "2026-12-09"
+            },
+            {
+              "title": "[双语]11个结局全解锁！ Drunken Goddess Reflux 全结局流程含隐藏结局触发条件 HT-9xjiah94",
+              "url": "https://www.bilibili.com/video/BV1PECzz1EXQ/",
+              "published_on": "2026-12-10"
+            },
+            {
+              "title": "【 酒鬼女神中的酒诡 Drunken Goddess Reflux 】初次游玩 病娇女神邀请你参加她的致命酒鬼赌游戏 是生是死掌握在你手中 决定结局命运的走向⚡",
+              "url": "https://www.bilibili.com/video/BV1X3CnzqETB/",
+              "published_on": "2026-12-11"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
