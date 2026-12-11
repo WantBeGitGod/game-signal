@@ -1,7 +1,164 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T10:13:56.846879+00:00",
+  "generated_at": "2026-12-11T10:18:03.115232+00:00",
   "events": [
+    {
+      "id": 257,
+      "title": "The Game Awards 2026 获奖名单公布，《Grand Theft Auto VI》获年度游戏",
+      "summary": "The Game Awards 2026 已结束，《Grand Theft Auto VI》拿下年度游戏、玩家选择、最佳叙事、最佳游戏指导、最佳配乐、最佳音频设计与最佳动作冒险游戏，Lucia 扮演者 Manni L. Perez 获最佳表演。《The Legend of Zelda: Ocarina of Time》获最佳艺术指导，《Mina the Hollower》获最佳独立游戏，《Big Walk》获游戏影响力与最佳多人游戏，《The Witcher 3: Wild Hunt》获最佳持续运营游戏，《Crimson Desert》获最佳社区支持，《Phantom Blade Zero》获最佳动作游戏，《The Blood of Dawnwalker》获最佳角色扮演游戏，《Pokémon: Pokopia》获最佳家庭游戏与最佳模拟/策略游戏，《Marvel Tōkon: Fighting Souls》获最佳格斗游戏，《Star Wars: Galactic Racer》获最佳体育/竞速游戏，《Marvel’s Wolverine》获无障碍创新奖，《The Witcher IV》获最受期待游戏。",
+      "topics": [
+        "The Game Awards",
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "The Legend of Zelda: Ocarina of Time",
+        "Mina the Hollower",
+        "Big Walk",
+        "The Witcher 3: Wild Hunt",
+        "Crimson Desert",
+        "Phantom Blade Zero",
+        "The Blood of Dawnwalker",
+        "Pokémon: Pokopia",
+        "Marvel Tōkon: Fighting Souls",
+        "Star Wars: Galactic Racer",
+        "Marvel’s Wolverine",
+        "The Witcher IV"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-11T10:18:00.990406+00:00",
+      "updated_at": "2026-12-11T10:18:00.990406+00:00",
+      "content_updated_at": "2026-12-11T10:18:00.990406+00:00",
+      "reported_at": "2026-12-11T09:16:10+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/",
+          "title": "Here are all of the winners at The Game Awards 2026",
+          "published_at": "2026-12-11T09:16:10+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 268,
+          "text": "GamesBeat 报道 The Game Awards 2026 已结束并公布全部奖项，《Grand Theft Auto VI》获得年度游戏、玩家选择、最佳叙事、最佳游戏指导、最佳配乐、最佳音频设计、最佳动作冒险游戏，其 Lucia 扮演者 Manni L. Perez 获最佳表演；《The Legend of Zelda: Ocarina of Time》获最佳艺术指导，《Mina the Hollower》获最佳独立游戏，《Big Walk》获游戏影响力与最佳多人游戏，《The Witcher 3: Wild Hunt》获最佳持续运营游戏，《Crimson Desert》获最佳社区支持，《Phantom Blade Zero》获最佳动作游戏，《The Blood of Dawnwalker》获最佳角色扮演游戏，《Pokémon: Pokopia》获最佳家庭游戏与最佳模拟/策略游戏，《Marvel Tōkon: Fighting Souls》获最佳格斗游戏，《Star Wars: Galactic Racer》获最佳体育/竞速游戏，《Where Winds Meet》获最佳移动游戏，最佳 VR/AR 游戏为《Little Nightmares VR: Altered Echoes》，《Marvel’s Wolverine》获无障碍创新奖，《The Witcher IV》获最受期待游戏。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/",
+          "action": "create_event",
+          "recorded_at": "2026-12-11T10:18:00.991094+00:00",
+          "source_published_at": "2026-12-11T09:16:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "title": "《007 初露锋芒》公布首个 DLC「阿列夫之王」，定于2027年2月",
+      "summary": "IO Interactive 公布《007 初露锋芒》首个 DLC「阿列夫之王」预告片，内容将于2027年2月推出。莱尼·克拉维茨回归饰演海盗之王巴瓦马，Doja Cat 饰演其保镖妮妮。任务讲述军情六处借巴瓦马的人脉重建阿列夫情报网，邦德需查明威胁巴瓦马的势力，行动包含沙漠腹地调查、高速摩托追逐与刺客对抗，并牵出伊索拉·薇尔下落的线索。该 DLC 是2027年多个「零零委托」中的第一个。",
+      "topics": [
+        "007 First Light",
+        "IO Interactive"
+      ],
+      "kind": "dlc",
+      "created_at": "2026-12-11T10:17:54.702189+00:00",
+      "updated_at": "2026-12-11T10:17:54.702189+00:00",
+      "content_updated_at": "2026-12-11T10:17:54.702189+00:00",
+      "reported_at": "2026-12-11T09:34:58+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223426",
+          "title": "《007 初露锋芒》DLC“阿列夫之王”正式公布",
+          "published_at": "2026-12-11T09:34:58+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 267,
+          "text": "IO Interactive 公布《007 初露锋芒》首个 DLC「阿列夫之王」的全新预告片，该内容将于2027年2月推出；莱尼·克拉维茨再度饰演海盗之王巴瓦马，Doja Cat 加盟饰演其保镖妮妮；任务将深入阿列夫沙漠腹地，包含高速摩托追逐与刺客，是2027年多个「零零委托」中的第一个。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gcores.com/articles/223426",
+          "action": "create_event",
+          "recorded_at": "2026-12-11T10:17:54.702810+00:00",
+          "source_published_at": "2026-12-11T09:34:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "title": "Capcom 公布新《Ace Attorney》游戏 Next Chapter",
+      "summary": "Capcom 在 The Game Awards 2026 上以先导预告公布新的《Ace Attorney》游戏，暂名 Next Chapter，尚无发售日期，计划登陆 PC、PS5、Xbox Series X/S 与 Switch 2。预告中 Phoenix Wright 与一名戴律师徽章的酒保调酒师互动，后者身份暂未公开。系列创作者 Shu Takumi 回归担任导演与编剧，Kazuya Nuri 任美术总监与角色设计；Stephen Fu 接替 Sam Riegel 为 Phoenix Wright 配音，Kaiji Tang 为新辩护律师配音。这是 2017 年以来首款全新系列作。",
+      "topics": [
+        "Ace Attorney",
+        "Capcom",
+        "Phoenix Wright",
+        "Shu Takumi",
+        "Kazuya Nuri"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-11T10:17:49.725247+00:00",
+      "updated_at": "2026-12-11T10:17:49.725247+00:00",
+      "content_updated_at": "2026-12-11T10:17:49.725247+00:00",
+      "reported_at": "2026-12-11T09:42:52+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://gamesbeat.com/the-next-ace-attorney-game-is-teased-at-the-game-awards-2026/",
+          "title": "The next Ace Attorney game is teased at The Game Awards 2026",
+          "published_at": "2026-12-11T09:42:52+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 266,
+          "text": "Capcom 在 The Game Awards 2026 公布新的《Ace Attorney》游戏，暂名 Next Chapter，尚无发售日期，将登陆 PC、PS5、Xbox Series X/S 与 Switch 2；预告中 Phoenix Wright 接受一名戴律师徽章的酒保调酒师递来的饮品，该角色身份暂未公开。系列创作者 Shu Takumi 回归担任导演与编剧，Kazuya Nuri 担任美术总监与角色设计，Stephen Fu 接替 Sam Riegel 为 Phoenix Wright 配音，Kaiji Tang 为新辩护律师配音。这是自 2017 年以来首款全新《Ace Attorney》游戏。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://gamesbeat.com/the-next-ace-attorney-game-is-teased-at-the-game-awards-2026/",
+          "action": "create_event",
+          "recorded_at": "2026-12-11T10:17:49.725881+00:00",
+          "source_published_at": "2026-12-11T09:42:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "title": "《星球大战：旧共和国武士》重制版于 TGA 2026 重新亮相",
+      "summary": "Saber Interactive 与 Lucasfilm Games 合作的《星球大战：旧共和国武士》重制版在 2026 年游戏大奖放出首个正式预告。重制保留原版剧情与关键选择并加以扩展，采用新画面、增强动画与重做的实时动作战斗（含战术暂停），原版同伴回归。游戏将登陆 PC、PS5、Switch 2 与 Xbox Series X，发售日期与窗口尚未公布。",
+      "topics": [
+        "Star Wars: Knights of the Old Republic Remake",
+        "Saber Interactive",
+        "Lucasfilm Games"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-11T10:17:44.057548+00:00",
+      "updated_at": "2026-12-11T10:17:44.057548+00:00",
+      "content_updated_at": "2026-12-11T10:17:44.057548+00:00",
+      "reported_at": "2026-12-11T09:45:55+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-guide/",
+          "title": "Star Wars: Knights of the Old Republic Remake – Everything you need to know about the return of KOTOR",
+          "published_at": "2026-12-11T09:45:55+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 265,
+          "text": "《星球大战：旧共和国武士》重制版在 2026 年游戏大奖（The Game Awards）上放出首个正式预告，由 Saber Interactive 与 Lucasfilm Games 合作重制，采用新画面、增强动画与环境表现以及重做的实时动作战斗系统，支持战术暂停规划攻击；剧情与关键选择保留并有所扩展，可自定义主角由 Alix Wilton Regan 与 Ben Starr 配音，HK-47、Bastila、Zaalbar 等原版同伴回归、多数原配音演员回归（John Cygan 已故除外）；游戏将登陆 PC、PS5、Switch 2 与 Xbox Series X，发售日期与窗口尚未公布。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-guide/",
+          "action": "create_event",
+          "recorded_at": "2026-12-11T10:17:44.058085+00:00",
+          "source_published_at": "2026-12-11T09:45:55+00:00"
+        }
+      ]
+    },
     {
       "id": 253,
       "title": "Nvidia Reflex 2 在《The Finals》正式上线，宣称最多降低 74% 延迟",
