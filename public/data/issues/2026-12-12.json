@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-12",
+  "title": "12.12 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 40.0,
+    "fact_summary": "Path of Exile 2 今日观测峰值 504,511，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-11",
+      "current_release_date": "2026-12-11",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-12 17:50:26",
+      "current_peak": 504511,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 504511,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 40.0,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 1.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 4.9451,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 40.0,
+      "event_adjusted_score": 40.0,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 40.0,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 40.0,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 210665,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "角色扮演",
+        "免费"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-11",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 210665,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-12",
+          "peak": 504511
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/2694490"
+      }
+    ],
+    "game": {
+      "slug": "path-of-exile-2",
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "name_cn": null,
+      "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+      "release_date": "2026-12-11",
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "角色扮演",
+        "免费"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "大型多人在线",
+        "合作",
+        "在线合作",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "可用 HDR"
+      ],
+      "review_score": "多半好评",
+      "review_ratio": 74.0,
+      "review_total": 213765,
+      "developer": "Grinding Gear Games",
+      "publisher": "Grinding Gear Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+      "steam_url": "https://store.steampowered.com/app/2694490",
+      "product_family_identity": "appid:2694490",
+      "product_family_appid": "2694490",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-12",
+          "peak": 504511
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《流放之路 2》是一款俯视角刷宝动作 RPG：在黑暗大陆打怪捡装，把技能和装备搭成自己的战斗套路，独自冒险或与最多六人合作。",
+      "reference_frame": "玩过《暗黑破坏神 II》，你会熟悉清怪、筛掉落、换装后挑战更难区域的动力。这里还要把辅助宝石直接装进技能宝石，改变技能的作用方式；换一套搭配，也会改变你处理敌人的办法。",
+      "for_players": "适合享受研究配装、愿意反复尝试技能组合的人。掉落一件装备后，会想回去检查整套搭配，你就容易在这里找到长期目标。",
+      "not_for_players": "如果你希望一路轻松看剧情，或不愿花时间读属性、筛装备和重复刷取，这种边打边研究的节奏可能让你疲惫。",
+      "star_reason": "12 月 12 日本地观测峰值 504,511，模型排名第一，首次摘星，无需顺延。发行节点成熟门禁已通过，首个完整窗口基线证据仍不完整；当天缺少可靠评价，口碑倍率中性。",
+      "core_loop": [
+        "进入区域打怪、挑战有独特机制的首领，捡起装备并判断它能改善伤害、生存还是技能配合。",
+        "调整技能宝石、辅助宝石和被动天赋，再回到战斗验证；通关战役后继续探索终局区域，用更高风险换取新的成长机会。"
+      ],
+      "content_length": 421
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-12T10:13:23+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Path%20of%20Exile%202",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 40.0,
+    "fact_summary": "Path of Exile 2 今日观测峰值 504,511，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-11",
+      "current_release_date": "2026-12-11",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-12 17:50:26",
+      "current_peak": 504511,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 504511,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 40.0,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 1.0,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 4.9451,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 40.0,
+      "event_adjusted_score": 40.0,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 40.0,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 40.0,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 210665,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "角色扮演",
+        "免费"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-11",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 210665,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-12",
+          "peak": 504511
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/2694490"
+      }
+    ],
+    "game": {
+      "slug": "path-of-exile-2",
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "name_cn": null,
+      "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+      "release_date": "2026-12-11",
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "角色扮演",
+        "免费"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "大型多人在线",
+        "合作",
+        "在线合作",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持",
+        "可用 HDR"
+      ],
+      "review_score": "多半好评",
+      "review_ratio": 74.0,
+      "review_total": 213765,
+      "developer": "Grinding Gear Games",
+      "publisher": "Grinding Gear Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+      "steam_url": "https://store.steampowered.com/app/2694490",
+      "product_family_identity": "appid:2694490",
+      "product_family_appid": "2694490",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-12",
+          "peak": 504511
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《流放之路 2》是一款俯视角刷宝动作 RPG：在黑暗大陆打怪捡装，把技能和装备搭成自己的战斗套路，独自冒险或与最多六人合作。",
+      "reference_frame": "玩过《暗黑破坏神 II》，你会熟悉清怪、筛掉落、换装后挑战更难区域的动力。这里还要把辅助宝石直接装进技能宝石，改变技能的作用方式；换一套搭配，也会改变你处理敌人的办法。",
+      "for_players": "适合享受研究配装、愿意反复尝试技能组合的人。掉落一件装备后，会想回去检查整套搭配，你就容易在这里找到长期目标。",
+      "not_for_players": "如果你希望一路轻松看剧情，或不愿花时间读属性、筛装备和重复刷取，这种边打边研究的节奏可能让你疲惫。",
+      "star_reason": "12 月 12 日本地观测峰值 504,511，模型排名第一，首次摘星，无需顺延。发行节点成熟门禁已通过，首个完整窗口基线证据仍不完整；当天缺少可靠评价，口碑倍率中性。",
+      "core_loop": [
+        "进入区域打怪、挑战有独特机制的首领，捡起装备并判断它能改善伤害、生存还是技能配合。",
+        "调整技能宝石、辅助宝石和被动天赋，再回到战斗验证；通关战役后继续探索终局区域，用更高风险换取新的成长机会。"
+      ],
+      "content_length": 421
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-12T10:13:23+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Path%20of%20Exile%202",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Path%20of%20Exile%202",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
