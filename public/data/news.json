@@ -1,7 +1,80 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T10:18:03.115232+00:00",
+  "generated_at": "2026-12-12T10:11:40.717634+00:00",
   "events": [
+    {
+      "id": 260,
+      "title": "《Street Fighter 6》联动蒂法·洛克哈特2027年1月26日上线",
+      "summary": "卡普空确认《Street Fighter 6》首位非格斗游戏出身的客串角色蒂法·洛克哈特将于2027年1月26日加入，玩法预告在The Game Awards 2026首播。她的招式为赞甘流近身格斗搭配魔晶石飞行道具，并含极限技与海豚主题招式的致敬；第二套服装为《FF7 Remake》墙市场礼服，需通过游戏内获取槽或Fighter Coins解锁。导演中山贵之称联动经约三年协商，Square Enix及野村哲也团队曾审核招式还原。她为Year 4通行证第三名角色，后续还有Bosch。",
+      "topics": [
+        "Street Fighter 6",
+        "Capcom",
+        "Tifa Lockhart",
+        "Square Enix"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-12T10:11:38.115608+00:00",
+      "updated_at": "2026-12-12T10:11:38.115608+00:00",
+      "content_updated_at": "2026-12-12T10:11:38.115608+00:00",
+      "reported_at": "2026-12-12T09:00:52+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gamereactor.eu/street-fighter-6-tifa-lockhart-release-date-january-26/",
+          "title": "Street Fighter 6 gets its first crossover guest as Tifa Lockhart arrives January 26",
+          "published_at": "2026-12-12T09:00:52+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 271,
+          "text": "卡普空确认《Street Fighter 6》首位跨系列客串角色蒂法·洛克哈特将于2027年1月26日上线，玩法预告在2026年12月10日的The Game Awards首播。她的招式结合赞甘流近身打击与魔晶石投射，并致敬经典极限技及海豚主题招式；第二套服装为《FF7 Remake》墙市场篇的精致礼服，可通过Avatar Arcade模式获取槽或Fighter Coins解锁。导演中山贵之受访称这次联动约经三年协商，由Square Enix一位《Street Fighter 6》爱好者牵线，SE包括野村哲也的FF7团队审核了招式还原。她属于Year 4通行证第三名角色，该通行证售价29.99美元、终极版45.99美元。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gamereactor.eu/street-fighter-6-tifa-lockhart-release-date-january-26/",
+          "action": "create_event",
+          "recorded_at": "2026-12-12T10:11:38.116300+00:00",
+          "source_published_at": "2026-12-12T09:00:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "title": "《白银之城》开发者采访：2026年12月14日多平台免费上线",
+      "summary": "Game*Spark 采访《白银之城》开发者白水，该作定位为维多利亚风幻想都市中的侦探动作RPG，计划2026年12月14日以基本免费形式登陆PC（官网/Epic Games商店）、PS5、iOS、Android。受访者称二测后围绕战斗镜头、操作手感与UI可读性进行调整，并依测试反馈加入跳跃，另说明正开发独立多人模式「House of Greed」。",
+      "topics": [
+        "白銀の城",
+        "白水",
+        "Game*Spark"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-12T10:11:21.993744+00:00",
+      "updated_at": "2026-12-12T10:11:21.993744+00:00",
+      "content_updated_at": "2026-12-12T10:11:21.993744+00:00",
+      "reported_at": "2026-12-12T10:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/12/176065.html",
+          "title": "基本無料ミステリーアクションRPGがひしめく時代に、『白銀の城』は何を武器にする？開発者に訊く独自の魅力【インタビュー】",
+          "published_at": "2026-12-12T10:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 270,
+          "text": "Game*Spark 对《白银之城》开发者白水进行采访，受访者介绍该作为维多利亚风格的免费侦探动作RPG，计划于2026年12月14日在PC（官网/Epic Games商店）、PS5、iOS、Android推出；并谈及二测后调整战斗镜头、操作手感与UI可读性，加入跳跃功能，另开发独立多人模式「House of Greed」。",
+          "evidence_kind": "original_reporting",
+          "source_url": "http://www.gamespark.jp/article/2026/12/12/176065.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-12T10:11:21.994477+00:00",
+          "source_published_at": "2026-12-12T10:00:03+00:00"
+        }
+      ]
+    },
     {
       "id": 257,
       "title": "The Game Awards 2026 获奖名单公布，《Grand Theft Auto VI》获年度游戏",
