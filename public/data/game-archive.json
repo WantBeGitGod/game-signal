@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-12T18:14:34",
+  "generated_at": "2026-12-12T20:47:06",
   "games": [
     {
       "game": {
@@ -23,16 +23,18 @@
         "product_family_appid": "2694490",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "path-of-exile-2"
+      ],
+      "article_title": "流放之路2-免费入场，配装这门课还得自己上",
+      "article_published_at": "2026-12-12",
       "star_dates": [
         "2026-12-12"
       ],
       "member_appids": [
         "2694490"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-12"
     },
     {
