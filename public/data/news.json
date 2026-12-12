@@ -1,44 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T10:11:40.717634+00:00",
+  "generated_at": "2026-12-12T10:13:09.130702+00:00",
   "events": [
-    {
-      "id": 260,
-      "title": "《Street Fighter 6》联动蒂法·洛克哈特2027年1月26日上线",
-      "summary": "卡普空确认《Street Fighter 6》首位非格斗游戏出身的客串角色蒂法·洛克哈特将于2027年1月26日加入，玩法预告在The Game Awards 2026首播。她的招式为赞甘流近身格斗搭配魔晶石飞行道具，并含极限技与海豚主题招式的致敬；第二套服装为《FF7 Remake》墙市场礼服，需通过游戏内获取槽或Fighter Coins解锁。导演中山贵之称联动经约三年协商，Square Enix及野村哲也团队曾审核招式还原。她为Year 4通行证第三名角色，后续还有Bosch。",
-      "topics": [
-        "Street Fighter 6",
-        "Capcom",
-        "Tifa Lockhart",
-        "Square Enix"
-      ],
-      "kind": "announcement",
-      "created_at": "2026-12-12T10:11:38.115608+00:00",
-      "updated_at": "2026-12-12T10:11:38.115608+00:00",
-      "content_updated_at": "2026-12-12T10:11:38.115608+00:00",
-      "reported_at": "2026-12-12T09:00:52+00:00",
-      "prominence": "normal",
-      "recommendation": "",
-      "corrections": [],
-      "sources": [
-        {
-          "url": "https://www.gamereactor.eu/street-fighter-6-tifa-lockhart-release-date-january-26/",
-          "title": "Street Fighter 6 gets its first crossover guest as Tifa Lockhart arrives January 26",
-          "published_at": "2026-12-12T09:00:52+00:00"
-        }
-      ],
-      "progress": [
-        {
-          "id": 271,
-          "text": "卡普空确认《Street Fighter 6》首位跨系列客串角色蒂法·洛克哈特将于2027年1月26日上线，玩法预告在2026年12月10日的The Game Awards首播。她的招式结合赞甘流近身打击与魔晶石投射，并致敬经典极限技及海豚主题招式；第二套服装为《FF7 Remake》墙市场篇的精致礼服，可通过Avatar Arcade模式获取槽或Fighter Coins解锁。导演中山贵之受访称这次联动约经三年协商，由Square Enix一位《Street Fighter 6》爱好者牵线，SE包括野村哲也的FF7团队审核了招式还原。她属于Year 4通行证第三名角色，该通行证售价29.99美元、终极版45.99美元。",
-          "evidence_kind": "original_reporting",
-          "source_url": "https://www.gamereactor.eu/street-fighter-6-tifa-lockhart-release-date-january-26/",
-          "action": "create_event",
-          "recorded_at": "2026-12-12T10:11:38.116300+00:00",
-          "source_published_at": "2026-12-12T09:00:52+00:00"
-        }
-      ]
-    },
     {
       "id": 259,
       "title": "《白银之城》开发者采访：2026年12月14日多平台免费上线",
