@@ -25,9 +25,11 @@
           <PlatformAttention v-if="starSignal?.platform_attention" :attention="starSignal.platform_attention" compact />
         </aside>
       </div>
-      <HomeNews />
-      <section class="home-editorial">
-        <div class="section-heading"><h2>游戏文章</h2><NuxtLink to="/articles">全部文章 <ArrowRight :size="16" /></NuxtLink></div>
+    </div>
+    <HomeNews />
+    <section id="home-articles" class="home-editorial print-features">
+      <div class="page-shell">
+        <div class="section-heading"><h2>游戏<span>文章</span></h2><NuxtLink to="/articles">全部文章 <ArrowRight :size="16" /></NuxtLink></div>
         <div class="home-article-list">
           <NuxtLink v-for="article in articles" :key="article._path" :to="article._path" class="home-article">
             <CaseCover v-if="article.cover_image_url" :src="article.cover_image_url" :title="article.title || '游戏文章'" compact />
@@ -39,7 +41,9 @@
           </NuxtLink>
           <p v-if="!articles?.length">新的游戏文章正在整理中。</p>
         </div>
-      </section>
+      </div>
+    </section>
+    <div class="page-shell">
       <nav class="home-editions" aria-label="更多栏目">
         <NuxtLink to="/weekly">游戏周刊 <ArrowRight :size="18" /></NuxtLink>
         <NuxtLink to="/timeline">大作时间轴 <ArrowRight :size="18" /></NuxtLink>
@@ -68,3 +72,5 @@ const { data: recentIssues } = await useAsyncData("home-recent-stars", async () 
 })
 const { data: articles } = await useAsyncData("home-articles", async () => selectHomeArticles(await queryContent("/articles").find()))
 </script>
+
+<style src="~/assets/css/home-spread.css"></style>
