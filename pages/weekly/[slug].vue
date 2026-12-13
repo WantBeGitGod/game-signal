@@ -54,7 +54,8 @@
       <div class="section-heading">
         <div><h2>本周综合排名</h2></div>
       </div>
-      <div class="weekly-ranking-table" role="table" aria-label="本周综合前五">
+      <small class="swipe-note">左右滑动查看完整榜单</small>
+      <div class="weekly-ranking-table" tabindex="0" role="table" aria-label="本周综合前五">
         <div class="weekly-ranking-row is-head" role="row">
           <span>综合</span><span>游戏</span><span>第一</span><span>第二</span><span>摘星</span><span>上榜天数</span><span>周积分</span>
         </div>
@@ -111,7 +112,7 @@ const coverageNote = computed(() => {
   const total = Number(first?.metrics.coverage_total_days || 0)
   return covered && total && covered !== total ? `历史日榜保留 ${covered}/${total} 天；缺失日期不补造。` : ""
 })
-useSeoMeta({ title: issue.value.title, description: issue.value.summary })
+useEditionSeo({ title: issue.value.title, description: issue.value.summary })
 function feature(signal: WeeklySignal) { return issue.value?.editorial?.features[signal.game.appid || ""] }
 function metric(signal: WeeklySignal, key: string) { return signal.metrics[key] ?? "—" }
 function rankCount(signal: WeeklySignal, rank: number) {

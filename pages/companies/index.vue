@@ -2,7 +2,7 @@
   <div class="page-shell">
     <header class="page-intro">
       <h1>团队档案</h1>
-      <p>只有进入 Article 并经过来源核验的开发与发行团队，才会拥有公开档案。</p>
+      <p>从代表作品认识游戏背后的开发与发行团队。</p>
     </header>
     <div v-if="companies?.length" class="content-index">
       <NuxtLink v-for="item in companies" :key="item._path" :to="item._path" class="content-row">
@@ -15,13 +15,13 @@
       </NuxtLink>
     </div>
     <div v-else class="empty-state">
-      <h2>首个团队档案将随 TBH 文章发布。</h2>
+      <h2>暂无团队档案。</h2>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import { ArrowUpRight } from "lucide-vue-next"
-useSeoMeta({ title: "团队档案" })
+useEditionSeo({ title: "团队档案" })
 const { data: companies } = await useAsyncData("companies", () => queryContent("/companies").find())
 </script>

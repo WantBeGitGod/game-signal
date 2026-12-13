@@ -19,6 +19,12 @@ When available, the star also has optional `platform_attention`: a one-time seve
 - `content/companies/<slug>.md`: reviewed company profile.
 - `public/images/issues/`: approved editorial cover images only.
 
+## Generated views
+
+- `/api/stars.json` is a prerendered file. It projects each manifest date into its game identity, display name, cover URL, label, peak and observation unit. Missing values stay null. Only the homepage deduplicates games.
+- The generated status file and reader-facing status use the manifest latest issue. The raw publisher status can still describe the preceding ledger entry until the push succeeds.
+- Article lists select summary fields. Game pages select related article links and one family record. Full article bodies belong to article detail pages.
+
 ## Access metadata
 
 Reviewed markdown content can reserve a future commercial boundary through frontmatter:
@@ -29,7 +35,7 @@ Reviewed markdown content can reserve a future commercial boundary through front
 - `access: embargo` means editorial or member preview before public release.
 - `available_at: YYYY-MM-DD` records the planned public unlock date when relevant.
 
-These fields are presentation metadata only. They are not security. Do not put paid full text, private databases, detailed raw metrics, user data or credentials into `content/` or `public/data/` until a real server-side entitlement layer exists.
+The site retains these fields but hides their labels. Every rendered article is publicly readable. Do not put paid full text, private databases, detailed raw metrics, user data or credentials into `content/` or `public/data/` until a real server-side entitlement layer exists.
 
 ## Article preview image
 

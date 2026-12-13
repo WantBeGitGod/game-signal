@@ -82,26 +82,23 @@ summary { width: fit-content; }
 .footer-links, .reading-links, .feature-links, .game-profile-actions, .tag-row, .cover-kicker {
   display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 20px;
 }
-.text-link, .command-link, .section-heading a, .news-read, .event-back, .dialog-links a, .attention-name, .game-archive-action {
+.text-link, .command-link, .section-heading a, .news-read, .event-back, .dialog-links a, .attention-name {
   display: inline-flex; align-items: center; gap: 5px;
 }
 .text-link, .command-link, .feature-links a, .dialog-links a { text-decoration: underline; text-underline-offset: 4px; }
 .section-heading, .daily-dateline, .news-day-heading, .event-section-heading {
   display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
 }
-.section-heading a, .data-note, .eyebrow, .access-notice, .source-credit,
-.issue-date, .mini-access-badge, .article-featured-badge, .signal-tag, .plain-tag, .home-article-kicker,
+.section-heading a, .data-note, .eyebrow, .source-credit,
+.article-featured-badge, .signal-tag, .plain-tag, .home-article-kicker,
 .attention-overline, .attention-time, .attention-note, .community-experiment, .community-intro,
-.community-sources, .community-topics, .community-method, figcaption, .game-archive-meta,
-.game-archive-footer, .content-row-meta, .trajectory-key, .weekly-coverage-note, .weekly-issue-meta {
+.community-sources, .community-topics, .community-method, figcaption,
+.content-row-meta, .trajectory-key, .weekly-coverage-note, .weekly-issue-meta {
   font-size: var(--meta); color: var(--muted);
 }
 .article-featured-badge, .news-pick, .event-flags span { display: inline-flex; align-items: center; gap: 4px; }
 .page-intro, .weekly-hero { padding: 42px 0 28px; max-width: 800px; }
 .page-intro h1, .weekly-hero h1 { font-family: var(--reading); }
-.case-index .content-row:first-child { border-top: 3px solid var(--ink); }
-.case-index .content-row:first-child .case-cover { width: min(44%, 440px); }
-.case-index .content-row:first-child h2 { font-family: var(--reading); }
 .site-footer { border-top: 3px double var(--ink); }
 .site-footer > div > strong { font: 900 var(--section)/1 var(--headline); letter-spacing: -.06em; }
 .page-intro p, .weekly-hero p { color: var(--muted); margin-bottom: 0; }
@@ -129,7 +126,7 @@ summary { width: fit-content; }
 .daily-cover-copy h1 { margin: 7px 0 16px; font: 950 var(--title)/1.04 var(--headline); letter-spacing: -.045em; overflow-wrap: anywhere; }
 .cover-deck { margin: 0; max-width: 36em; }
 .cover-metrics { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 20px; padding-top: 12px; border-top: 1px solid #71669d; }
-.cover-metrics span, .status-strip span { display: block; color: var(--muted); font-size: var(--meta); }
+.cover-metrics span { display: block; color: var(--muted); font-size: var(--meta); }
 .cover-metrics strong { font-size: var(--section); font-variant-numeric: tabular-nums; }
 .daily-cover-copy .command-link { margin-top: 14px; }
 .reading-layout { align-items: start; padding-top: 32px; }
@@ -141,7 +138,6 @@ summary { width: fit-content; }
 .home-star-card + .home-star-card { padding-top: 12px; border-top: 1px solid var(--line); }
 .home-star-card { display: grid; grid-template-columns: minmax(96px, 36%) 1fr; align-items: center; gap: 16px; margin-top: 18px; }
 .home-star-card h3 { margin-top: 3px; }
-.case-cover-fallback { padding: 16px; background: var(--wash); }
 .home-rail > section + section, .home-news, .home-editorial, .community-notes { margin-top: 48px; }
 .daily-quick-take p { line-height: 1.9; }
 .daily-quick-intro { margin-top: 12px; }
@@ -161,28 +157,18 @@ summary { width: fit-content; }
 .community-story { margin: 20px 0; }
 .community-sources, .community-topics { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .community-method { margin-top: 16px; }
-.home-article-list, .home-news-grid, .weekly-notes, .game-archive-index { display: grid; gap: 30px; }
+.home-article-list, .home-news-grid, .weekly-notes { display: grid; gap: 30px; }
 .home-article-list { grid-template-columns: 1.4fr 1fr; margin: 18px 0 24px; }
 .home-article .case-cover { margin-bottom: 14px; }
-.home-news-grid, .weekly-notes, .game-archive-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.home-news-grid, .weekly-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .home-article h3 { margin-top: 6px; font-size: var(--section); }
-.home-article-kicker, .content-row-meta, .game-archive-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
-.home-article p, .game-archive-copy > p { color: var(--muted); }
-.status-strip { display: flex; flex-wrap: wrap; gap: 14px 40px; margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); }
-.status-strip strong { font: var(--meta)/1.5 var(--mono); }
-.issue-row, .content-row { display: flex; align-items: center; gap: 22px; padding: 24px 0; border-top: 1px solid var(--line); }
-.issue-row .case-cover, .content-row .case-cover { width: min(25%, 230px); flex: none; order: -1; }
-.issue-row-copy, .content-row-copy { flex: 1; min-width: 0; }
-.issue-row h2, .content-row h2, .game-archive-copy h2 { margin: 4px 0; }
-.issue-row-peak { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; font-size: var(--meta); }
-.issue-row-summary, .content-row p { margin: 6px 0 0; color: var(--muted); }
-.article-filters, .news-active { display: flex; align-items: baseline; gap: 16px; margin: 0 0 18px; }
-.article-filters span { font-size: var(--meta); color: var(--muted); }
-.article-filters button, .event-actions button, .news-more, .chronicle-empty button { text-decoration: underline; text-underline-offset: 4px; }
-.article-filters button[aria-pressed="true"] { background: var(--ink); color: white; padding-inline: 8px; }
-.game-archive-index { row-gap: 38px; }
-.game-archive-copy { margin-top: 12px; }
-.game-archive-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.home-article-kicker, .content-row-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.home-article p { color: var(--muted); }
+.content-row { display: flex; align-items: center; gap: 22px; padding: 24px 0; border-top: 1px solid var(--line); }
+.content-row h2 { margin: 4px 0; }
+.content-row p { margin: 6px 0 0; color: var(--muted); }
+.news-active { display: flex; align-items: baseline; gap: 16px; margin: 0 0 18px; }
+.event-actions button, .news-more, .chronicle-empty button { text-decoration: underline; text-underline-offset: 4px; }
 .game-profile, .weekly-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; gap: clamp(24px, 4vw, 56px); margin-block: 40px; }
 .game-profile-actions, .feature-links { margin-top: 20px; }
 .fact-list, .scoring-sheet dl { margin: 18px 0; }
@@ -239,10 +225,6 @@ dt { color: var(--muted); }
 .chart-observation-note { color: var(--muted); font-size: var(--meta); }
 .method-grid, .pipeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
 .method-grid h2, .pipeline h2 { font-size: var(--body); }
-.case-article-layout { display: grid; grid-template-columns: minmax(0, 740px) minmax(0, 1fr); gap: 0 48px; margin: 36px auto 0; }
-.case-article-access { grid-column: 1; }
-.case-prose { grid-column: 1; }
-.case-article-visual { grid-column: 2; grid-row: 1 / 3; }
 .prose { max-width: 740px; min-width: 0; line-height: 1.9; overflow-wrap: anywhere; }
 .prose h2 { margin: 1.6em 0 .5em; }
 .prose li { margin: .35em 0; }
@@ -252,7 +234,6 @@ dt { color: var(--muted); }
 .prose pre { overflow-x: auto; }
 .prose table { width: 100%; border-collapse: collapse; }
 .prose th, .prose td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; min-width: 6em; }
-.article-selection { display: flex; align-items: baseline; gap: 12px; }
 .news-layout, .event-layout { display: grid; grid-template-columns: minmax(0, 2.65fr) minmax(200px, 1fr); gap: clamp(30px, 6vw, 90px); }
 .news-tabs, .kind-select, .event-flags, .event-times, .event-actions, .dialog-links, .news-topics, .news-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
 .news-tabs button { padding: 4px 0; }
@@ -330,7 +311,6 @@ dt { color: var(--muted); }
   .site-header nav { gap: 14px; }
   .daily-lead, .reading-layout { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; }
   .weekly-notes, .home-news-grid { grid-template-columns: 1fr; }
-  .game-archive-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .weekly-feature { grid-template-columns: 1fr; }
   .feature-visual { max-width: 600px; }
 }
@@ -343,22 +323,17 @@ dt { color: var(--muted); }
   .site-header nav a { font-size: var(--meta); }
   .cover-spread { padding-block: 16px 20px; }
   .daily-dateline { margin-bottom: 12px; }
-  .daily-lead, .reading-layout, .news-layout, .event-layout, .game-profile, .case-article-layout,
-  .method-grid, .pipeline, .game-archive-index, .home-article-list { grid-template-columns: minmax(0, 1fr); }
+  .daily-lead, .reading-layout, .news-layout, .event-layout, .game-profile,
+  .method-grid, .pipeline, .home-article-list { grid-template-columns: minmax(0, 1fr); }
   .daily-lead { gap: 12px; }
   .cover-metrics { margin-top: 14px; padding-top: 8px; }
   .reading-layout { padding-top: 22px; gap: 32px; }
-  .case-article-visual, .case-article-access, .case-prose { grid-column: 1; grid-row: auto; }
-  .case-article-visual { margin-top: 20px; }
-  .case-article-layout { margin-top: 22px; }
   .page-intro, .weekly-hero { padding: 26px 0 20px; }
-  .content-row, .issue-row { gap: 14px; align-items: start; }
-  .case-index .content-row:first-child { flex-direction: column; }
-  .case-index .content-row:first-child .case-cover { width: 100%; }
+  .content-row { gap: 14px; align-items: start; }
   .weekly-cover-card { grid-template-columns: 68px minmax(0, 1fr); gap: 12px; }
-  .issue-row-arrow, .content-row-arrow { display: none; }
-  .issue-row h2, .content-row h2 { font-size: var(--body); }
-  .issue-row-summary, .content-row p { font-size: var(--meta); }
+  .content-row-arrow { display: none; }
+  .content-row h2 { font-size: var(--body); }
+  .content-row p { font-size: var(--meta); }
   .moment { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .moment-date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
   .moment-date time { font-size: var(--body); }

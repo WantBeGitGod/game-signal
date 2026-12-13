@@ -15,11 +15,17 @@
 import { ArrowDownUp, ArrowLeft, ArrowUpRight, Link2, Star } from 'lucide-vue-next'
 import { evidenceNames, isFeatured, newsKinds, newsStatus, newsTime, newsTimestamp, selectNews } from '~/utils/newsFeed'
 const route = useRoute()
-const { data } = await useNews()
-const found = data.value?.events.find(e => String(e.id) === route.params.id)
+const id = String(route.params.id)
+const { data } = await useAsyncData('news-event-' + id, async () => {
+  const { events } = await readNewsFeed()
+  const event = events.find(item => String(item.id) === id)
+  const related = event ? events.filter(item => item.id !== event.id && item.topics.some(topic => event.topics.includes(topic))) : []
+  return { event, related }
+})
+const found = data.value?.event
 if (!found) throw createError({ statusCode: 404, statusMessage: '这条资讯不存在或已撤回' })
 const event = found
-useSeoMeta({ title: event.title, description: event.summary, ogTitle: event.title, ogDescription: event.summary, ogType: 'article' })
+useEditionSeo({ title: event.title, description: event.summary, ogType: 'article' })
 const oldestFirst = ref(false), copyState = ref(''), shareUrl = ref('')
 const latestUpdate = computed(() => event.progress.filter(p => p.action === 'update_event').sort((a, b) => (b.recorded_at || '').localeCompare(a.recorded_at || '') || b.id - a.id)[0])
 const developments = computed(() => event.progress.filter(p => p.action === 'create_event' || p.action === 'update_event').sort((a, b) => {
@@ -27,7 +33,7 @@ const developments = computed(() => event.progress.filter(p => p.action === 'cre
   return oldestFirst.value ? diff : -diff
 }))
 const newsNow = useNewsNow()
-const related = computed(() => selectNews(data.value?.events || [], { now: newsNow.value }).filter(e => e.id !== event.id && e.topics.some(t => event.topics.includes(t))).slice(0, 4))
+const related = computed(() => selectNews(data.value?.related || [], { now: newsNow.value }).slice(0, 4))
 function sourceHost(url: string) { return new URL(url).hostname.replace(/^www\./, '') }
 async function copyLink() {
   shareUrl.value = window.location.href.split('#')[0]!

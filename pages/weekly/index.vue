@@ -2,7 +2,7 @@
   <div class="page-shell weekly-index">
     <header class="page-intro case-intro">
       <h1>游戏周刊</h1>
-      <p>把一周的今日之星重新排在一起：先看谁稳定出现，再用两篇完整文章回答它为什么值得继续追。</p>
+      <p>回看每周榜单，看看哪些游戏连续上榜，哪些值得继续追踪。</p>
     </header>
     <div v-if="manifest?.issues.length" class="weekly-shelf">
       <NuxtLink v-for="issue in manifest.issues" :key="issue.slug" :to="`/weekly/${issue.slug}`" class="weekly-cover-card">
@@ -22,7 +22,7 @@
 
 <script setup lang="ts">
 import { formatWeeklyTitle } from "~/utils/titleTypography"
-useSeoMeta({ title: "周刊" })
+useEditionSeo({ title: "周刊" })
 const { data: manifest } = await useWeeklyManifest()
 
 </script>

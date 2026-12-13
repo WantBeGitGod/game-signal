@@ -10,7 +10,7 @@
 
 <script setup lang="ts">
 const config = useRuntimeConfig()
-const preview = computed(() => Boolean(config.public.preview))
+const preview = computed(() => String(config.public.preview) !== "false")
 
 useHead(() => ({
   meta: preview.value ? [{ name: "robots", content: "noindex,nofollow" }] : []

@@ -28,7 +28,7 @@ jobs:
       - run: npm run generate
         env:
           NUXT_APP_BASE_URL: /
-          NUXT_PUBLIC_PREVIEW: "true"
+          NUXT_PUBLIC_PREVIEW: "false"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .output/public

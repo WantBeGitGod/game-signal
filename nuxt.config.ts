@@ -37,7 +37,7 @@ export default defineNuxtConfig({
     appManifest: false
   },
   modules: ["@nuxt/content"],
-  css: ["~/assets/css/main.css", "~/assets/css/constructivist.css"],
+  css: ["~/assets/css/main.css", "~/assets/css/constructivist.css", "~/assets/css/edition.css"],
   app: {
     head: {
       htmlAttrs: { lang: "zh-CN" },
@@ -65,6 +65,7 @@ export default defineNuxtConfig({
       crawlLinks: true,
       routes: [
         "/",
+        "/api/stars.json",
         "/news",
         "/timeline",
         "/weekly",

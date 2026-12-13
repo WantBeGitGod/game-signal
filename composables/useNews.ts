@@ -1,9 +1,13 @@
 import type { NewsFeed } from '~/types/news'
 
-export function useNews() {
-  return useAsyncData<NewsFeed>('game-news', () => loadPublicJsonOrDefault<NewsFeed>('/data/news.json', {
+export function readNewsFeed() {
+  return loadPublicJsonOrDefault<NewsFeed>('/data/news.json', {
     schema_version: '1.0', generated_at: '', events: [], timeline: []
-  }))
+  })
+}
+
+export function useNews() {
+  return useAsyncData('game-news', readNewsFeed)
 }
 
 export function newsDate(value: string) {

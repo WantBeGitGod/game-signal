@@ -4,7 +4,7 @@
       <h1 class="balanced-title">
         信号与评分方法
       </h1>
-      <p>Game Signal 不把在线人数等同于成功，也不让模型替代排序。今日之星来自一套可解释、可复现、可修改的规则。</p>
+      <p>选星分衡量当天的市场信号。在线人数能反映关注度，不能衡量游戏品质或销量。</p>
     </header>
     <section class="method-grid">
       <article v-for="item in methods" :key="item.code">
@@ -18,9 +18,22 @@
       </h2>
       <p>
         系统先判断当天是否存在合格发行事件，再比较峰值规模和是否突破历史高点；连续出现只保留为审计材料，不额外得分。
-        同一 App ID 的次数上限与分数折算分别计算：2026 年 10 月 22 日起，滚动 90 天最多摘星两次；过去 365 天的实际摘星继续参与分数折算。已确认的试玩版与正式版共享家族曝光次数，但不互相传递分数债务。
-        2026 年 9 月起，低于 60% 的可靠好评率会折算并标记“评分背离”。9 月 5 日起，高于 90% 的奖励要求同一评价快照至少 100 条评论。
+        同一 App ID 的次数上限与分数折算分别计算：2026 年 10 月 22 日起，前 90 天已有两次摘星的游戏当天不能再次入选；过去 365 天的实际摘星继续参与分数折算。已确认的试玩版与正式版共享家族曝光次数，但不互相传递分数债务。
+        评价等级由同一份可靠快照的好评率和评论总数共同决定。当天数据不完整时，最多回看一天。评论不足十条或缺少可靠数据时，倍率为 1。统计包含所有语言和购买方式，可能与商店页显示的评价不同。
       </p>
+      <p>例如，100 条评论中有 95 条好评，属于“特别好评”。评论达到 500 条、好评率仍为 95% 时，才进入“好评如潮”。</p>
+    </section>
+    <section v-if="scoring?.review_tier_multipliers" class="method-note" id="reviews">
+      <h2>玩家评价倍率</h2>
+      <p>自 {{ scoring.review_tier_scoring_effective_date }} 起，先按好评率分组，再看评论数。每款游戏只使用一档倍率。</p>
+      <table class="tiers">
+        <thead><tr><th>评价等级</th><th>好评率</th><th>评论数</th><th>倍率</th></tr></thead>
+        <tbody><tr v-for="[key, name, ratio, count] in tiers" :key="key">
+          <th scope="row">{{ name }}</th><td>{{ ratio }}</td><td>{{ count }}</td>
+          <td>×{{ scoring.review_tier_multipliers[key]?.toFixed(2) }}</td>
+        </tr></tbody>
+      </table>
+      <details><summary>历史刊期</summary><p>2026 年 9 月 5 日至 10 月 10 日，好评率超过 90% 的奖励要求至少 100 条评论。各期保留当时采用的规则。</p></details>
     </section>
     <section v-if="scoring" class="scoring-sheet">
       <div>
@@ -28,8 +41,8 @@
       </div>
       <dl>
         <div>
-          <dt>规则生效日</dt>
-          <dd>2026-09-21；历史刊期按明确更正范围重排</dd>
+          <dt>适用范围</dt>
+          <dd>以下为现行规则。历史刊期沿用各自的评分版本。</dd>
         </div>
         <div>
           <dt>发行窗口</dt>
@@ -37,7 +50,7 @@
         </div>
         <div>
           <dt>人数权重</dt>
-          <dd>最高 {{ scoring.peak_score_weight }} 分，{{ scoring.peak_score_cap.toLocaleString() }} 封顶</dd>
+          <dd>峰值达到 {{ scoring.balanced_low_peak_score_cap?.toLocaleString() }} 人时得 {{ scoring.low_peak_score_weight }} 分，达到 {{ scoring.balanced_peak_score_cap?.toLocaleString() }} 人时得满分 {{ scoring.balanced_peak_score_weight }} 分。各段内按人数线性计算。</dd>
         </div>
         <div>
           <dt>增长权重</dt>
@@ -56,8 +69,8 @@
           <dd>{{ eventRule }}</dd>
         </div>
         <div>
-          <dt>好评率折算</dt>
-          <dd>{{ scoring.review_ratio_scoring_v2_effective_date || "2026-09-01" }} 起：{{ reviewRatioRule }}</dd>
+          <dt>连续接近榜首</dt>
+          <dd>此前从未摘星且连续排名第二或第三的游戏，从第 {{ scoring.unstarred_runner_up_bonus_start_days }} 天起，每天多加 {{ scoring.unstarred_runner_up_bonus_step }} 分，最多 {{ scoring.unstarred_runner_up_bonus_cap }} 分。这项奖励在倍率折算后加入。</dd>
         </div>
         <div>
           <dt>固定类型加分</dt>
@@ -89,7 +102,7 @@
 </template>
 
 <script setup lang="ts">
-useSeoMeta({ title: "分析方法" })
+useEditionSeo({ title: "分析方法" })
 const { data: scoring } = await useScoring()
 const repeatRule = computed(() => {
   if (!scoring.value) return ""
@@ -101,14 +114,17 @@ const eventRule = computed(() => {
   if (!scoring.value) return ""
   return "已确认新作及独立正式版周期的前 30 天 ×1.25；EA 转正间隔超过 180 天才重新起算。试玩、测试与重大更新不享受新游加分。"
 })
-const reviewRatioRule = computed(() => {
-  if (!scoring.value) return ""
-  const values = scoring.value.review_ratio_multipliers_v2 || {
-    below_30: .75, below_50: .85, below_60: .90, above_90: 1.10, otherwise: 1
-  }
-  return `低于 30% × ${values.below_30}；30%–低于 50% × ${values.below_50}；50%–低于 60% × ${values.below_60}；60%–90% 或未知 × ${values.otherwise}；高于 90% 且评论至少 ${scoring.value.review_reward_minimum_total || 100} 条 × ${values.above_90}。奖励门槛从 ${scoring.value.review_reward_minimum_effective_date || "2026-09-05"} 起生效；历史刊期保留当时规则。`
-
-})
+const tiers = [
+  ["overwhelmingly_positive", "好评如潮", "≥95%", "≥500"],
+  ["very_positive", "特别好评", "≥80% 且未达上一档", "≥50"],
+  ["positive", "好评", "≥80%", "10–49"],
+  ["mostly_positive", "多半好评", "70% 至不足 80%", "≥10"],
+  ["mixed", "褒贬不一", "40% 至不足 70%", "≥10"],
+  ["mostly_negative", "多半差评", "20% 至不足 40%", "≥10"],
+  ["negative", "差评", "不足 20%", "10–49"],
+  ["very_negative", "特别差评", "不足 20%", "50–499"],
+  ["overwhelmingly_negative", "差评如潮", "不足 20%", "≥500"]
+] as const
 const methods = [
   { code: "01", title: "新作起量", text: "首次进入市场的产品在 30 天窗口内快速进入可见区间；有官方 Advanced Access 时，从实际开放游玩的日期起算。" },
   { code: "05", title: "老游起量", text: "当前发行周期已超过 30 天的普通发行候选，不再标为新作；标签不额外加分，仍需满足参评与摘星条件。" },

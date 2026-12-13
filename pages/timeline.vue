@@ -29,6 +29,7 @@
       <div class="chronicle-controls">
         <div class="year-select"><select v-model="year" aria-label="选择年份"><option value="">全部年份</option><option v-for="item in years" :key="item">{{ item }}</option></select></div>
         <div class="kind-select" aria-label="节点类型"><button v-for="item in filters" :key="item.id" :class="{ chosen: kind === item.id }" :aria-pressed="kind === item.id" @click="kind = item.id">{{ item.name }}</button></div>
+        <a v-if="nextMoment" class="text-link" :href="'#moment-' + nextMoment.id">下一个节点 ↓</a>
         <span class="moment-count">{{ nodes.length }} 个时刻</span>
       </div>
       <details v-if="nodes.length" class="date-jumps">
@@ -63,7 +64,7 @@
       <div v-else class="chronicle-empty"><CalendarDays :size="28" /><h2>{{ kind ? '当前筛选没有节点' : '暂无已核验的时间节点' }}</h2><p>只让有官方依据的日期进入这条时间线。</p><button v-if="kind || year" @click="kind = ''; year = ''">查看全部时刻 <ArrowUpRight :size="15" /></button><NuxtLink v-else to="/news">先看看最新消息 <ArrowUpRight :size="15" /></NuxtLink></div>
     </section>
     <dialog ref="detailDialog" class="moment-dialog" aria-label="游戏时间节点详情" @click="closeOnBackdrop" @close="selected = null">
-      <template v-if="selected"><button class="dialog-close" aria-label="关闭节点详情" @click="detailDialog?.close()"><X :size="20" /></button><div v-if="artFor(selected)?.image_url" class="dialog-art"><img :src="artFor(selected)?.image_url" :style="{ objectPosition: artFor(selected)?.image_position, objectFit: artFor(selected)?.dialog_fit }" alt="" @error="hideFailedImage"><span>{{ artFor(selected)?.english_name }}</span></div><div class="dialog-copy"><p class="chronicle-kicker">{{ kinds[selected.kind] || '官方安排' }} / {{ timelineDate(selected.date_value) }}</p><h2>{{ selected.game_name }}</h2><p>{{ selected.label }}</p><div class="dialog-platform"><span>{{ selected.platform }}</span><span v-if="selected.region">{{ selected.region }}</span></div><dl v-if="selectedIdentity" class="dialog-credits"><div><dt>开发</dt><dd>{{ selectedIdentity.developers.join(' / ') || '待核验' }}</dd></div><div v-if="selectedIdentity.publishers.length"><dt>发行</dt><dd>{{ selectedIdentity.publishers.join(' / ') }}</dd></div><div><dt>关注依据</dt><dd>{{ selectedIdentity.selection_reason }}</dd></div></dl><p v-if="relatedEvent" class="dialog-summary">{{ relatedEvent.summary }}</p><div class="dialog-links"><a :href="selected.source_url" target="_blank" rel="noopener noreferrer">核对官方依据 <ArrowUpRight :size="15" /></a><NuxtLink :to="`/news#event-${selected.event_id}`" @click="detailDialog?.close()">消息与更新记录 <ArrowUpRight :size="15" /></NuxtLink></div><small>按官宣精度展示；发售安排变更后，节点会随核验结果更新。</small></div></template>
+      <template v-if="selected"><button class="dialog-close" aria-label="关闭节点详情" @click="detailDialog?.close()"><X :size="20" /></button><div v-if="artFor(selected)?.image_url" class="dialog-art"><img :src="artFor(selected)?.image_url" :style="{ objectPosition: artFor(selected)?.image_position, objectFit: artFor(selected)?.dialog_fit }" alt="" @error="hideFailedImage"><span>{{ artFor(selected)?.english_name }}</span></div><div class="dialog-copy"><p class="chronicle-kicker">{{ kinds[selected.kind] || '官方安排' }} / {{ timelineDate(selected.date_value) }}</p><h2>{{ selected.game_name }}</h2><p>{{ selected.label }}</p><div class="dialog-platform"><span>{{ selected.platform }}</span><span v-if="selected.region">{{ selected.region }}</span></div><dl v-if="selectedIdentity" class="dialog-credits"><div><dt>开发</dt><dd>{{ selectedIdentity.developers.join(' / ') || '待核验' }}</dd></div><div v-if="selectedIdentity.publishers.length"><dt>发行</dt><dd>{{ selectedIdentity.publishers.join(' / ') }}</dd></div><div><dt>关注依据</dt><dd>{{ selectedIdentity.selection_reason }}</dd></div></dl><p v-if="relatedEvent" class="dialog-summary">{{ relatedEvent.summary }}</p><div class="dialog-links"><a :href="selected.source_url" target="_blank" rel="noopener noreferrer">核对官方依据 <ArrowUpRight :size="15" /></a><NuxtLink v-if="relatedEvent" :to="`/news/${selected.event_id}`" @click="detailDialog?.close()">消息与更新记录 <ArrowUpRight :size="15" /></NuxtLink></div><small>按官宣精度展示；发售安排变更后，节点会随核验结果更新。</small></div></template>
     </dialog>
   </div>
 </template>
@@ -72,8 +73,12 @@
 import { ArrowDown, ArrowUp, ArrowUpRight, CalendarDays, Plus, X } from 'lucide-vue-next'
 import type { TimelineNode } from '~/types/news'
 import type { TimelineArtwork } from '~/types/timeline'
-useSeoMeta({ title: '大作时间轴', description: '沿时间线探索游戏大作的官方宣发、发售与 DLC 节点。' })
-const { data } = await useNews()
+useEditionSeo({ title: '大作时间轴', description: '沿时间线探索游戏大作的官方宣发、发售与 DLC 节点。' })
+const { data } = await useAsyncData("timeline", async () => {
+  const { events, timeline, watched_games } = await readNewsFeed()
+  const ids = new Set(timeline.map(node => node.event_id))
+  return { timeline, watched_games, events: events.filter(event => ids.has(event.id)).map(({ id, summary }) => ({ id, summary })) }
+})
 const { data: artwork } = await useAsyncData('timeline-artwork', () => loadPublicJsonOrDefault<Record<string, TimelineArtwork>>('/data/timeline-artwork.json', {}))
 const year = ref(''), kind = ref(''), detailDialog = ref<HTMLDialogElement>(), selected = ref<TimelineNode | null>(null)
 const today = ref('')
@@ -89,6 +94,7 @@ const sorted = computed(() => [...(data.value?.timeline || [])].sort((a,b) => pe
 const years = computed(() => [...new Set(sorted.value.map(n => n.date_value.slice(0,4)))])
 const nodes = computed(() => sorted.value.filter(n => (!year.value || n.date_value.startsWith(year.value)) && (!kind.value || n.kind === kind.value)))
 const groups = computed(() => [...new Set(nodes.value.map(n => n.date_value.slice(0,4)))].map(value => ({ year:value, nodes:nodes.value.filter(n => n.date_value.startsWith(value)) })))
+const nextMoment = computed(() => nodes.value.find(isFuture))
 const leadNode = computed(() => sorted.value.find(node => isFuture(node)) || sorted.value.at(-1))
 const relatedEvent = computed(() => data.value?.events.find(e => e.id === selected.value?.event_id))
 const watchedGames = computed(() => data.value?.watched_games || [])

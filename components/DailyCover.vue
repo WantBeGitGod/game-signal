@@ -3,8 +3,11 @@
     <div class="cover-spread">
       <header class="daily-dateline"><strong><Star :size="18" fill="currentColor" aria-hidden="true" />今日之星</strong><time :datetime="issue.date">{{ issue.date }}</time></header>
       <div class="daily-lead">
-        <figure v-if="art && !mainCoverFailed" class="lead-art">
-          <img ref="coverImage" :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
+        <figure class="lead-art">
+          <NuxtLink :to="home ? '/issues/' + issue.date : '/games/' + starSignal.game.slug">
+          <img v-if="art && !mainCoverFailed" ref="coverImage" :src="art" :alt="displayGameName(starSignal.game)" fetchpriority="high" @error="mainCoverFailed = true" />
+          <span v-else class="cover-lettering">{{ displayGameName(starSignal.game) }}<small>{{ starSignal.game.developer }}</small></span>
+          </NuxtLink>
         </figure>
         <div class="daily-cover-copy">
           <div class="cover-kicker">
@@ -19,7 +22,7 @@
               <strong>{{ formatNumber(Number(starSignal.metrics.current_peak)) }}</strong>
             </div>
             <div>
-              <span>规则评分</span>
+              <span><NuxtLink to="/methodology" title="选星分用于选出今日之星，和玩家评价分开计算">选星分 ↗</NuxtLink></span>
               <strong>{{ starSignal.score.toFixed(1) }}</strong>
             </div>
             <div>
