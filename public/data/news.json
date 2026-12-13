@@ -1,7 +1,42 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T10:13:09.130702+00:00",
+  "generated_at": "2026-12-13T10:11:28.865358+00:00",
   "events": [
+    {
+      "id": 261,
+      "title": "《Fallout 4》画质模组 Atmospheric Rendering Overhaul 发布",
+      "summary": "模组作者 EnvEnvEnv 发布《Fallout 4》画质模组 Atmospheric Rendering Overhaul，加入三层动态 3D 云、与云相关的全局光照、改进的天空与阴影，以及可反射天空云层的水面效果和雨后彩虹。报道指出全局光照、天空光照与长阴影在室内不生效，玩家需自行下载安装。",
+      "topics": [
+        "Fallout 4",
+        "Bethesda"
+      ],
+      "kind": "development",
+      "created_at": "2026-12-13T10:11:22.748055+00:00",
+      "updated_at": "2026-12-13T10:11:22.748055+00:00",
+      "content_updated_at": "2026-12-13T10:11:22.748055+00:00",
+      "reported_at": "2026-12-13T09:15:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://vandal.elespanol.com/noticia/2026347003/fallout-4-se-ve-mejor-que-nunca-con-nubes-volumetricas-niebla-realista-e-iluminacion-global-gracias-a-este-mod/",
+          "title": "Fallout 4 se ve mejor que nunca con nubes volumétricas, niebla realista e iluminación global gracias a este mod",
+          "published_at": "2026-12-13T09:15:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 272,
+          "text": "模组作者 EnvEnvEnv 发布《Fallout 4》画质模组 Atmospheric Rendering Overhaul，加入三层动态 3D 云、与云相关的全局光照、改进的天空与阴影，以及可反射天空云层的水面效果和雨后彩虹；全局光照、天空光照和长阴影在室内不生效。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://vandal.elespanol.com/noticia/2026347003/fallout-4-se-ve-mejor-que-nunca-con-nubes-volumetricas-niebla-realista-e-iluminacion-global-gracias-a-este-mod/",
+          "action": "create_event",
+          "recorded_at": "2026-12-13T10:11:22.748732+00:00",
+          "source_published_at": "2026-12-13T09:15:00+00:00"
+        }
+      ]
+    },
     {
       "id": 259,
       "title": "《白银之城》开发者采访：2026年12月14日多平台免费上线",
@@ -61,7 +96,7 @@
       ],
       "kind": "industry_event",
       "created_at": "2026-12-11T10:18:00.990406+00:00",
-      "updated_at": "2026-12-11T10:18:00.990406+00:00",
+      "updated_at": "2026-12-13T10:11:26.431386+00:00",
       "content_updated_at": "2026-12-11T10:18:00.990406+00:00",
       "reported_at": "2026-12-11T09:16:10+00:00",
       "prominence": "normal",
@@ -72,6 +107,11 @@
           "url": "https://gamesbeat.com/here-are-all-of-the-winners-at-the-game-awards-2026/",
           "title": "Here are all of the winners at The Game Awards 2026",
           "published_at": "2026-12-11T09:16:10+00:00"
+        },
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/13/176083.html",
+          "title": "原作を知ると見え方が変わる！『ウィッチャー4』最新トレイラーに散りばめられた数々の因縁と謎を読み解く【特集】",
+          "published_at": "2026-12-13T09:00:03+00:00"
         }
       ],
       "progress": [
@@ -83,6 +123,15 @@
           "action": "create_event",
           "recorded_at": "2026-12-11T10:18:00.991094+00:00",
           "source_published_at": "2026-12-11T09:16:10+00:00"
+        },
+        {
+          "id": 273,
+          "text": "Game*Spark 特集指出，The Game Awards 2026 上公开了《The Witcher IV》最新预告片，画面涉及“天体合”异变、主角希里（Ciri）的故乡辛特拉、被疯狂侵蚀的科维利国王 Tankred Thyssen，以及 Lady Gaga 饰演的总督 Aurelia Vanderhoff 等角色与地点信息；文中对剧情走向的推测为作者个人猜测，并援引 IGN 采访称该角色是此前未出现过的新存在。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/13/176083.html",
+          "action": "attach_source",
+          "recorded_at": "2026-12-13T10:11:26.431992+00:00",
+          "source_published_at": "2026-12-13T09:00:03+00:00"
         }
       ]
     },
