@@ -66,6 +66,7 @@ export default defineNuxtConfig({
       routes: [
         "/",
         "/api/stars.json",
+        "/api/trends.json",
         "/news",
         "/timeline",
         "/weekly",

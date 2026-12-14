@@ -1,7 +1,7 @@
 <template>
   <div class="page-shell weekly-index">
     <header class="page-intro case-intro">
-      <h1>游戏周刊</h1>
+      <h1>游戏周刊</h1><NuxtLink class="text-link" to="/cases?view=week">查看每周追踪 →</NuxtLink>
       <p>回看每周榜单，看看哪些游戏连续上榜，哪些值得继续追踪。</p>
     </header>
     <div v-if="manifest?.issues.length" class="weekly-shelf">

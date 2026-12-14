@@ -1,6 +1,6 @@
 <template>
   <div v-if="game" class="page-shell">
-    <NuxtLink class="cut profile-back" to="/cases">← 游戏档案</NuxtLink>
+    <NuxtLink class="cut profile-back" to="/cases?view=all">← 趋势档案</NuxtLink>
     <header class="game-profile">
       <div class="game-profile-art">
         <CaseCover :src="game.cover_image_url" :title="displayGameName(game)" compact priority />

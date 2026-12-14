@@ -45,7 +45,7 @@
     </section>
     <div class="page-shell">
       <nav class="home-editions" aria-label="更多栏目">
-        <NuxtLink to="/weekly">游戏周刊 <ArrowRight :size="18" /></NuxtLink>
+        <NuxtLink to="/cases?view=week">每周追踪 <ArrowRight :size="18" /></NuxtLink>
         <NuxtLink to="/timeline">大作时间轴 <ArrowRight :size="18" /></NuxtLink>
       </nav>
       <StatusStrip :status="status" />

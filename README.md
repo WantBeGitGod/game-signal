@@ -24,10 +24,9 @@ The logo returns to the homepage with the complete two-minute game fit. Header n
 
 - 资讯
 - 时间轴
-- 周刊
+- 趋势档案（类型月报、每周追踪、全部游戏）
 - 往日之星
 - 文章
-- 游戏档案
 
 Team profiles, methodology, production system and author links remain in the footer so the first scan keeps attention on published work instead of meta pages.
 
