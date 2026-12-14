@@ -1,0 +1,407 @@
+{
+  "schema_version": "2.0.0",
+  "slug": "2026-12-07-week",
+  "issue_number": 29,
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "title": "这杯下去规矩也醉了\n换把刀再接一轮",
+  "summary": "12月7日至13日，榜首换了三次主人：影之刃零先站两天，酒鬼女神的酒诡接过三天，流放之路2拿下周末。算完整周，酒桌上的恶魔以29分险胜练刀的江湖，差距只有1分。两款主角一个让醉意带来破坏规则的机会，一个靠换刀回补煞气继续交锋；危险之后都有下一步可做。本期七天日榜齐全，综合排名、实际摘星和在线规模各有自己的答案。",
+  "editorial": {
+    "title_lines": [
+      "这杯下去规矩也醉了",
+      "换把刀再接一轮"
+    ],
+    "intro": "12月7日至13日，榜首换了三次主人：影之刃零先站两天，酒鬼女神的酒诡接过三天，流放之路2拿下周末。算完整周，酒桌上的恶魔以29分险胜练刀的江湖，差距只有1分。两款主角一个让醉意带来破坏规则的机会，一个靠换刀回补煞气继续交锋；危险之后都有下一步可做。本期七天日榜齐全，综合排名、实际摘星和在线规模各有自己的答案。",
+    "features": {
+      "4150720": {
+        "heading": "喝到快倒下才多了反击的办法",
+        "paragraphs": [
+          "和恶魔隔桌对饮，酒精度不同的小酒杯把俄罗斯轮盘的风险摆到眼前。《酒鬼女神的酒诡》让醉意同时改变两件事：你更接近撑不住，也有机会使出打破规则的招数。于是下一杯既有危险，也可能留下周旋的余地。它适合喜欢短规则里的风险判断、愿意看角色把荒诞演出来的人；大量饮酒与呕吐的表现，也会直接挡住另一批玩家。",
+          "它周三进入前五，连拿三次模型第一，周末两次第二；23分排名分加两次摘星的6分，合计29分。只出场五天便拿下综合第一，说明这一周的名次很集中。周五仍是模型第一，却没有第三次摘星，模型排名与实际发布由此分开，读榜时要把两列一起看。",
+          "一张桌子和一个对手，已经足够把危险讲清楚。接下来我更想看，规则变化能不能让玩家失败后说出下一次准备怎样应对，而不只记得恶魔又闹了什么。这会影响一夜的新鲜感能否变成继续尝试的理由。本期没有可用的刊期在线曲线，五天前二支持排名强势，不能替它回答周末还有多少人留在桌前。"
+        ]
+      },
+      "4115450": {
+        "heading": "七天都在场只差酒桌一分",
+        "paragraphs": [
+          "挡下攻击会消耗煞气，轮换两把主武器又能补回来，《影之刃零》把换刀放进交锋的节奏里。刚抵住一轮压力，玩家还要想怎样接着打；强敌留下的新兵器，再让下一次尝试有了不同的招式与距离。喜欢琢磨攻防连接的人，能把一段漂亮动作变成自己的练习目标；更在意故事的人，则可能在走完旅程后告别江湖。",
+          "上期问它还能守住几天前二，这周的答案是五天：周一、周二第一，周三至周五第二，周末第三。七天全部进入前五，排名分为10加12加6，共28分，没有新增摘星。比榜首多出两天在场，仍差1分；两次实际摘星提供的额外6分，改变了这场周榜的先后。",
+          "从上期的23分走到28分，能确认的是本周保存名次更靠前，不能据此说在线人数重新增长。它仍缺少本期曲线，通关、回流与新玩家进入各占多少也无法拆开。接下来值得追的是具体的练刀目标：玩家会不会为了另一把武器重开一轮，换刀带来的余量又能否支持不同应对。已有长文可以继续解释这套连接，本周七格名次则只负责记录它仍在前排。"
+        ]
+      }
+    },
+    "notes": {
+      "2272360": "《战锤40,000：战争黎明IV》七天都在前五，周一第二，其余在第三、第四之间，累计19分、没有新增摘星。上期追问首个周末之后怎样走，实测日内最大值从周一62,431降至周五32,373，周日回到36,330，仍低于周一。基地扩军与前线调度还有长期学习空间；这组在线观测回答了规模方向，不能直接当作同一批玩家的留存。",
+      "2694490": "《流放之路2》只在周六、周日进入前五，两天都是模型第一并实际摘星，10分排名分加6分摘星奖励，综合第四。刷装备、调整技能搭配再挑战更高风险区域，让一次掉落能牵动整套构筑。两天实测最大值从504,511升至614,343，周末扩张已有样本；只有两天的记录，还不足以回答这一轮成长目标能撑多久。",
+      "3681610": "《勇者斗恶龙怪物仙境4》周一至周五五次前五，四次第四、一次第五，再加周一一次摘星，共12分。上期的首周末扩张没有延续：本周实测日内最大值从28,100降到周日13,520，周末两天也未进日榜前五。收集、培育和配种会继续制造下一支队伍的目标，但这些目标能留住多少人，需要把后续回访与通关情况另找证据。"
+    },
+    "next_watch": [
+      "酒鬼女神的酒诡跨过首个周末后，还能有几天前二？若出现可用的同期在线曲线，排名强势是否对应持续参与？",
+      "影之刃零还能保持七天前五吗？战争黎明IV在本周在线回落后，下周相近采样时段的规模和名次会怎样走？",
+      "流放之路2的周末扩张能否延续到工作日？怪物仙境4会重返前五，还是继续沿本周的在线方向变化？"
+    ]
+  },
+  "published_days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "status": "published",
+  "published_at": "2026-12-14 13:06:42",
+  "signals": [
+    {
+      "rank": 1,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 29.0,
+      "selection_reason": "Drunken Goddess Reflux 在 7 个已保存日榜中进入前五 5 天、前二 5 天，实际摘星 2 次，周复选分 29。",
+      "metrics": {
+        "product_family_identity": "appid:4150720",
+        "actual_star_count": 2,
+        "first_place_days": 3,
+        "second_place_days": 2,
+        "top_two_days": 5,
+        "top_five_days": 5,
+        "average_rank": 1.4,
+        "weekly_score": 29,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-09",
+            "rank": 1,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 1,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-11",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 2,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-13"
+      },
+      "chart_status": "missing",
+      "article_selected": true,
+      "article_slug": "drunken-goddess-reflux",
+      "chart_path": null,
+      "game": {
+        "slug": "drunken-goddess-reflux",
+        "appid": "4150720",
+        "name": "Drunken Goddess Reflux",
+        "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+        "developer": "Alliance Arts, WHO YOU",
+        "publisher": " Alliance Arts",
+        "release_date": "2026-12-08",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
+        "steam_url": "https://store.steampowered.com/app/4150720",
+        "product_family_identity": "appid:4150720",
+        "product_family_appid": "4150720",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 2,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 28.0,
+      "selection_reason": "Phantom Blade Zero 在 7 个已保存日榜中进入前五 7 天、前二 5 天，实际摘星 0 次，周复选分 28。",
+      "metrics": {
+        "product_family_identity": "appid:4115450",
+        "actual_star_count": 0,
+        "first_place_days": 2,
+        "second_place_days": 3,
+        "top_two_days": 5,
+        "top_five_days": 7,
+        "average_rank": 2.0,
+        "weekly_score": 28,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-07",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-08",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-11",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 3,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-13"
+      },
+      "chart_status": "missing",
+      "article_selected": true,
+      "article_slug": "phantom-blade-zero",
+      "chart_path": null,
+      "game": {
+        "slug": "phantom-blade-zero",
+        "appid": "4115450",
+        "name": "Phantom Blade Zero",
+        "description": "由灵游坊自主研发及发行，虚幻5引擎打造的暗黑武侠动作冒险游戏。 你将化身心脏遭受重创的剑客，在仅余六十六天的生命里，逃亡于刀光剑影和腥风血雨之间，并粉碎一桩笼罩在整个武林上方的惊天阴谋。在失序末法的武林中以身证道，以命寻心。",
+        "developer": "S-GAME Studio",
+        "publisher": "S-GAME Publishing",
+        "release_date": "2026-10-28",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+        "steam_url": "https://store.steampowered.com/app/4115450",
+        "product_family_identity": "appid:4115450",
+        "product_family_appid": "4115450",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 3,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 19.0,
+      "selection_reason": "Warhammer 40,000: Dawn of War IV 在 7 个已保存日榜中进入前五 7 天、前二 1 天，实际摘星 0 次，周复选分 19。",
+      "metrics": {
+        "product_family_identity": "appid:2272360",
+        "actual_star_count": 0,
+        "first_place_days": 0,
+        "second_place_days": 1,
+        "top_two_days": 1,
+        "top_five_days": 7,
+        "average_rank": 3.29,
+        "weekly_score": 19,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-07",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-08",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-11",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 4,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-13"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-07-week/2272360.json",
+      "game": {
+        "slug": "warhammer-40-000-dawn-of-war-iv",
+        "appid": "2272360",
+        "name": "Warhammer 40,000: Dawn of War IV",
+        "description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
+        "developer": "KING Art",
+        "publisher": "Deep Silver",
+        "release_date": "2026-12-03",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
+        "steam_url": "https://store.steampowered.com/app/2272360",
+        "product_family_identity": "appid:2272360",
+        "product_family_appid": "2272360",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 4,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 16.0,
+      "selection_reason": "Path of Exile 2 在 7 个已保存日榜中进入前五 2 天、前二 2 天，实际摘星 2 次，周复选分 16。",
+      "metrics": {
+        "product_family_identity": "appid:2694490",
+        "actual_star_count": 2,
+        "first_place_days": 2,
+        "second_place_days": 0,
+        "top_two_days": 2,
+        "top_five_days": 2,
+        "average_rank": 1.0,
+        "weekly_score": 16,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-12",
+            "rank": 1,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 1,
+            "actual_star": true
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-13"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-07-week/2694490.json",
+      "game": {
+        "slug": "path-of-exile-2",
+        "appid": "2694490",
+        "name": "Path of Exile 2",
+        "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+        "developer": "Grinding Gear Games",
+        "publisher": "Grinding Gear Games",
+        "release_date": "2026-12-11",
+        "review_ratio": 74.0,
+        "review_total": 213765,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+        "steam_url": "https://store.steampowered.com/app/2694490",
+        "product_family_identity": "appid:2694490",
+        "product_family_appid": "2694490",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 5,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 12.0,
+      "selection_reason": "DRAGON QUEST MONSTERS: The Withered World 在 7 个已保存日榜中进入前五 5 天、前二 0 天，实际摘星 1 次，周复选分 12。",
+      "metrics": {
+        "product_family_identity": "appid:3681610",
+        "actual_star_count": 1,
+        "first_place_days": 0,
+        "second_place_days": 0,
+        "top_two_days": 0,
+        "top_five_days": 5,
+        "average_rank": 4.2,
+        "weekly_score": 12,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-07",
+            "rank": 4,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-08",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 5,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-11",
+            "rank": 4,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-11"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-07-week/3681610.json",
+      "game": {
+        "slug": "dragon-quest-monsters-the-withered-world",
+        "appid": "3681610",
+        "name": "DRAGON QUEST MONSTERS: The Withered World",
+        "description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+        "developer": "Square Enix, TOSE CO., LTD.",
+        "publisher": "Square Enix",
+        "release_date": "2026-12-03",
+        "review_ratio": null,
+        "review_total": 0,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796736542",
+        "steam_url": "https://store.steampowered.com/app/3681610",
+        "product_family_identity": "appid:3681610",
+        "product_family_appid": "3681610",
+        "product_family_role": "full"
+      }
+    }
+  ]
+}
