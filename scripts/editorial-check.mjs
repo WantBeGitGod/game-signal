@@ -1,3 +1,4 @@
+import { checkArticle } from "./public-content.mjs"
 import { createHash } from "node:crypto"
 import { readdirSync, readFileSync } from "node:fs"
 import { pathToFileURL } from "node:url"
@@ -28,6 +29,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       return [file, readFileSync(file, "utf8")]
     })
   })
+  for (const [file, text] of files) checkArticle(file, text)
   const failures = checkCopy(files, baseline)
   if (failures.length) throw new Error("请复核新增的内部引用或编辑批注 " + failures.join(", "))
 }

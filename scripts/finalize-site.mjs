@@ -1,3 +1,5 @@
+import { parse } from "parse5"
+import { checkPage } from "./public-content.mjs"
 import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs"
 import { join, sep } from "node:path"
 
@@ -23,7 +25,9 @@ for (const relative of readdirSync(root, { recursive: true })) {
   const file = relative.split(sep).join("/")
   if (!/(^|\/)index\.html$/.test(file) || file.startsWith("cases/") && file !== "cases/index.html") continue
   const path = "/" + file.slice(0, -"index.html".length)
-  const head = read(file).split("</head>")[0]
+  const html = read(file)
+  checkPage(parse(html), file)
+  const head = html.split("</head>")[0]
   if (!head.includes('rel="canonical" href="' + origin + path + '"')) throw new Error("Missing canonical " + path)
   if (/name="robots"[^>]*noindex/.test(head) === production) throw new Error("Unexpected robots policy " + path)
   urls.push(origin + path)
