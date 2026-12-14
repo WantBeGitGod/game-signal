@@ -1,0 +1,50 @@
+{
+  "slug": "stuck-on-me",
+  "appid": "5589670",
+  "name": "Stuck On Me",
+  "name_cn": null,
+  "description": "围坐在桌旁的每个人都能看到贴在你额头上的卡牌，唯独你看不到。用语音大声问出“是或否”的问题，翻倒排除不可能的卡牌，抢先猜出答案。这是一款适合2到8位好友的毛毡玩偶派对游戏，温馨又热闹，自带语音聊天。",
+  "release_date": "2026-12-10",
+  "genres": [
+    "休闲",
+    "独立"
+  ],
+  "tags": [
+    "多人",
+    "玩家对战",
+    "线上玩家对战",
+    "Steam 成就",
+    "Steam 创意工坊",
+    "可调整文字大小",
+    "视角舒适度",
+    "自定义音量控制",
+    "可以仅用鼠标",
+    "无需应对快速反应事件",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Flintfeather",
+  "publisher": "Flintfeather",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797114468",
+  "steam_url": "https://store.steampowered.com/app/5589670",
+  "product_family_identity": "appid:5589670",
+  "product_family_appid": "5589670",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-11",
+      "peak": 1661
+    },
+    {
+      "date": "2026-12-12",
+      "peak": 11788
+    },
+    {
+      "date": "2026-12-14",
+      "peak": 17703
+    }
+  ]
+}

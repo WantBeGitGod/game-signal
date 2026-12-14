@@ -1,0 +1,485 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-14",
+  "title": "12.14 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 21.19,
+    "fact_summary": "Stuck On Me 今日观测峰值 17,703，较过往最高峰值提升 +50%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-10",
+      "current_release_date": "2026-12-10",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-14 17:50:27",
+      "current_peak": 17703,
+      "previous_peak": 11788,
+      "previous_record_peak": 11788,
+      "growth_rate": 0.5018,
+      "record_growth_rate": 0.5018,
+      "scoring_peak": 17703,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 15.93,
+      "raw_record_growth_score": 17.56,
+      "growth_score_multiplier": 0.2994,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.2223,
+      "growth_scale_crossing_component": 0.077,
+      "record_growth_score": 5.26,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 21.19,
+      "event_adjusted_score": 21.19,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 21.19,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 21.19,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 3,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 4,
+      "steam_release_age_days": 4,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-10",
+      "release_event_age_days": 4,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 4,
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 1661
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 11788
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 17703
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5589670"
+      }
+    ],
+    "game": {
+      "slug": "stuck-on-me",
+      "appid": "5589670",
+      "name": "Stuck On Me",
+      "name_cn": null,
+      "description": "围坐在桌旁的每个人都能看到贴在你额头上的卡牌，唯独你看不到。用语音大声问出“是或否”的问题，翻倒排除不可能的卡牌，抢先猜出答案。这是一款适合2到8位好友的毛毡玩偶派对游戏，温馨又热闹，自带语音聊天。",
+      "release_date": "2026-12-10",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "可以仅用鼠标",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Flintfeather",
+      "publisher": "Flintfeather",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797114468",
+      "steam_url": "https://store.steampowered.com/app/5589670",
+      "product_family_identity": "appid:5589670",
+      "product_family_appid": "5589670",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 1661
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 11788
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 17703
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Stuck On Me 把“额头贴张牌，自己猜是什么”的聚会游戏搬到线上，2–8 人围桌扮演毛毡玩偶，别人都看得见你的牌，只有你看不到。",
+      "reference_frame": "可以把它理解成带候选牌板的“我是谁”：轮到你就用语音问一个只能回答是或否的问题，再把不符合答案的牌逐张排除。信息来自朋友的回答，判断则落实在桌上的 24 张候选牌上。",
+      "for_players": "适合能凑齐朋友、喜欢边聊天边琢磨问题的人。乐趣既在排除答案，也在听朋友怎么问、怎么答，笑声很容易接着上一轮继续。",
+      "not_for_players": "如果你不想开口交流，或期待独自研究一套很深的策略，围桌等待和依赖同伴回应的节奏可能不合口味。",
+      "star_reason": "12 月 14 日本地观测峰值 17,703，较此前观测最高值增长约 50%，模型第四名、首次摘星。前三名因重复摘星上限或冷却未通过而顺延至本作；标准首发观察门禁通过，可靠评价缺失，口碑倍率中性。",
+      "core_loop": [
+        "先问“我是动物吗”这类能缩小范围的问题，听朋友回答，点击排除不可能的牌，再根据剩余选项组织下一问。",
+        "有把握就提交猜测，揭晓时看自己是否猜中；猜得快能多拿分，猜错则看着玩偶膨胀、炸出棉花，接着轮到下一位。"
+      ],
+      "content_length": 440
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-14T10:11:06+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Stuck%20On%20Me",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 1,
+          "inspected_count": 30,
+          "top_views": 11000,
+          "search_url": "https://search.bilibili.com/all?keyword=Stuck%20On%20Me",
+          "sources": [
+            {
+              "title": "【 Stuck On Me 】STEAM多人联机赛博猜额头！又到勾心斗角的时候了！",
+              "url": "https://www.bilibili.com/video/BV1nPkXzzEMD/",
+              "published_on": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 4。",
+    "selection_context": {
+      "model_rank": 4,
+      "leader": {
+        "name": "Drunken Goddess Reflux",
+        "appid": "4150720",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-17 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4150720/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 21.19,
+    "fact_summary": "Stuck On Me 今日观测峰值 17,703，较过往最高峰值提升 +50%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-10",
+      "current_release_date": "2026-12-10",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-14 17:50:27",
+      "current_peak": 17703,
+      "previous_peak": 11788,
+      "previous_record_peak": 11788,
+      "growth_rate": 0.5018,
+      "record_growth_rate": 0.5018,
+      "scoring_peak": 17703,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 15.93,
+      "raw_record_growth_score": 17.56,
+      "growth_score_multiplier": 0.2994,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.2223,
+      "growth_scale_crossing_component": 0.077,
+      "record_growth_score": 5.26,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 21.19,
+      "event_adjusted_score": 21.19,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 21.19,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 21.19,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 3,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 4,
+      "steam_release_age_days": 4,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-10",
+      "release_event_age_days": 4,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 4,
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 1661
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 11788
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 17703
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5589670"
+      }
+    ],
+    "game": {
+      "slug": "stuck-on-me",
+      "appid": "5589670",
+      "name": "Stuck On Me",
+      "name_cn": null,
+      "description": "围坐在桌旁的每个人都能看到贴在你额头上的卡牌，唯独你看不到。用语音大声问出“是或否”的问题，翻倒排除不可能的卡牌，抢先猜出答案。这是一款适合2到8位好友的毛毡玩偶派对游戏，温馨又热闹，自带语音聊天。",
+      "release_date": "2026-12-10",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "可调整文字大小",
+        "视角舒适度",
+        "自定义音量控制",
+        "可以仅用鼠标",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Flintfeather",
+      "publisher": "Flintfeather",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797114468",
+      "steam_url": "https://store.steampowered.com/app/5589670",
+      "product_family_identity": "appid:5589670",
+      "product_family_appid": "5589670",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 1661
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 11788
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 17703
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Stuck On Me 把“额头贴张牌，自己猜是什么”的聚会游戏搬到线上，2–8 人围桌扮演毛毡玩偶，别人都看得见你的牌，只有你看不到。",
+      "reference_frame": "可以把它理解成带候选牌板的“我是谁”：轮到你就用语音问一个只能回答是或否的问题，再把不符合答案的牌逐张排除。信息来自朋友的回答，判断则落实在桌上的 24 张候选牌上。",
+      "for_players": "适合能凑齐朋友、喜欢边聊天边琢磨问题的人。乐趣既在排除答案，也在听朋友怎么问、怎么答，笑声很容易接着上一轮继续。",
+      "not_for_players": "如果你不想开口交流，或期待独自研究一套很深的策略，围桌等待和依赖同伴回应的节奏可能不合口味。",
+      "star_reason": "12 月 14 日本地观测峰值 17,703，较此前观测最高值增长约 50%，模型第四名、首次摘星。前三名因重复摘星上限或冷却未通过而顺延至本作；标准首发观察门禁通过，可靠评价缺失，口碑倍率中性。",
+      "core_loop": [
+        "先问“我是动物吗”这类能缩小范围的问题，听朋友回答，点击排除不可能的牌，再根据剩余选项组织下一问。",
+        "有把握就提交猜测，揭晓时看自己是否猜中；猜得快能多拿分，猜错则看着玩偶膨胀、炸出棉花，接着轮到下一位。"
+      ],
+      "content_length": 440
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-14T10:11:06+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Stuck%20On%20Me",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 1,
+          "inspected_count": 30,
+          "top_views": 11000,
+          "search_url": "https://search.bilibili.com/all?keyword=Stuck%20On%20Me",
+          "sources": [
+            {
+              "title": "【 Stuck On Me 】STEAM多人联机赛博猜额头！又到勾心斗角的时候了！",
+              "url": "https://www.bilibili.com/video/BV1nPkXzzEMD/",
+              "published_on": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 4。",
+    "selection_context": {
+      "model_rank": 4,
+      "leader": {
+        "name": "Drunken Goddess Reflux",
+        "appid": "4150720",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-17 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4150720/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
