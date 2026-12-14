@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T18:12:16",
+  "generated_at": "2026-12-14T20:34:43",
   "games": [
     {
       "game": {
@@ -20,16 +20,18 @@
         "product_family_appid": "5589670",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "stuck-on-me"
+      ],
+      "article_title": "Stuck On Me-全桌都知道，就你蒙在鼓里",
+      "article_published_at": "2026-12-14",
       "star_dates": [
         "2026-12-14"
       ],
       "member_appids": [
         "5589670"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-14"
     },
     {
