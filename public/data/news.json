@@ -1,23 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T10:11:40.492852+00:00",
+  "generated_at": "2026-12-14T10:14:00.563220+00:00",
   "events": [
     {
       "id": 264,
       "title": "《Halo: Campaign Evolved》12 月 15 日免费更新加入 Firefight 合作模式",
-      "summary": "Eurogamer 报道，《Halo: Campaign Evolved》将于 12 月 15 日在 Xbox、PlayStation 与 PC 推出大型免费更新，加入四人合作 PvE 的 Firefight 模式，支持匹配，含 9 种模式变体、10 张基于战役任务的多人地图，并引入 Marines 与多种新敌人；完成目标可解锁 Master Chief 外观。更新还补上首发缺失的战役计分与 Theatre 模式。报道同时提及该作销量不佳、Halo Studios 近期人事与裁员动荡，以及系列未来交由 Methodical Games 接手。",
+      "summary": "Eurogamer 报道，《Halo: Campaign Evolved》将于 12 月 15 日在 Xbox、PlayStation 与 PC 推出大型免费更新，加入四人合作 PvE 的 Firefight 模式，支持匹配，含 9 种模式变体、10 张基于战役任务的多人地图，并引入 Marines 与多种新敌人；完成目标可解锁 Master Chief 外观。更新还补上首发缺失的战役计分与 Theatre 模式。",
       "topics": [
         "Halo: Campaign Evolved",
         "Halo Studios"
       ],
       "kind": "major_update",
       "created_at": "2026-12-14T10:11:32.029153+00:00",
-      "updated_at": "2026-12-14T10:11:37.774185+00:00",
-      "content_updated_at": "2026-12-14T10:11:32.029153+00:00",
+      "updated_at": "2026-12-14T10:12:39.199491+00:00",
+      "content_updated_at": "2026-12-14T10:12:39.199491+00:00",
       "reported_at": "2026-12-14T09:43:10+00:00",
       "prominence": "normal",
       "recommendation": "",
-      "corrections": [],
+      "corrections": [
+        {
+          "text": "删除与本次玩法更新无关的背景句，原摘要将单作接手范围扩大为整个系列。",
+          "recorded_at": "2026-12-14T10:12:39.199491+00:00"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
@@ -83,43 +88,6 @@
           "action": "create_event",
           "recorded_at": "2026-12-14T10:11:27.515540+00:00",
           "source_published_at": "2026-12-14T09:48:06+00:00"
-        }
-      ]
-    },
-    {
-      "id": 262,
-      "title": "《街头霸王6》蒂法实机首曝，2027年1月26日参战",
-      "summary": "The Game Awards 2026 上，《街头霸王6》首次公开蒂法的实机影像：她作为 Year 4 追加角色第 3 弹登场，以拳法快速接近与打带跑为主，还能用《FF7》系列的魔法魔晶石战斗；Outfit 2 采用《FF7重制版》里的礼服造型。角色定于 2027 年 1 月 26 日上线，支持战斗币单买或通过 Year 4 角色通行证/终极通行证解锁。",
-      "topics": [
-        "Street Fighter 6",
-        "Capcom",
-        "Final Fantasy VII",
-        "Tifa Lockhart"
-      ],
-      "kind": "announcement",
-      "created_at": "2026-12-14T10:11:20.202162+00:00",
-      "updated_at": "2026-12-14T10:11:20.202162+00:00",
-      "content_updated_at": "2026-12-14T10:11:20.202162+00:00",
-      "reported_at": "2026-12-14T10:00:04+00:00",
-      "prominence": "normal",
-      "recommendation": "",
-      "corrections": [],
-      "sources": [
-        {
-          "url": "http://www.gamespark.jp/article/2026/12/14/176115.html",
-          "title": "『スト6』ティファ、『スタレ』ティファ、そして本家ティファ！ 「TGA2026」で発表のティファをひとまとめ",
-          "published_at": "2026-12-14T10:00:04+00:00"
-        }
-      ],
-      "progress": [
-        {
-          "id": 274,
-          "text": "在2026年12月11日举办（日本时间）的The Game Awards 2026上，卡普空《街头霸王6》首次公开蒂法参战的实机影像，她作为Year 4追加角色第3弹登场，擅长以拳法快速接近与打带跑，并能用「FF7」系列的魔法魔晶石战斗，Outfit 2为「FF7重制版」中的礼服造型，2027年1月26日上线，可单买战斗币或通过Year 4角色通行证/终极通行证解锁。",
-          "evidence_kind": "original_reporting",
-          "source_url": "http://www.gamespark.jp/article/2026/12/14/176115.html",
-          "action": "create_event",
-          "recorded_at": "2026-12-14T10:11:20.202285+00:00",
-          "source_published_at": "2026-12-14T10:00:04+00:00"
         }
       ]
     },
