@@ -1,7 +1,128 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T10:11:28.865358+00:00",
+  "generated_at": "2026-12-14T10:11:40.492852+00:00",
   "events": [
+    {
+      "id": 264,
+      "title": "《Halo: Campaign Evolved》12 月 15 日免费更新加入 Firefight 合作模式",
+      "summary": "Eurogamer 报道，《Halo: Campaign Evolved》将于 12 月 15 日在 Xbox、PlayStation 与 PC 推出大型免费更新，加入四人合作 PvE 的 Firefight 模式，支持匹配，含 9 种模式变体、10 张基于战役任务的多人地图，并引入 Marines 与多种新敌人；完成目标可解锁 Master Chief 外观。更新还补上首发缺失的战役计分与 Theatre 模式。报道同时提及该作销量不佳、Halo Studios 近期人事与裁员动荡，以及系列未来交由 Methodical Games 接手。",
+      "topics": [
+        "Halo: Campaign Evolved",
+        "Halo Studios"
+      ],
+      "kind": "major_update",
+      "created_at": "2026-12-14T10:11:32.029153+00:00",
+      "updated_at": "2026-12-14T10:11:37.774185+00:00",
+      "content_updated_at": "2026-12-14T10:11:32.029153+00:00",
+      "reported_at": "2026-12-14T09:43:10+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+          "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+          "published_at": "2026-12-14T09:43:10+00:00"
+        },
+        {
+          "url": "https://www.gamereactor.eu/halo-campaign-evolved-firefight-update-december-15/",
+          "title": "Everything in Halo: Campaign Evolved's free Firefight Winter Update",
+          "published_at": "2026-12-14T09:40:22+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 276,
+          "text": "Eurogamer 报道，《Halo: Campaign Evolved》将于 2026 年 12 月 15 日在 Xbox、PlayStation 与 PC 推出大型免费更新，加入四人合作 PvE 的 Firefight 模式，含匹配、9 种模式变体，可在 10 张基于战役任务的多人地图上游玩，并部署 Marines 与 Floodified Zealots、Feral Jackals、Vanguard Carriers 等新敌人；完成目标可获 Mark IV、红蓝 Mark V 等 Master Chief 外观；更新还补上首发缺失的战役计分与 Theatre 模式。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+          "action": "create_event",
+          "recorded_at": "2026-12-14T10:11:32.029247+00:00",
+          "source_published_at": "2026-12-14T09:43:10+00:00"
+        },
+        {
+          "id": 277,
+          "text": "Halo Studios 将于 2026 年 12 月 15 日为《Halo: Campaign Evolved》推出免费 Firefight 冬季更新，登陆 Xbox Series X|S、PS5 与 PC；更新含 9 种 Firefight 变体、10 张基于战役与 Operation: METEORITE 的地图、匹配与专用服务器、三平台跨平台联机、四人线上合作与主机双人分屏，可随时切换第一/第三人称并首次扮演 Spartan-II，新增 Floodified Zealot、Feral Jackal、Vanguard Carrier 三种敌人；同时补上首发缺失的 Theatre 模式与全 13 关的战役计分，新增 33 件外观与约翻倍的成就，另有手雷指示、标记功能等体验改进。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gamereactor.eu/halo-campaign-evolved-firefight-update-december-15/",
+          "action": "attach_source",
+          "recorded_at": "2026-12-14T10:11:37.774336+00:00",
+          "source_published_at": "2026-12-14T09:40:22+00:00"
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "title": "《Path of Exile 2》1.0 上线后全平台同时在线达 95.8 万",
+      "summary": "Grinding Gear Games 宣布，《Path of Exile 2》在 12 月 12 日正式上线并改为免费游玩后，于 12 月 14 日全平台（PS5、Xbox Series X|S、PC）同时在线玩家达到 958,000 人，官方称其为难忘的上线周末。此次正式版加入了新职业等更新，上线当天服务器出现较长排队。马斯克也在 X 上转帖称赞。",
+      "topics": [
+        "Path of Exile 2",
+        "Grinding Gear Games"
+      ],
+      "kind": "major_update",
+      "created_at": "2026-12-14T10:11:27.515380+00:00",
+      "updated_at": "2026-12-14T10:11:27.515380+00:00",
+      "content_updated_at": "2026-12-14T10:11:27.515380+00:00",
+      "reported_at": "2026-12-14T09:48:06+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/news/2164703.html",
+          "title": "イーロン・マスクも祝福。「Path of Exile 2」（PoE2）全プラットフォームの同時接続数が958,000人に到達",
+          "published_at": "2026-12-14T09:48:06+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 275,
+          "text": "Grinding Gear Games 于 12 月 14 日在 X 上报告，《Path of Exile 2》在 PS5/Xbox Series X|S/PC 全平台同时在线玩家达到 958,000 人；该作 2026 年 12 月 12 日正式上线并改为免费游玩（含内购），加入新职业等更新，上线当天服务器出现长排队。马斯克引用该帖并评论“Great game”。",
+          "evidence_kind": "syndication",
+          "source_url": "https://game.watch.impress.co.jp/docs/news/2164703.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-14T10:11:27.515540+00:00",
+          "source_published_at": "2026-12-14T09:48:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "title": "《街头霸王6》蒂法实机首曝，2027年1月26日参战",
+      "summary": "The Game Awards 2026 上，《街头霸王6》首次公开蒂法的实机影像：她作为 Year 4 追加角色第 3 弹登场，以拳法快速接近与打带跑为主，还能用《FF7》系列的魔法魔晶石战斗；Outfit 2 采用《FF7重制版》里的礼服造型。角色定于 2027 年 1 月 26 日上线，支持战斗币单买或通过 Year 4 角色通行证/终极通行证解锁。",
+      "topics": [
+        "Street Fighter 6",
+        "Capcom",
+        "Final Fantasy VII",
+        "Tifa Lockhart"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-14T10:11:20.202162+00:00",
+      "updated_at": "2026-12-14T10:11:20.202162+00:00",
+      "content_updated_at": "2026-12-14T10:11:20.202162+00:00",
+      "reported_at": "2026-12-14T10:00:04+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/14/176115.html",
+          "title": "『スト6』ティファ、『スタレ』ティファ、そして本家ティファ！ 「TGA2026」で発表のティファをひとまとめ",
+          "published_at": "2026-12-14T10:00:04+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 274,
+          "text": "在2026年12月11日举办（日本时间）的The Game Awards 2026上，卡普空《街头霸王6》首次公开蒂法参战的实机影像，她作为Year 4追加角色第3弹登场，擅长以拳法快速接近与打带跑，并能用「FF7」系列的魔法魔晶石战斗，Outfit 2为「FF7重制版」中的礼服造型，2027年1月26日上线，可单买战斗币或通过Year 4角色通行证/终极通行证解锁。",
+          "evidence_kind": "original_reporting",
+          "source_url": "http://www.gamespark.jp/article/2026/12/14/176115.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-14T10:11:20.202285+00:00",
+          "source_published_at": "2026-12-14T10:00:04+00:00"
+        }
+      ]
+    },
     {
       "id": 261,
       "title": "《Fallout 4》画质模组 Atmospheric Rendering Overhaul 发布",
