@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T20:37:22",
+  "generated_at": "2026-12-15T18:13:35",
   "games": [
     {
       "game": {
@@ -26,13 +26,14 @@
       "article_title": "Stuck On Me-全桌都知道，就你蒙在鼓里",
       "article_published_at": "2026-12-14",
       "star_dates": [
+        "2026-12-15",
         "2026-12-14"
       ],
       "member_appids": [
         "5589670"
       ],
       "article_count": 1,
-      "latest_star_date": "2026-12-14"
+      "latest_star_date": "2026-12-15"
     },
     {
       "game": {
