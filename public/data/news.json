@@ -1,7 +1,79 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T10:14:00.563220+00:00",
+  "generated_at": "2026-12-15T10:11:28.182453+00:00",
   "events": [
+    {
+      "id": 266,
+      "title": "合作建造模拟《荒野筑屋》公布并上架 Steam 商店页",
+      "summary": "Project Zima 开发、Polden Publishing 发行的《荒野筑屋》已公布并上架 Steam 商店页。这是一款支持 1 至 4 人在线合作的原木小屋建造模拟：玩家从砍树、剥皮、锯木和削板开始，手工备料并按蓝图拼装墙、地板与屋顶；队伍可分工伐木、加工和搬运，升级工坊与工具后可让机器承担重复加工，并承接更大订单。日常还可采蘑菇、做饭、使用桑拿或湖边钓鱼休息。",
+      "topics": [
+        "Project Zima",
+        "Polden Publishing",
+        "荒野筑屋",
+        "Steam"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-15T10:11:25.335437+00:00",
+      "updated_at": "2026-12-15T10:11:25.335437+00:00",
+      "content_updated_at": "2026-12-15T10:11:25.335437+00:00",
+      "reported_at": "2026-12-15T08:56:42+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gcores.com/articles/223544",
+          "title": "硬核拟真建造游戏《荒野筑屋》现已公布",
+          "published_at": "2026-12-15T08:56:42+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 279,
+          "text": "Project Zima 开发、Polden Publishing 发行的《荒野筑屋》已公布并上架 Steam 商店页，是一款支持 1 至 4 人在线合作的原木小屋建造模拟。玩家从砍树、剥皮、锯木和削板开始，手工备料并按蓝图拼装墙、地板与屋顶；团队可分工伐木、加工和搬运，并在升级工坊、自动化加工后承接更大订单，日常还可采蘑菇、做饭、桑拿和钓鱼休息。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gcores.com/articles/223544",
+          "action": "create_event",
+          "recorded_at": "2026-12-15T10:11:25.336092+00:00",
+          "source_published_at": "2026-12-15T08:56:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "title": "《白银之城》全球上线，首日下载量突破1100万",
+      "summary": "Elementa宣布《白银之城》于12月14日在PC（官方启动器/Epic Games商店）、PS5、iOS、Android全球同步上线，基本免费；首日累计下载量突破1100万。这是一款以维多利亚风都市为舞台的悬疑动作RPG，包含侦探调查、四人编队战斗、骑马探索和不动产投资等玩法，并提供辅助操作的“简单模式”。东京同步展开广告、解谜与联名活动。",
+      "topics": [
+        "白銀の城",
+        "Elementa"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-15T10:11:17.705309+00:00",
+      "updated_at": "2026-12-15T10:11:17.705309+00:00",
+      "content_updated_at": "2026-12-15T10:11:17.705309+00:00",
+      "reported_at": "2026-12-15T09:35:09+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261215-485117/",
+          "title": "大盛況のミステリーアクションRPG『白銀の城』、東京のあちこちに出没中。報酬付き広告や“100店舗コラボ謎解き”、現実でも探偵気分",
+          "published_at": "2026-12-15T09:35:09+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 278,
+          "text": "《白银之城》于12月14日在PC（官方启动器/Epic Games商店）、PS5、iOS、Android全球同步上线，基本免费；首日累计下载量突破1100万。本作是采用Unreal Engine 5开发的悬疑动作RPG，舞台为维多利亚风格都市，包含侦探调查、四人编队战斗、骑马探索与不动产投资等玩法，并提供辅助操作的“简单模式”。东京同步展开广告、解谜与联名活动。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://automaton-media.com/articles/newsjp/20261215-485117/",
+          "action": "create_event",
+          "recorded_at": "2026-12-15T10:11:17.705933+00:00",
+          "source_published_at": "2026-12-15T09:35:09+00:00"
+        }
+      ]
+    },
     {
       "id": 264,
       "title": "《Halo: Campaign Evolved》12 月 15 日免费更新加入 Firefight 合作模式",
