@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T18:13:35",
+  "generated_at": "2026-12-15T20:37:09",
   "games": [
     {
       "game": {
@@ -182,14 +182,16 @@
         ],
         "developer": "KING Art",
         "publisher": "Deep Silver",
-        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796377260",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
         "product_family_identity": "appid:2272360",
         "product_family_appid": "2272360",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "warhammer-40-000-dawn-of-war-iv"
+      ],
+      "article_title": "战锤40K：战争黎明4-帝皇的兵又回来了",
+      "article_published_at": "2026-12-15",
       "star_dates": [
         "2026-12-06",
         "2026-12-04"
@@ -197,7 +199,7 @@
       "member_appids": [
         "2272360"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-06"
     },
     {
