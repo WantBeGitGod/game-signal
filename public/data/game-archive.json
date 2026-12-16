@@ -1,7 +1,37 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T20:37:09",
+  "generated_at": "2026-12-16T18:35:48",
   "games": [
+    {
+      "game": {
+        "slug": "defilade",
+        "appid": "5246700",
+        "name": "Defilade",
+        "name_cn": null,
+        "description": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
+        "genres": [
+          "策略",
+          "抢先体验"
+        ],
+        "developer": "RBGames",
+        "publisher": "RBGames",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+        "product_family_identity": "appid:5246700",
+        "product_family_appid": "5246700",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-16"
+      ],
+      "member_appids": [
+        "5246700"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-16"
+    },
     {
       "game": {
         "slug": "stuck-on-me",

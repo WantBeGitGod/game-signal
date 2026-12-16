@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-16",
+  "title": "12.16 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 11.51,
+    "fact_summary": "Defilade 今日观测峰值 12,788，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-15",
+      "current_release_date": "2026-12-15",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-16 17:50:38",
+      "current_peak": 12788,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 12788,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 11.51,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0279,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0279,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 11.51,
+      "event_adjusted_score": 11.51,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 11.51,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 11.51,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-15",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-12-16",
+          "peak": 12788
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5246700"
+      }
+    ],
+    "game": {
+      "slug": "defilade",
+      "appid": "5246700",
+      "name": "Defilade",
+      "name_cn": null,
+      "description": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
+      "release_date": "2026-12-15",
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "RBGames",
+      "publisher": "RBGames",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+      "steam_url": "https://store.steampowered.com/app/5246700",
+      "product_family_identity": "appid:5246700",
+      "product_family_appid": "5246700",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-16",
+          "peak": 12788
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Defilade 是一款现代战争即时战略：你布置战壕和部队，让会自主寻找掩体、抢救伤员的士兵在前线交战。",
+      "reference_frame": "玩过《战争黎明4》，可以迁移选择交战位置、保存小队的思路。这里更值得观察的是士兵接到命令后的自主动作：他们会利用树木、车辆和建筑掩护，也会尝试把伤员带回安全处；别把它直接当成同一套占点经济。",
+      "for_players": "适合喜欢搭防线、看部队协同，并愿意根据战场结果反复调整命令的人。乐趣在于你布置的位置，怎样通过士兵的行动变成一场具体交锋。",
+      "not_for_players": "如果你期待亲自瞄准开枪，或只想玩完整剧情战役，当前抢先体验版本可能不合口味，完整战役仍在开发计划中。",
+      "star_reason": "12 月 16 日本地观测峰值 12,788、当前在线 9,192，首次进入观察窗口并首次摘星。模型第七名，前六名因重复摘星上限等规则顺延；首发观察已成熟，重复扩张门槛不适用，可靠评价缺失，口碑倍率中性。",
+      "core_loop": [
+        "先沿地形挖战壕、摆机枪与障碍，把部队送到能够互相照应的位置，再看交火从哪里突破防线。",
+        "战线变化后调整部署，观察士兵寻找掩体、救援和接敌的结果，再补上暴露的缺口；想换打法，也可以试叛军的地道与简易武器。"
+      ],
+      "content_length": 453
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-16T10:34:29+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 12,
+          "inspected_count": 29,
+          "top_views": 194149,
+          "search_url": "https://www.youtube.com/results?search_query=Defilade",
+          "sources": [
+            {
+              "title": "Official Defilade Steam Early Access Launch Video",
+              "url": "https://www.youtube.com/watch?v=6vlQUZA251I",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "200 IQ Comeback in Defilade 2v2 Multiplayer! PvP",
+              "url": "https://www.youtube.com/watch?v=GwL48pq-630",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "Every Defilade Soldier Explained in 3.5 Minutes",
+              "url": "https://www.youtube.com/watch?v=ThmBsKZvZjU",
+              "published_on": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 15,
+          "inspected_count": 30,
+          "top_views": 28000,
+          "search_url": "https://search.bilibili.com/all?keyword=Defilade",
+          "sources": [
+            {
+              "title": "《掩蔽\\ Defilade 》AI觉醒的硬核RTS：自主掩体、战壕工事与补给线运营",
+              "url": "https://www.bilibili.com/video/BV11gC2zPE44/",
+              "published_on": "2026-12-13"
+            },
+            {
+              "title": "现代背景即时战略《 Defilade 》今日开启抢先体验！",
+              "url": "https://www.bilibili.com/video/BV1X8UuzWEtr/",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "【 Defilade 隐蔽】第一人称第三人称+小兵可控制+执政官模式+联机n合一整合包 v3.05版",
+              "url": "https://www.bilibili.com/video/BV1FPUczgEs2/",
+              "published_on": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Path of Exile 2",
+        "appid": "2694490",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-20 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/2694490/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 11.51,
+    "fact_summary": "Defilade 今日观测峰值 12,788，首次进入当前观察窗口，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-15",
+      "current_release_date": "2026-12-15",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-16 17:50:38",
+      "current_peak": 12788,
+      "previous_peak": 0,
+      "previous_record_peak": 0,
+      "growth_rate": 0.0,
+      "record_growth_rate": 0.0,
+      "scoring_peak": 12788,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 11.51,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.0279,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0,
+      "growth_scale_crossing_component": 0.0279,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 11.51,
+      "event_adjusted_score": 11.51,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 11.51,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 11.51,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 1,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 1,
+      "steam_release_age_days": 1,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-15",
+      "release_event_age_days": 1,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 7,
+      "trend": [
+        {
+          "date": "2026-12-16",
+          "peak": 12788
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5246700"
+      }
+    ],
+    "game": {
+      "slug": "defilade",
+      "appid": "5246700",
+      "name": "Defilade",
+      "name_cn": null,
+      "description": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
+      "release_date": "2026-12-15",
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "RBGames",
+      "publisher": "RBGames",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+      "steam_url": "https://store.steampowered.com/app/5246700",
+      "product_family_identity": "appid:5246700",
+      "product_family_appid": "5246700",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-16",
+          "peak": 12788
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "Defilade 是一款现代战争即时战略：你布置战壕和部队，让会自主寻找掩体、抢救伤员的士兵在前线交战。",
+      "reference_frame": "玩过《战争黎明4》，可以迁移选择交战位置、保存小队的思路。这里更值得观察的是士兵接到命令后的自主动作：他们会利用树木、车辆和建筑掩护，也会尝试把伤员带回安全处；别把它直接当成同一套占点经济。",
+      "for_players": "适合喜欢搭防线、看部队协同，并愿意根据战场结果反复调整命令的人。乐趣在于你布置的位置，怎样通过士兵的行动变成一场具体交锋。",
+      "not_for_players": "如果你期待亲自瞄准开枪，或只想玩完整剧情战役，当前抢先体验版本可能不合口味，完整战役仍在开发计划中。",
+      "star_reason": "12 月 16 日本地观测峰值 12,788、当前在线 9,192，首次进入观察窗口并首次摘星。模型第七名，前六名因重复摘星上限等规则顺延；首发观察已成熟，重复扩张门槛不适用，可靠评价缺失，口碑倍率中性。",
+      "core_loop": [
+        "先沿地形挖战壕、摆机枪与障碍，把部队送到能够互相照应的位置，再看交火从哪里突破防线。",
+        "战线变化后调整部署，观察士兵寻找掩体、救援和接敌的结果，再补上暴露的缺口；想换打法，也可以试叛军的地道与简易武器。"
+      ],
+      "content_length": 453
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-16T10:34:29+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 12,
+          "inspected_count": 29,
+          "top_views": 194149,
+          "search_url": "https://www.youtube.com/results?search_query=Defilade",
+          "sources": [
+            {
+              "title": "Official Defilade Steam Early Access Launch Video",
+              "url": "https://www.youtube.com/watch?v=6vlQUZA251I",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "200 IQ Comeback in Defilade 2v2 Multiplayer! PvP",
+              "url": "https://www.youtube.com/watch?v=GwL48pq-630",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "Every Defilade Soldier Explained in 3.5 Minutes",
+              "url": "https://www.youtube.com/watch?v=ThmBsKZvZjU",
+              "published_on": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 15,
+          "inspected_count": 30,
+          "top_views": 28000,
+          "search_url": "https://search.bilibili.com/all?keyword=Defilade",
+          "sources": [
+            {
+              "title": "《掩蔽\\ Defilade 》AI觉醒的硬核RTS：自主掩体、战壕工事与补给线运营",
+              "url": "https://www.bilibili.com/video/BV11gC2zPE44/",
+              "published_on": "2026-12-13"
+            },
+            {
+              "title": "现代背景即时战略《 Defilade 》今日开启抢先体验！",
+              "url": "https://www.bilibili.com/video/BV1X8UuzWEtr/",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "【 Defilade 隐蔽】第一人称第三人称+小兵可控制+执政官模式+联机n合一整合包 v3.05版",
+              "url": "https://www.bilibili.com/video/BV1FPUczgEs2/",
+              "published_on": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 7。",
+    "selection_context": {
+      "model_rank": 7,
+      "leader": {
+        "name": "Path of Exile 2",
+        "appid": "2694490",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-20 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/2694490/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
