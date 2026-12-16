@@ -1,7 +1,93 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T10:11:28.182453+00:00",
+  "generated_at": "2026-12-16T10:13:59.796058+00:00",
   "events": [
+    {
+      "id": 96,
+      "title": "《火焰纹章：Fortune’s Weave》扩展通行证第二波上线：三名神祇与免费 Anna",
+      "summary": "扩展通行证第二波随 1.2.0 更新推出，可在游戏第三部分招募 Aurora、Smyrnos 与 Jurah；三人不能升级、换职或使用 Dagsion 设施，也无法建立支援，但对抗 Balor 时颇有威力。同补丁免费加入能力可培养但同样禁用部分设施的 Anna，第三波计划于 2027 年推出。",
+      "topics": [
+        "Nintendo",
+        "Intelligent Systems",
+        "火焰纹章：Fortune’s Weave"
+      ],
+      "kind": "dlc",
+      "created_at": "2026-10-17T16:14:16.561625+00:00",
+      "updated_at": "2026-12-16T10:13:56.893674+00:00",
+      "content_updated_at": "2026-12-16T10:13:56.894257+00:00",
+      "reported_at": "2026-12-16T09:39:40+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass",
+          "title": "Fire Emblem: Fortune's Weave gets its first wave of DLC today, and an expansion pass to include it",
+          "published_at": "2026-10-15T13:48:43+00:00"
+        },
+        {
+          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+          "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+          "published_at": "2026-12-16T09:39:40+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 103,
+          "text": "任天堂与 Intelligent Systems 推出《火焰纹章：Fortune’s Weave》扩展通行证，售价 34.99 美元/29.99 英镑，分三部分推出：第一部分即日起提供可在游戏内使用的武器；第二部分今年假日季推出，含角色新服装及 Aurora、Smyrnos、Jurah 三名新盟友；第三部分 2027 年推出，含新剧情、新盟友与职业等内容。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass",
+          "action": "create_event",
+          "recorded_at": "2026-10-17T16:14:16.635111+00:00",
+          "source_published_at": "2026-10-15T13:48:43+00:00"
+        },
+        {
+          "id": 282,
+          "text": "《火焰纹章：Fortune’s Weave》扩展通行证第二波现随 1.2.0 更新上线，可招募 Aurora、Smyrnos 与 Jurah，并只能在游戏第三部分使用；三名神祇不能升级、更换职业或使用 Dagsion 设施，也无法与包括四位路线领袖在内的角色建立支援，但对抗 Balor 时威力可观。同补丁还免费允许招募 Anna，她同样限第三部分禁用部分设施，但比神祇更可培养；第三波内容仍计划于 2027 年推出。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+          "action": "update_event",
+          "recorded_at": "2026-12-16T10:13:56.894257+00:00",
+          "source_published_at": "2026-12-16T09:39:40+00:00"
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "title": "《Console Archives 猫侍》复刻版12月17日登陆PS5与Switch2",
+      "summary": "Hamster宣布，1999年Human发行的冒险游戏《猫侍》将以复刻版登陆PS5与Switch2，售价1,200日元。玩家扮演猫又弟斩十兵卫，在1774年江户深川与30多名角色交流，逾150种事件随行动和对话变化；复刻版加入按键与画面自定义、任意时机存档读档。本篇仅日本版且游戏内文本仅日文，菜单与手册支持6种语言。",
+      "topics": [
+        "ハムスター",
+        "ヒューマン",
+        "コンソールアーカイブス 猫侍"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-16T10:13:41.990341+00:00",
+      "updated_at": "2026-12-16T10:13:41.990341+00:00",
+      "content_updated_at": "2026-12-16T10:13:41.990341+00:00",
+      "reported_at": "2026-12-16T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/067/G106775/20261216034/",
+          "title": "猫又となって江戸の町で自由な暮らしを楽しむADV「コンソールアーカイブス 猫侍」，12月17日配信。150種類を超えるイベントを収録",
+          "published_at": "2026-12-16T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 280,
+          "text": "Hamster宣布《コンソールアーカイブス 猫侍》将于2026年12月17日登陆Switch2与PS5，售价1,200日元；本作复刻1999年Human发行的冒险游戏，收录逾150种会随玩家行动与对话变化的事件，舞台为1774年江户深川，可扮演猫又弟斩十兵卫与30多名角色交流。复刻版加入按键配置与画面显示自定义、任意时机存档读档，本篇仅日本版且游戏内文本仅日文，选项菜单与手册支持含日文在内的6种语言。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/067/G106775/20261216034/",
+          "action": "create_event",
+          "recorded_at": "2026-12-16T10:13:41.990998+00:00",
+          "source_published_at": "2026-12-16T10:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": 266,
       "title": "合作建造模拟《荒野筑屋》公布并上架 Steam 商店页",
@@ -4129,42 +4215,6 @@
           "action": "attach_source",
           "recorded_at": "2026-10-17T16:10:57.053916+00:00",
           "source_published_at": "2026-10-14T13:11:28+00:00"
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "title": "《火焰纹章：Fortune’s Weave》扩展通行证开售：首波武器、假日季新盟友与 2027 新剧情",
-      "summary": "任天堂与 Intelligent Systems 推出《火焰纹章：Fortune’s Weave》扩展通行证，售价 34.99 美元/29.99 英镑，分三部分推出。第一部分即日起提供可在游戏内使用的多种武器；第二部分今年假日季推出，含角色新服装及 Aurora、Smyrnos、Jurah 三名新盟友；第三部分 2027 年推出，加入新剧情、新盟友与职业等内容。",
-      "topics": [
-        "Nintendo",
-        "Intelligent Systems",
-        "火焰纹章：Fortune’s Weave"
-      ],
-      "kind": "dlc",
-      "created_at": "2026-10-17T16:14:16.561625+00:00",
-      "updated_at": "2026-10-17T16:14:16.561625+00:00",
-      "content_updated_at": "2026-10-17T16:14:16.561625+00:00",
-      "reported_at": "2026-10-15T13:48:43+00:00",
-      "prominence": "normal",
-      "recommendation": "",
-      "corrections": [],
-      "sources": [
-        {
-          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass",
-          "title": "Fire Emblem: Fortune's Weave gets its first wave of DLC today, and an expansion pass to include it",
-          "published_at": "2026-10-15T13:48:43+00:00"
-        }
-      ],
-      "progress": [
-        {
-          "id": 103,
-          "text": "任天堂与 Intelligent Systems 推出《火焰纹章：Fortune’s Weave》扩展通行证，售价 34.99 美元/29.99 英镑，分三部分推出：第一部分即日起提供可在游戏内使用的武器；第二部分今年假日季推出，含角色新服装及 Aurora、Smyrnos、Jurah 三名新盟友；第三部分 2027 年推出，含新剧情、新盟友与职业等内容。",
-          "evidence_kind": "original_reporting",
-          "source_url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass",
-          "action": "create_event",
-          "recorded_at": "2026-10-17T16:14:16.635111+00:00",
-          "source_published_at": "2026-10-15T13:48:43+00:00"
         }
       ]
     },
