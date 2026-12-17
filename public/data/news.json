@@ -1,7 +1,44 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T10:13:59.796058+00:00",
+  "generated_at": "2026-12-17T10:12:34.223528+00:00",
   "events": [
+    {
+      "id": 269,
+      "title": "Esports Foundation与Roblox合作，RIVALS首次入选国/地区对抗赛Esports Nations Cup",
+      "summary": "据4Gamer转述，Esports Foundation与Roblox宣布建立战略合作，首项合作是在2027年11月首次举办的Esports Nations Cup中采用Roblox旗下FPS《RIVALS》，这是Roblox游戏首次入选官方国际电竞赛事。正赛由32人以1对1形式争夺25万美元总奖金，选手选拔已在游戏内启动；玩家需满13岁并符合代表国/地区国籍等条件。",
+      "topics": [
+        "Roblox",
+        "RIVALS",
+        "Esports Foundation",
+        "Esports Nations Cup"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-17T10:12:17.493576+00:00",
+      "updated_at": "2026-12-17T10:12:17.493576+00:00",
+      "content_updated_at": "2026-12-17T10:12:17.493576+00:00",
+      "reported_at": "2026-12-17T09:55:10+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/612/G061218/20261217038/",
+          "title": "RobloxのFPS「RIVALS」，国・地域対抗の公式国際eスポーツ大会に初採用。賞金総額は25万ドル",
+          "published_at": "2026-12-17T09:55:10+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 283,
+          "text": "Esports Foundation与Roblox于2026年12月16日宣布建立战略合作，首项合作是在2027年11月首次举办的国/地区对抗赛事Esports Nations Cup中采用Roblox旗下FPS《RIVALS》，这是Roblox游戏首次入选官方国际电竞大赛；正式比赛由32名选手以1对1形式争夺25万美元总奖金。选手选拔已在游戏内启动，玩家需满足13岁以上及代表国/地区国籍等条件。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.4gamer.net/games/612/G061218/20261217038/",
+          "action": "create_event",
+          "recorded_at": "2026-12-17T10:12:17.494143+00:00",
+          "source_published_at": "2026-12-17T09:55:10+00:00"
+        }
+      ]
+    },
     {
       "id": 96,
       "title": "《火焰纹章：Fortune’s Weave》扩展通行证第二波上线：三名神祇与免费 Anna",
