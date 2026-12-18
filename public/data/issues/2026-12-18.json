@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-18",
+  "title": "12.18 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.6,
+    "fact_summary": "Abyssal Lapidary 今日观测峰值 6,219，未超过过往最高峰值 12,868，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-09",
+      "current_release_date": "2026-12-09",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-18 18:02:14",
+      "current_peak": 6219,
+      "previous_peak": 12868,
+      "previous_record_peak": 12868,
+      "growth_rate": -0.5167,
+      "record_growth_rate": -0.5167,
+      "scoring_peak": 6219,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 5.6,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.2649,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.2649,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 5.6,
+      "event_adjusted_score": 5.6,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 5.6,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 5.6,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 8,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 9,
+      "steam_release_age_days": 9,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-09",
+      "release_event_age_days": 9,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 9,
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 8121
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 9753
+        },
+        {
+          "date": "2026-12-13",
+          "peak": 11377
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 12868
+        },
+        {
+          "date": "2026-12-15",
+          "peak": 11269
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 10750
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 9910
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 6219
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3797790"
+      }
+    ],
+    "game": {
+      "slug": "abyssal-lapidary",
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "name_cn": null,
+      "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
+      "release_date": "2026-12-09",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "视角舒适度",
+        "可选颜色",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "随时保存",
+        "立体声",
+        "环绕声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Light Worm",
+      "publisher": "XD",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
+      "steam_url": "https://store.steampowered.com/app/3797790",
+      "product_family_identity": "appid:3797790",
+      "product_family_appid": "3797790",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 8121
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 9753
+        },
+        {
+          "date": "2026-12-13",
+          "peak": 11377
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 12868
+        },
+        {
+          "date": "2026-12-15",
+          "peak": 11269
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 10750
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 9910
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 6219
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "在《地渊珠宝匠》里，你继承了地下城的一家珠宝店。想做条漂亮项链，得先从商人那堆灰扑扑的石头里，挑一块值得花钱敲开的。",
+      "reference_frame": "玩过《针影裁梦》的话，你大概记得从挑布料到缝好一件衣服，哪一步最让你舍不得撒手。做首饰也有这份乐趣，还多了一层赌石的悬念。布料买来就能看到花色，石头买回来，里面藏着什么还得自己凿。",
+      "for_players": "如果你能为了看清一块石头里的纹路，耐心地一点点剥掉外壳，光是开石这一步就够玩上好一阵。",
+      "not_for_players": "如果你开店最盼着雇人接手，自己只管算账和扩张，一颗颗切磨的工夫可能就有些磨人了。地下城的故事里还藏着些怪诞的东西。",
+      "star_reason": "12 月 18 日观测到的同时在线峰值为 6,219 人，低于此前的 12,868 人。这是《地渊珠宝匠》首次摘星。当天缺少可靠的评价数据，口碑按中性处理。",
+      "core_loop": [
+        "拿鉴定工具挨个看货，挑出最看好的原石。敲掉外层，等矿物露出来，再决定下一刀从哪里下。",
+        "给宝石磨出刻面，切得准不准会影响卖价。挑件金属配件试着镶上去，看看形状和颜色搭不搭，卖掉成品再去进货。"
+      ],
+      "content_length": 412
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-18T15:39:09+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 14,
+          "inspected_count": 19,
+          "top_views": 92195,
+          "search_url": "https://www.youtube.com/results?search_query=Abyssal%20Lapidary",
+          "sources": [
+            {
+              "title": "Becoming a Master Jeweler - Abyssal Lapidary Ep09",
+              "url": "https://www.youtube.com/watch?v=4AU91ynEuYM",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "I Played 100% Of Abyssal Lapidary (Part 1)",
+              "url": "https://www.youtube.com/watch?v=b7jSoWfQ2v4",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "Opening My Own Gemstone Shop in Abyssal Lapidary",
+              "url": "https://www.youtube.com/watch?v=B7l4hUHu46g",
+              "published_on": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 4,
+          "inspected_count": 30,
+          "top_views": 421,
+          "search_url": "https://search.bilibili.com/all?keyword=Abyssal%20Lapidary",
+          "sources": [
+            {
+              "title": "【地渊珠宝匠 Abyssal Lapidary 】速领 解压即玩",
+              "url": "https://www.bilibili.com/video/BV1veUezZEJr/",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "【游戏实况】地渊珠宝匠[ Abyssal Lapidary ]（一个平平无奇凿石头合集）",
+              "url": "https://www.bilibili.com/video/BV1HVmZziEwN/",
+              "published_on": "2026-12-17"
+            },
+            {
+              "title": "【陆晨】《地渊珠宝匠 Abyssal Lapidary 》试玩",
+              "url": "https://www.bilibili.com/video/BV1JiyPzgEWG/",
+              "published_on": "2026-12-13"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 9。",
+    "selection_context": {
+      "model_rank": 9,
+      "leader": {
+        "name": "Path of Exile 2",
+        "appid": "2694490",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-20 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/2694490/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 5.6,
+    "fact_summary": "Abyssal Lapidary 今日观测峰值 6,219，未超过过往最高峰值 12,868，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-09",
+      "current_release_date": "2026-12-09",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-18 18:02:14",
+      "current_peak": 6219,
+      "previous_peak": 12868,
+      "previous_record_peak": 12868,
+      "growth_rate": -0.5167,
+      "record_growth_rate": -0.5167,
+      "scoring_peak": 6219,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 5.6,
+      "raw_record_growth_score": 0.0,
+      "growth_score_multiplier": 0.2649,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.2649,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.0,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 5.6,
+      "event_adjusted_score": 5.6,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 5.6,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 5.6,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 8,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 9,
+      "steam_release_age_days": 9,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-09",
+      "release_event_age_days": 9,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 9,
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 8121
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 9753
+        },
+        {
+          "date": "2026-12-13",
+          "peak": 11377
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 12868
+        },
+        {
+          "date": "2026-12-15",
+          "peak": 11269
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 10750
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 9910
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 6219
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3797790"
+      }
+    ],
+    "game": {
+      "slug": "abyssal-lapidary",
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "name_cn": null,
+      "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
+      "release_date": "2026-12-09",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "视角舒适度",
+        "可选颜色",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "随时保存",
+        "立体声",
+        "环绕声",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Light Worm",
+      "publisher": "XD",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
+      "steam_url": "https://store.steampowered.com/app/3797790",
+      "product_family_identity": "appid:3797790",
+      "product_family_appid": "3797790",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-11",
+          "peak": 8121
+        },
+        {
+          "date": "2026-12-12",
+          "peak": 9753
+        },
+        {
+          "date": "2026-12-13",
+          "peak": 11377
+        },
+        {
+          "date": "2026-12-14",
+          "peak": 12868
+        },
+        {
+          "date": "2026-12-15",
+          "peak": 11269
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 10750
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 9910
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 6219
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "在《地渊珠宝匠》里，你继承了地下城的一家珠宝店。想做条漂亮项链，得先从商人那堆灰扑扑的石头里，挑一块值得花钱敲开的。",
+      "reference_frame": "玩过《针影裁梦》的话，你大概记得从挑布料到缝好一件衣服，哪一步最让你舍不得撒手。做首饰也有这份乐趣，还多了一层赌石的悬念。布料买来就能看到花色，石头买回来，里面藏着什么还得自己凿。",
+      "for_players": "如果你能为了看清一块石头里的纹路，耐心地一点点剥掉外壳，光是开石这一步就够玩上好一阵。",
+      "not_for_players": "如果你开店最盼着雇人接手，自己只管算账和扩张，一颗颗切磨的工夫可能就有些磨人了。地下城的故事里还藏着些怪诞的东西。",
+      "star_reason": "12 月 18 日观测到的同时在线峰值为 6,219 人，低于此前的 12,868 人。这是《地渊珠宝匠》首次摘星。当天缺少可靠的评价数据，口碑按中性处理。",
+      "core_loop": [
+        "拿鉴定工具挨个看货，挑出最看好的原石。敲掉外层，等矿物露出来，再决定下一刀从哪里下。",
+        "给宝石磨出刻面，切得准不准会影响卖价。挑件金属配件试着镶上去，看看形状和颜色搭不搭，卖掉成品再去进货。"
+      ],
+      "content_length": 412
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-18T15:39:09+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 14,
+          "inspected_count": 19,
+          "top_views": 92195,
+          "search_url": "https://www.youtube.com/results?search_query=Abyssal%20Lapidary",
+          "sources": [
+            {
+              "title": "Becoming a Master Jeweler - Abyssal Lapidary Ep09",
+              "url": "https://www.youtube.com/watch?v=4AU91ynEuYM",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "I Played 100% Of Abyssal Lapidary (Part 1)",
+              "url": "https://www.youtube.com/watch?v=b7jSoWfQ2v4",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "Opening My Own Gemstone Shop in Abyssal Lapidary",
+              "url": "https://www.youtube.com/watch?v=B7l4hUHu46g",
+              "published_on": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 4,
+          "inspected_count": 30,
+          "top_views": 421,
+          "search_url": "https://search.bilibili.com/all?keyword=Abyssal%20Lapidary",
+          "sources": [
+            {
+              "title": "【地渊珠宝匠 Abyssal Lapidary 】速领 解压即玩",
+              "url": "https://www.bilibili.com/video/BV1veUezZEJr/",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "【游戏实况】地渊珠宝匠[ Abyssal Lapidary ]（一个平平无奇凿石头合集）",
+              "url": "https://www.bilibili.com/video/BV1HVmZziEwN/",
+              "published_on": "2026-12-17"
+            },
+            {
+              "title": "【陆晨】《地渊珠宝匠 Abyssal Lapidary 》试玩",
+              "url": "https://www.bilibili.com/video/BV1JiyPzgEWG/",
+              "published_on": "2026-12-13"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 9。",
+    "selection_context": {
+      "model_rank": 9,
+      "leader": {
+        "name": "Path of Exile 2",
+        "appid": "2694490",
+        "score": 30.0,
+        "reason": "处于摘星冷却期，至 2026-12-20 结束；过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/2694490/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}

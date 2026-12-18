@@ -1,0 +1,71 @@
+{
+  "slug": "abyssal-lapidary",
+  "appid": "3797790",
+  "name": "Abyssal Lapidary",
+  "name_cn": null,
+  "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
+  "release_date": "2026-12-09",
+  "genres": [
+    "独立",
+    "角色扮演",
+    "模拟"
+  ],
+  "tags": [
+    "单人",
+    "Steam 成就",
+    "Steam 创意工坊",
+    "视角舒适度",
+    "可选颜色",
+    "自定义音量控制",
+    "无需应对快速反应事件",
+    "随时保存",
+    "立体声",
+    "环绕声",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Light Worm",
+  "publisher": "XD",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
+  "steam_url": "https://store.steampowered.com/app/3797790",
+  "product_family_identity": "appid:3797790",
+  "product_family_appid": "3797790",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-11",
+      "peak": 8121
+    },
+    {
+      "date": "2026-12-12",
+      "peak": 9753
+    },
+    {
+      "date": "2026-12-13",
+      "peak": 11377
+    },
+    {
+      "date": "2026-12-14",
+      "peak": 12868
+    },
+    {
+      "date": "2026-12-15",
+      "peak": 11269
+    },
+    {
+      "date": "2026-12-16",
+      "peak": 10750
+    },
+    {
+      "date": "2026-12-17",
+      "peak": 9910
+    },
+    {
+      "date": "2026-12-18",
+      "peak": 6219
+    }
+  ]
+}
