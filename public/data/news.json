@@ -1,7 +1,43 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T10:12:34.223528+00:00",
+  "generated_at": "2026-12-18T10:14:05.163282+00:00",
   "events": [
+    {
+      "id": 272,
+      "title": "GTMF 2026 游戏海外合规演讲",
+      "summary": "GTMF 2026 上，k-ID 日本区经理 Benjamin Fox 的演讲指出，各国对游戏中的未成年数据、聊天、付费、广告和年龄验证的合规要求正在加强；即使在内容表现上没有问题的游戏，也可能因功能设计和数据处理面临监管，而逐国停止发行会让海外业务不断缩小。",
+      "topics": [
+        "GTMF 2026",
+        "k-ID",
+        "Benjamin Fox"
+      ],
+      "kind": "industry_event",
+      "created_at": "2026-12-18T10:13:46.855413+00:00",
+      "updated_at": "2026-12-18T10:13:46.855413+00:00",
+      "content_updated_at": "2026-12-18T10:13:46.855413+00:00",
+      "reported_at": "2026-12-18T10:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/18/176296.html",
+          "title": "表現に問題がなくても規制される。ゲームの海外展開に立ちはだかるコンプライアンスの壁【GTMF2026】",
+          "published_at": "2026-12-18T10:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 286,
+          "text": "在12月8日于东京举行的 GTMF 2026 上，k-ID 日本区经理 Benjamin Fox 的演讲指出，各国对游戏中的未成年数据、聊天、付费、广告和年龄验证的合规要求正在加强；即使在内容表现上没有问题的游戏，也可能因功能设计和数据处理面临监管，而逐国停止发行会让海外业务不断缩小。",
+          "evidence_kind": "original_reporting",
+          "source_url": "http://www.gamespark.jp/article/2026/12/18/176296.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-18T10:13:46.856000+00:00",
+          "source_published_at": "2026-12-18T10:00:03+00:00"
+        }
+      ]
+    },
     {
       "id": 269,
       "title": "Esports Foundation与Roblox合作，RIVALS首次入选国/地区对抗赛Esports Nations Cup",
