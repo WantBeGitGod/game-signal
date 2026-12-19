@@ -90,6 +90,15 @@ export type DailyIssue = {
 }
 
 export type ScoringSnapshot = {
+  review_tier_scoring_effective_date?: string
+  review_tier_multipliers?: Record<string, number>
+  balanced_peak_score_weight?: number
+  balanced_peak_score_cap?: number
+  balanced_low_peak_score_cap?: number
+  low_peak_score_weight?: number
+  unstarred_runner_up_bonus_start_days?: number
+  unstarred_runner_up_bonus_step?: number
+  unstarred_runner_up_bonus_cap?: number
   schema_version: string
   release_event_scoring_effective_date?: string
   review_ratio_scoring_v2_effective_date?: string

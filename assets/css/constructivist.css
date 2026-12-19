@@ -1,4 +1,5 @@
 :root {
+  --feature-paper: #f1d3a1;
   --ink: #201f1c;
   --paper: #f7f4ea;
   --wash: #e9e3d4;
@@ -47,7 +48,7 @@
 .event-section-heading { border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
 
 /* Issue numbers act as the spines of the weekly volumes. */
-.weekly-index .page-intro, .articles-index .page-intro, .issue-archive .page-intro { max-width: none; position: relative; isolation: isolate; }
+.weekly-index .page-intro { max-width: none; position: relative; isolation: isolate; }
 .weekly-index .page-intro { border-bottom: 7px solid var(--ink); }
 .weekly-shelf { max-width: none; }
 .weekly-cover-card { grid-template-columns: minmax(130px, .26fr) 1fr; }
@@ -67,30 +68,6 @@
 .weekly-page .weekly-deep-section > .section-heading, .weekly-watch-section > .section-heading { padding-top: 10px; border-top: 4px solid var(--ink); }
 .weekly-ranking-row.is-head { background: var(--ink); color: var(--paper); }
 .weekly-ranking-row { padding-inline: 10px; }
-
-/* The star archive reads across publication plates. Each row still carries its full record. */
-.issue-archive .page-intro { overflow: hidden; border-bottom: 2px solid var(--ink); }
-.issue-archive .page-intro::after { content: ""; position: absolute; top: -20%; right: 5%; z-index: -1; width: 165px; height: 165px; background: var(--red); transform: rotate(16deg); clip-path: polygon(50% 0,60% 35%,98% 34%,68% 57%,80% 94%,50% 71%,19% 94%,30% 57%,1% 34%,39% 35%); }
-.issue-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 38px; }
-.issue-row { position: relative; display: grid; grid-template-columns: 1fr; gap: 14px; align-content: start; }
-.issue-row .case-cover { width: 100%; }
-.issue-row:first-child { grid-column: 1/-1; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 36px; }
-.issue-row:first-child h2 { font-size: var(--title); }
-.issue-row-arrow { display: none; }
-.issue-date { color: var(--red); font-family: var(--mono); font-weight: 700; }
-.issue-row-peak { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 8px; }
-
-.articles-index .page-intro { margin-block: 26px 18px; padding-block: 12px; border-bottom: 4px solid var(--ink); }
-.articles-index .content-row:first-child { border-top: 0; background: var(--ink); color: var(--paper); padding: 0; align-items: stretch; gap: 0; }
-.articles-index .content-row:first-child .content-row-copy { display: flex; flex-direction: column; justify-content: center; padding: 22px; }
-.articles-index .content-row:first-child .case-cover { width: 47%; align-self: center; }
-.articles-index .content-row:first-child :is(.content-row-meta,.article-featured-badge,.mini-access-badge,p) { color: var(--cover-caption); }
-.articles-index .content-row:first-child .content-row-arrow { display: none; }
-.articles-index .content-row:not(:first-child) .case-cover { width: min(26%,205px); }
-.case-article-layout { padding-top: 18px; border-top: 7px solid var(--ink); }
-.case-article-visual { align-self: start; border-bottom: 7px solid var(--red); }
-.case-article .prose h1 { margin-block: 0 20px; font-family: var(--headline); }
-.case-article .prose h2 { border-top: 2px solid var(--red); padding-top: 12px; }
 
 /* A single spine crosses chapter boundaries. Each artwork connects to a real date. */
 .chronicle { --axis: 50%; }
@@ -156,14 +133,6 @@
   .weekly-plate time { align-self: start; }
   .weekly-cover-card { grid-template-columns: 70px minmax(0,1fr); }
   .weekly-folio { padding: 5px; align-self: start; gap: 1px; min-height: 65px; }
-  .issue-list, .issue-row:first-child { grid-template-columns: 1fr; }
-  .issue-row:first-child { gap: 14px; }
-  .issue-row h2 { font-size: var(--section); }
-  .issue-archive .page-intro::after { width: 78px; height: 78px; top: -12px; right: 1%; }
-  .articles-index .content-row:first-child .case-cover { width: 100%; }
-  .articles-index .content-row:first-child h2 { font-size: var(--section); }
-  .case-article-visual { order: 0; }
-  .chronicle { --axis: 13px; }
   .timeline-intro { grid-template-columns: minmax(0, .8fr) minmax(0,1.1fr); margin-top: 14px; }
   .timeline-poster-type { padding: 18px 10px; }
   .timeline-poster-type h1 { font-size: clamp(38px,10vw,60px); }

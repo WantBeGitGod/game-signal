@@ -1,66 +1,42 @@
 <template>
-  <div class="page-shell issue-archive">
-    <header class="page-intro">
-      <h1>往日之星</h1>
-      <p>按刊期回看每天选出的一款游戏。</p>
-    </header>
-    <div class="issue-list">
-      <NuxtLink v-for="issue in issues" :key="issue.date" :to="`/issues/${issue.date}`" class="issue-row">
-        <div class="issue-row-copy">
-          <span class="issue-date">{{ issue.date }}</span>
-          <span class="data-note"> · 当期规则评分 {{ starSignal(issue).score.toFixed(2) }}</span>
-          <div class="issue-row-topline">
-            <div class="issue-row-heading">
-              <SignalTag :type="starSignal(issue).type" :label="starSignal(issue).label" />
-              <h2>{{ formatWeeklyTitle(displayGameName(starSignal(issue).game)) }}</h2>
-            </div>
-            <div v-if="observedPeak(issue)" class="issue-row-peak">
-              <span class="issue-row-peak-label">{{ observedMetricLabel(issue) }}</span>
-              <strong>{{ observedPeak(issue) }}</strong>
-              <span class="issue-row-peak-unit">人在线</span>
-            </div>
-          </div>
-          <p class="issue-row-summary">{{ starSignal(issue).fact_summary }}</p>
-        </div>
-        <CaseCover
-          :src="starSignal(issue).game.cover_image_url"
-          :title="displayGameName(starSignal(issue).game)"
-          :appid="starSignal(issue).game.appid"
-
-          compact
-        />
-        <ArrowUpRight class="issue-row-arrow" :size="22" />
+  <div>
+    <EditionBand tone="stars">
+      <template #heading><h1><span class="cut">往日</span>之星</h1></template>
+      <template #tools>
+        <label v-if="years.length > 1"><select aria-label="刊期年份" :value="year" @change="chooseYear(($event.target as HTMLSelectElement).value)">
+          <option v-for="y in years" :key="y" :value="y">{{ y }} 年</option>
+        </select></label>
+        <span v-else>{{ year }} 年</span>
+        <span class="edition-meta">共 {{ stars?.length || 0 }} 期</span>
+      </template>
+      <nav class="months" aria-label="刊期月份">
+        <button v-for="m in months" :key="m" :aria-pressed="m === month" @click="query.set({ month: m })">{{ Number(m.slice(5)) }}月</button>
+      </nav>
+    </EditionBand>
+    <div class="page-shell">
+      <div class="index-rule"><h2>{{ month ? Number(month.slice(5)) + ' 月刊期' : '暂无刊期' }}</h2><span aria-live="polite">{{ visible.length }} 期</span></div>
+      <NuxtLink v-for="(star,index) in visible" :key="star.date" :to="'/issues/' + star.date" class="index-row star-entry">
+        <time :datetime="star.date">{{ star.date.slice(8) }}</time>
+        <CaseCover :src="star.game.cover_image_url" :title="displayGameName(star.game)" compact :priority="index < 3" />
+        <div><h3>{{ displayGameName(star.game) }}</h3><small>{{ star.label }}</small></div>
+        <div class="entry-peak"><small>{{ star.unit }}</small><strong>{{ star.peak?.toLocaleString('zh-CN') ?? '—' }}</strong></div>
+        <ArrowUpRight aria-hidden="true" />
       </NuxtLink>
     </div>
   </div>
 </template>
-
 <script setup lang="ts">
 import { ArrowUpRight } from "lucide-vue-next"
-import { formatWeeklyTitle } from "~/utils/titleTypography"
-import type { DailyIssue } from "~/types/public"
-
-useSeoMeta({ title: "往日之星" })
-const { data: manifest } = await useManifest()
-const { data: issues } = await useAsyncData("issue-archive", async () => {
-  return Promise.all((manifest.value?.issues || []).map(date => loadPublicJson<DailyIssue>(`/data/issues/${date}.json`)))
-})
-function starSignal(issue: DailyIssue) {
-  return issue.star_signal || issue.main_signal
-}
-
-const peakFormatter = new Intl.NumberFormat("zh-CN")
-
-function observedPeak(issue: DailyIssue) {
-  const value = starSignal(issue).metrics.current_peak
-  if (typeof value !== "number" || !Number.isFinite(value) || value < 0) return null
-  return peakFormatter.format(value)
-}
-
-function observedMetricLabel(issue: DailyIssue) {
-  const observationKind = starSignal(issue).metrics.recovery_observation_kind
-  if (observationKind === "players_now") return "归档时点在线"
-  if (observationKind === "players_now_and_peak_24h") return "归档 24h 峰值"
-  return "今日观测峰值"
+useEditionSeo({ title: "往日之星", description: "按月份回看游戏信号历期今日之星、Steam 在线峰值与摘星记录。" })
+const { data: stars } = await useStarIndex()
+const query = useEditionQuery()
+const allMonths = computed(() => [...new Set(stars.value?.map(item => item.date.slice(0,7)))].sort().reverse())
+const years = computed(() => [...new Set(allMonths.value.map(m => m.slice(0,4)))])
+const month = computed(() => allMonths.value.find(m => m === query.get("month")) || allMonths.value[0] || "")
+const year = computed(() => month.value.slice(0,4))
+const months = computed(() => allMonths.value.filter(m => m.startsWith(year.value)))
+const visible = computed(() => stars.value?.filter(item => item.date.startsWith(month.value)) || [])
+function chooseYear(y: string) {
+  query.set({ month: allMonths.value.find(m => m.startsWith(y)) })
 }
 </script>

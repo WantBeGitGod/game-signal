@@ -36,7 +36,11 @@
 import { ArrowUpRight } from 'lucide-vue-next'
 import { homeNews, isFeatured, newsKinds, newsStatus, newsTime, newsTimestamp } from '~/utils/newsFeed'
 
-const { data } = await useNews()
 const newsNow = useNewsNow()
-const picks = computed(() => homeNews(data.value?.events || [], 3, newsNow.value))
+const { data } = await useAsyncData("home-news", async () => {
+  const { events } = await readNewsFeed()
+  // Keep all recent items so older featured stories can expire after hydration.
+  return homeNews(events, events.length, newsNow.value)
+})
+const picks = computed(() => homeNews(data.value || [], 3, newsNow.value))
 </script>

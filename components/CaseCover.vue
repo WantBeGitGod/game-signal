@@ -5,7 +5,8 @@
         v-if="resolvedSrc && !failed"
         :src="resolvedSrc"
         :alt="imageAlt"
-        :loading="compact ? 'lazy' : 'eager'"
+        :loading="priority ? 'eager' : 'lazy'"
+        ref="image"
         decoding="async"
         @error="failed = true"
       />
@@ -30,6 +31,7 @@ const props = withDefaults(
     title: string
     appid?: string | null
     compact?: boolean
+    priority?: boolean
   }>(),
   {
     src: null,
@@ -39,6 +41,10 @@ const props = withDefaults(
 )
 
 const failed = ref(false)
+const image = ref<HTMLImageElement>()
+onMounted(() => {
+  if (image.value?.complete && !image.value.naturalWidth) failed.value = true
+})
 const resolvedSrc = computed(() => {
   if (!props.src) return null
   return props.src.startsWith("/") ? publicAsset(props.src) : props.src

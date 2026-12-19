@@ -19,6 +19,12 @@ When available, the star also has optional `platform_attention`: a one-time seve
 - `content/companies/<slug>.md`: reviewed company profile.
 - `public/images/issues/`: approved editorial cover images only.
 
+## Generated views
+
+- `/api/stars.json` is a prerendered file. It projects each manifest date into its game identity, display name, cover URL, label, peak and observation unit. Missing values stay null. Only the homepage deduplicates games.
+- The generated status file and reader-facing status use the manifest latest issue. The raw publisher status can still describe the preceding ledger entry until the push succeeds.
+- Article lists select summary fields. Game pages select related article links and one family record. Full article bodies belong to article detail pages.
+
 ## Access metadata
 
 Reviewed markdown content can reserve a future commercial boundary through frontmatter:
@@ -29,7 +35,7 @@ Reviewed markdown content can reserve a future commercial boundary through front
 - `access: embargo` means editorial or member preview before public release.
 - `available_at: YYYY-MM-DD` records the planned public unlock date when relevant.
 
-These fields are presentation metadata only. They are not security. Do not put paid full text, private databases, detailed raw metrics, user data or credentials into `content/` or `public/data/` until a real server-side entitlement layer exists.
+The site retains these fields but hides their labels. Every rendered article is publicly readable. Do not put paid full text, private databases, detailed raw metrics, user data or credentials into `content/` or `public/data/` until a real server-side entitlement layer exists.
 
 ## Article preview image
 
@@ -77,3 +83,9 @@ News listing, topic filters and homepage recommendations exclude `kind: release_
 The homepage and news list show only the past seven days, excluding future and unknown dates. The window is re-evaluated in the browser after hydration and while the page is open. The homepage prioritizes actual featured events, then recent ordinary events. Featured entries require a nonempty public recommendation. Internal editor reasons, raw evidence and model records are never exported. Only explicitly authored public correction text is exported from edit history.
 
 Each exported event gets `/news/<id>` at generation time, including direct-load HTML and page metadata. Search/topic and featured-view filters live in `/news` query parameters; kind/date controls were removed. `industry_event` covers exhibitions and showcases, separate from game release dates. Featured policy v1 prioritizes significant company changes and important exhibitions/showcases; updates and single-outlet reviews remain ordinary. These presentation rules do not alter daily-star scoring. Re-export and regenerate after withdrawal to remove the event and its static detail page.
+
+## 趋势档案
+
+生成 `/api/trends.json` 只读取公开游戏档案、对应的公开速读、已刊文章和周刊。每次构建自动更新，保留旧周刊及其网址。月报按游戏档案条目去重，以最早摘星日或档案文章日期中较早者估算首次收录。当月摘星按有摘星记录的游戏数统计。多标签不可相加。统计只代表本站，当前分类会回溯影响旧月份。周榜通过主 AppID 或档案成员关联，无法确认时回到原刊。缺失日榜记为未知。
+
+细分玩法来自 `utils/playStyles.ts`。同一期的定位与循环必须共同支持判断，无速读时用简介。只在已有玩法前提下使用已刊段落补证。自动判断有盲区，尤其是混合玩法、版本变化和类比段落。无命中保留未归类，仍能按商店类型检索。编辑可在 `editorialLabels` 按规范 AppID 覆盖标签，空数组清除错误标签。修正规则需同时加入正反例。不要在公开文件记录私有笔记、编辑理由或原始评审信息。

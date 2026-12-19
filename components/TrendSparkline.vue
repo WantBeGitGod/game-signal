@@ -5,7 +5,7 @@
         <div><span>{{ activePoint.date }}</span><strong>{{ formatNumber(activePoint.peak) }} <small>人</small></strong></div>
         <span class="trend-hint">{{ coordinates.length > 1 ? '移动或点按曲线查看每日数值' : '当前只有一次观测' }}</span>
       </div>
-      <div class="trend-chart">
+      <div v-if="coordinates.length > 1" class="trend-chart">
         <div class="trend-scale" aria-hidden="true"><span>{{ formatNumber(ceiling) }}</span><span>{{ formatNumber(ceiling / 2) }}</span><span>0</span></div>
         <div class="trend-plot" @pointermove="selectNearest" @pointerdown="selectNearest">
           <svg viewBox="0 0 1000 180" preserveAspectRatio="none" role="img" :aria-label="`${label}：${coordinates[0]?.date} 至 ${coordinates.at(-1)?.date}的观测峰值`">
@@ -16,7 +16,7 @@
           <span class="trend-dot" :style="{ left: `${activePoint.x / 10}%`, top: `${activePoint.y / 1.8}%` }" aria-hidden="true" />
         </div>
       </div>
-      <div class="trend-dates" aria-hidden="true"><span>{{ coordinates[0]?.date.slice(5) }}</span><span v-if="coordinates.length > 1">{{ coordinates.at(-1)?.date.slice(5) }}</span></div>
+      <div v-if="coordinates.length > 1" class="trend-dates" aria-hidden="true"><span>{{ coordinates[0]?.date.slice(5) }}</span><span v-if="coordinates.length > 1">{{ coordinates.at(-1)?.date.slice(5) }}</span></div>
       <input v-if="coordinates.length > 1" class="trend-scrubber" type="range" min="0" :max="coordinates.length - 1" :value="activeIndex" :aria-label="`${label}：选择观测日期`" :aria-valuetext="`${activePoint.date}，${formatNumber(activePoint.peak)} 人`" @input="selectedIndex = Number(($event.target as HTMLInputElement).value)" />
     </template>
     <p v-else class="trend-empty">暂无在线人数观测数据</p>

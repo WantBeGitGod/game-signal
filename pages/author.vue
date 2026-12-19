@@ -3,7 +3,6 @@
     <div>
       <h1>关于作者</h1>
       <p>Game Signal 是一个个人发行研究项目。我负责数据采集、信号方法、AI 研究工作流、文章写作与网站制作。</p>
-      <p class="muted-copy">联系方式与简历链接将在正式发布前补充。</p>
       <NuxtLink to="/system" class="command-link">
         查看制作系统
         <ArrowUpRight :size="18" />
@@ -14,5 +13,5 @@
 
 <script setup lang="ts">
 import { ArrowUpRight } from "lucide-vue-next"
-useSeoMeta({ title: "作者" })
+useEditionSeo({ title: "作者" })
 </script>

@@ -17,8 +17,8 @@
             <div class="section-heading"><h2>往日之星</h2><NuxtLink to="/issues">全部 <ArrowRight :size="16" /></NuxtLink></div>
             <div class="home-star-grid">
               <NuxtLink v-for="past in recentIssues" :key="past.date" :to="`/issues/${past.date}`" class="home-star-card">
-                <CaseCover :src="(past.star_signal || past.main_signal).game.cover_image_url" :title="displayGameName((past.star_signal || past.main_signal).game)" :appid="(past.star_signal || past.main_signal).game.appid" compact />
-                <div class="home-star-copy"><span>{{ past.date }}</span><h3>{{ displayGameName((past.star_signal || past.main_signal).game) }}</h3></div>
+                <CaseCover :src="past.game.cover_image_url" :title="displayGameName(past.game)" :appid="past.game.appid" compact />
+                <div class="home-star-copy"><span>{{ past.date }}</span><h3>{{ displayGameName(past.game) }}</h3></div>
               </NuxtLink>
             </div>
           </section>
@@ -45,7 +45,7 @@
     </section>
     <div class="page-shell">
       <nav class="home-editions" aria-label="更多栏目">
-        <NuxtLink to="/weekly">游戏周刊 <ArrowRight :size="18" /></NuxtLink>
+        <NuxtLink to="/cases?view=week">每周追踪 <ArrowRight :size="18" /></NuxtLink>
         <NuxtLink to="/timeline">大作时间轴 <ArrowRight :size="18" /></NuxtLink>
       </nav>
       <StatusStrip :status="status" />
@@ -59,18 +59,23 @@ import { ArrowRight, ArrowUpRight } from "lucide-vue-next"
 import { distinctPastStars } from "~/utils/distinctPastStars"
 import { selectHomeArticles } from "~/utils/homeArticles"
 import type { DailyIssue } from "~/types/public"
-useSeoMeta({ title: "游戏信号", description: "两分钟读懂今日之星，发现值得玩的游戏，深入阅读背后的设计与发行。" })
+
 const { data: manifest } = await useManifest()
 const { data: status } = await useStatus()
 const latest = manifest.value?.latest_issue
-const issue = ref<DailyIssue | null>(null)
-if (latest) issue.value = await loadPublicJson<DailyIssue>(`/data/issues/${latest}.json`)
+const { data: issue } = await useAsyncData("home-issue", async () =>
+  latest ? loadPublicJson<DailyIssue>("/data/issues/" + latest + ".json") : null
+)
 const starSignal = computed(() => issue.value?.star_signal || issue.value?.main_signal)
-const { data: recentIssues } = await useAsyncData("home-recent-stars", async () => {
-  const past = await Promise.all((manifest.value?.issues || []).filter(date => date !== latest).map(date => loadPublicJson<DailyIssue>(`/data/issues/${date}.json`)))
-  return distinctPastStars(past, issue.value, 3)
+const { data: history } = await useStarIndex()
+const recentIssues = computed(() => distinctPastStars(history.value || [], issue.value, 3))
+const { data: articleIndex } = await useArticleIndex()
+const articles = computed(() => selectHomeArticles(articleIndex.value || []))
+useEditionSeo({
+  title: "游戏信号",
+  description: "两分钟读懂今日之星，发现值得玩的游戏，深入阅读背后的设计与发行。",
+  ogImage: starSignal.value?.game.cover_image_url
 })
-const { data: articles } = await useAsyncData("home-articles", async () => selectHomeArticles(await queryContent("/articles").find()))
 </script>
 
 <style src="~/assets/css/home-spread.css"></style>

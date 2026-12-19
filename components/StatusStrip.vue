@@ -1,25 +1,12 @@
 <template>
-  <section v-if="status" class="status-strip">
-    <div>
-      <span>数据状态</span>
-      <strong>{{ status.data_state === "live" ? "实时" : "历史预览" }}</strong>
-    </div>
-    <div>
-      <span>最近采集</span>
-      <strong>{{ status.latest_collection_at || "等待采集" }}</strong>
-    </div>
-    <div>
-      <span>连续运行</span>
-      <strong>{{ status.continuous_live_days }} 天</strong>
-    </div>
-    <div>
-      <span>发布状态</span>
-      <strong>{{ status.latest_publish_status || "PREVIEW" }}</strong>
-    </div>
-  </section>
+  <p v-if="status" class="edition-status">
+    <span>{{ status.is_delayed ? '采集延迟，最近采集' : '数据采集于' }} {{ status.latest_collection_at || '时间待确认' }}（UTC+8）</span>
+    <span v-if="detailed">连续运行 {{ status.continuous_live_days }} 天</span>
+    <NuxtLink v-else to="/methodology">选星方法</NuxtLink>
+  </p>
 </template>
 
 <script setup lang="ts">
 import type { PublicStatus } from "~/types/public"
-defineProps<{ status?: PublicStatus | null }>()
+defineProps<{ status?: PublicStatus | null; detailed?: boolean }>()
 </script>

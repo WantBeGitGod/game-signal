@@ -4,13 +4,14 @@ Public Nuxt 3 site for the Game Signal publication.
 
 - The repository contains only reviewed content, static public data and owned/generated visual assets.
 - Raw databases, scraper code, credentials, browser profiles and draft research remain private.
-- Preview deployments use `noindex` until the formal launch gate is met.
+- Local and preview builds use `noindex,nofollow`. The Pages deployment builds the public edition for https://ngamesign.com/.
 
 ## Development
 
 ```powershell
-npm install
+npm ci
 npm run dev
+node --experimental-strip-types --test tests/*.mjs
 npm run typecheck
 npm run generate
 ```
@@ -21,17 +22,17 @@ The private production pipeline writes public data under `public/data/` and appr
 
 The logo returns to the homepage with the complete two-minute game fit. Header navigation:
 
-- 周刊
+- 资讯
+- 时间轴
+- 趋势档案（类型月报、每周追踪、全部游戏）
 - 往日之星
 - 文章
-- 游戏档案
-- 团队
 
-Methodology, production system and author links remain in the footer so the first scan keeps attention on published work instead of meta pages.
+Team profiles, methodology, production system and author links remain in the footer so the first scan keeps attention on published work instead of meta pages.
 
 ## Commercial access reservation
 
-The current site does not include login, payment or entitlement checks. It only reserves the content boundary:
+Every article in this static site is readable. Membership and unlock labels are hidden. The following fields reserve a possible future commercial boundary.
 
 - public weekly issues and daily `今日之星` remain free;
 - reviewed cases can declare `access: free | members | paid | embargo`;
@@ -46,9 +47,8 @@ The current site does not include login, payment or entitlement checks. It only 
 
 ## GitHub Pages activation
 
-1. Connect this folder to the public GitHub repository.
-2. Enable Pages with GitHub Actions as the source.
-3. Keep `NUXT_PUBLIC_PREVIEW=true` until the formal launch gate is met.
-4. Update `NUXT_APP_BASE_URL` in `.github/workflows/deploy-pages.yml` if the repository name changes.
+Deployments from `main` set `NUXT_APP_BASE_URL=/` and `NUXT_PUBLIC_PREVIEW=false`. Run `npm run generate` for a local preview. Set `NUXT_PUBLIC_PREVIEW=false` explicitly to verify the production build without deploying it. The script checks new editorial annotations before generation and verifies canonical URLs and indexing directives before creating `robots.txt` and `sitemap.xml`. Redirect-only legacy article URLs are excluded from the sitemap.
+
+When reviewing an editorial check failure, correct the source copy and re-export. Never approve new exceptions by regenerating the baseline. See [the publication boundary](docs/adr/0001-public-indexing.md).
 
 The deploy job only runs after a successful static build, so a failed build does not replace the last valid Pages deployment.
