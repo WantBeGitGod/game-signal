@@ -1,0 +1,559 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-19",
+  "title": "12.19 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 6.6,
+    "fact_summary": "Standard Procedures 今日观测峰值 6,806，较过往最高峰值提升 +32%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-14",
+      "current_release_date": "2026-12-14",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-19 17:50:12",
+      "current_peak": 6806,
+      "previous_peak": 5158,
+      "previous_record_peak": 5158,
+      "growth_rate": 0.3195,
+      "record_growth_rate": 0.3195,
+      "scoring_peak": 6806,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 6.13,
+      "raw_record_growth_score": 11.18,
+      "growth_score_multiplier": 0.0426,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0426,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.48,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 6.6,
+      "event_adjusted_score": 6.6,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 6.6,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 6.6,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 5,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 5,
+      "steam_release_age_days": 5,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-14",
+      "release_event_age_days": 5,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 8,
+      "trend": [
+        {
+          "date": "2026-12-15",
+          "peak": 3207
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 4486
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 4994
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 5158
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 6806
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3585490"
+      }
+    ],
+    "game": {
+      "slug": "standard-procedures",
+      "appid": "3585490",
+      "name": "Standard Procedures",
+      "name_cn": null,
+      "description": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
+      "release_date": "2026-12-14",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "Steam 成就",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Hipton",
+      "publisher": "Hipton",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+      "steam_url": "https://store.steampowered.com/app/3585490",
+      "product_family_identity": "appid:3585490",
+      "product_family_appid": "3585490",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-15",
+          "peak": 3207
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 4486
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 4994
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 5158
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 6806
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Standard Procedures》是一款能跟对面讨价还价的 4 对 4 第一人称射击游戏。警察来救人，绑匪开口要钱。该报多少？先翻翻人质的证件，看看他像不像个有钱人。",
+      "reference_frame": "玩过《How to Fish》，你可能遇过这种事，鱼已经上钩了，光把它搬上船就能让几个人手忙脚乱。这里最不听使唤的是你自己的身体。两只手得分开管，受了伤还可能一瘸一拐，连下楼梯都能摔一跤。",
+      "for_players": "如果你愿意一本正经地扮演绑匪，拿着证件跟警察掰扯半天，谈崩了又能笑着接受自己在楼梯上滚成一团，这局就值了。",
+      "not_for_players": "要是你习惯每局用同一把枪练枪法，最在意探头、瞄准、开火一气呵成，随机装备和左右手分开操作都可能让你着急。",
+      "star_reason": "12 月 19 日，《Standard Procedures》同时在线峰值达到 6,806 人，比此前观测最高值 5,158 人高出约 32%，首次摘星。当天缺少可靠评价，口碑按中性处理。",
+      "core_loop": [
+        "多数模式会随机发装备。开局先看看自己分到了什么，试试左右手各拿一件武器还能不能打准，再跟队友商量谁打头阵。",
+        "在人质模式里，走近了就能跟对手说话。嫌对方开价太高，你可以继续砍价，也可以趁队友就位，直接动手抢人。"
+      ],
+      "content_length": 467
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-19T10:20:27+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 17,
+          "inspected_count": 20,
+          "top_views": 92894,
+          "search_url": "https://www.youtube.com/results?search_query=Standard%20Procedures",
+          "sources": [
+            {
+              "title": "The PERFECT Hostage Negotiation Game Just Released (Standard Procedures)",
+              "url": "https://www.youtube.com/watch?v=OXUY9jZqdZw",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "Crazy battles in Standard Procedures",
+              "url": "https://www.youtube.com/watch?v=KmvvlMKdyus",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "This Game Was NOT Made for 32 Players (Standard Procedures)",
+              "url": "https://www.youtube.com/watch?v=2w2udmOhg44",
+              "published_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 13,
+          "inspected_count": 30,
+          "top_views": 8683,
+          "search_url": "https://search.bilibili.com/all?keyword=Standard%20Procedures",
+          "sources": [
+            {
+              "title": "[ standard procedures ]例行程序 键位新手教程",
+              "url": "https://www.bilibili.com/video/BV1aGmoz7EHj/",
+              "published_on": "2026-12-17"
+            },
+            {
+              "title": "Standard Procedures - OSTs",
+              "url": "https://www.bilibili.com/video/BV1QtUzzTEFv/",
+              "published_on": "2026-12-19"
+            },
+            {
+              "title": "俄式反恐新游《 Standard Procedures 》游戏实况",
+              "url": "https://www.bilibili.com/video/BV1NTUuzgEf3/",
+              "published_on": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 8。",
+    "selection_context": {
+      "model_rank": 8,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 22.08,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "release_event_rise",
+    "label": "发行节点起量",
+    "score": 6.6,
+    "fact_summary": "Standard Procedures 今日观测峰值 6,806，较过往最高峰值提升 +32%，被识别为「发行节点起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-14",
+      "current_release_date": "2026-12-14",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-19 17:50:12",
+      "current_peak": 6806,
+      "previous_peak": 5158,
+      "previous_record_peak": 5158,
+      "growth_rate": 0.3195,
+      "record_growth_rate": 0.3195,
+      "scoring_peak": 6806,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 6.13,
+      "raw_record_growth_score": 11.18,
+      "growth_score_multiplier": 0.0426,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0426,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.48,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 6.6,
+      "event_adjusted_score": 6.6,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.0,
+      "review_adjusted_score": 6.6,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "unknown",
+      "review_observation_date": null,
+      "review_observation_age_days": null,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.0,
+      "base_score": 6.6,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": null,
+      "review_total": 0,
+      "days_seen": 5,
+      "comeback_gap_days": 1,
+      "is_new_release": false,
+      "release_age_days": 5,
+      "steam_release_age_days": 5,
+      "release_age_basis": "actual_open_date",
+      "release_verification_required": true,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "pending",
+      "release_event_date": "2026-12-14",
+      "release_event_age_days": 5,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 0.85,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": null,
+        "verification_threshold": 5000,
+        "verification_status": "pending"
+      },
+      "release_event_date_basis": "actual_open_date",
+      "pre_bonus_model_rank": 8,
+      "trend": [
+        {
+          "date": "2026-12-15",
+          "peak": 3207
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 4486
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 4994
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 5158
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 6806
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/3585490"
+      }
+    ],
+    "game": {
+      "slug": "standard-procedures",
+      "appid": "3585490",
+      "name": "Standard Procedures",
+      "name_cn": null,
+      "description": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
+      "release_date": "2026-12-14",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "Steam 成就",
+        "家庭共享"
+      ],
+      "review_score": null,
+      "review_ratio": null,
+      "review_total": 0,
+      "developer": "Hipton",
+      "publisher": "Hipton",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+      "steam_url": "https://store.steampowered.com/app/3585490",
+      "product_family_identity": "appid:3585490",
+      "product_family_appid": "3585490",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-15",
+          "peak": 3207
+        },
+        {
+          "date": "2026-12-16",
+          "peak": 4486
+        },
+        {
+          "date": "2026-12-17",
+          "peak": 4994
+        },
+        {
+          "date": "2026-12-18",
+          "peak": 5158
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 6806
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Standard Procedures》是一款能跟对面讨价还价的 4 对 4 第一人称射击游戏。警察来救人，绑匪开口要钱。该报多少？先翻翻人质的证件，看看他像不像个有钱人。",
+      "reference_frame": "玩过《How to Fish》，你可能遇过这种事，鱼已经上钩了，光把它搬上船就能让几个人手忙脚乱。这里最不听使唤的是你自己的身体。两只手得分开管，受了伤还可能一瘸一拐，连下楼梯都能摔一跤。",
+      "for_players": "如果你愿意一本正经地扮演绑匪，拿着证件跟警察掰扯半天，谈崩了又能笑着接受自己在楼梯上滚成一团，这局就值了。",
+      "not_for_players": "要是你习惯每局用同一把枪练枪法，最在意探头、瞄准、开火一气呵成，随机装备和左右手分开操作都可能让你着急。",
+      "star_reason": "12 月 19 日，《Standard Procedures》同时在线峰值达到 6,806 人，比此前观测最高值 5,158 人高出约 32%，首次摘星。当天缺少可靠评价，口碑按中性处理。",
+      "core_loop": [
+        "多数模式会随机发装备。开局先看看自己分到了什么，试试左右手各拿一件武器还能不能打准，再跟队友商量谁打头阵。",
+        "在人质模式里，走近了就能跟对手说话。嫌对方开价太高，你可以继续砍价，也可以趁队友就位，直接动手抢人。"
+      ],
+      "content_length": 467
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-19T10:20:27+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 17,
+          "inspected_count": 20,
+          "top_views": 92894,
+          "search_url": "https://www.youtube.com/results?search_query=Standard%20Procedures",
+          "sources": [
+            {
+              "title": "The PERFECT Hostage Negotiation Game Just Released (Standard Procedures)",
+              "url": "https://www.youtube.com/watch?v=OXUY9jZqdZw",
+              "published_on": "2026-12-16"
+            },
+            {
+              "title": "Crazy battles in Standard Procedures",
+              "url": "https://www.youtube.com/watch?v=KmvvlMKdyus",
+              "published_on": "2026-12-18"
+            },
+            {
+              "title": "This Game Was NOT Made for 32 Players (Standard Procedures)",
+              "url": "https://www.youtube.com/watch?v=2w2udmOhg44",
+              "published_on": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 13,
+          "inspected_count": 30,
+          "top_views": 8683,
+          "search_url": "https://search.bilibili.com/all?keyword=Standard%20Procedures",
+          "sources": [
+            {
+              "title": "[ standard procedures ]例行程序 键位新手教程",
+              "url": "https://www.bilibili.com/video/BV1aGmoz7EHj/",
+              "published_on": "2026-12-17"
+            },
+            {
+              "title": "Standard Procedures - OSTs",
+              "url": "https://www.bilibili.com/video/BV1QtUzzTEFv/",
+              "published_on": "2026-12-19"
+            },
+            {
+              "title": "俄式反恐新游《 Standard Procedures 》游戏实况",
+              "url": "https://www.bilibili.com/video/BV1NTUuzgEf3/",
+              "published_on": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 8。",
+    "selection_context": {
+      "model_rank": 8,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 22.08,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
