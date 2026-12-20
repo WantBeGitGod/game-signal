@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T18:22:00",
+  "generated_at": "2026-12-20T20:46:15",
   "games": [
+    {
+      "game": {
+        "slug": "abyssal-lapidary",
+        "appid": "3797790",
+        "name": "Abyssal Lapidary",
+        "name_cn": null,
+        "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
+        "genres": [
+          "独立",
+          "角色扮演",
+          "模拟"
+        ],
+        "developer": "Light Worm",
+        "publisher": "XD",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
+        "product_family_identity": "appid:3797790",
+        "product_family_appid": "3797790",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-20",
+        "2026-12-18"
+      ],
+      "member_appids": [
+        "3797790"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-20"
+    },
     {
       "game": {
         "slug": "standard-procedures",
@@ -32,37 +64,6 @@
       ],
       "article_count": 0,
       "latest_star_date": "2026-12-19"
-    },
-    {
-      "game": {
-        "slug": "abyssal-lapidary",
-        "appid": "3797790",
-        "name": "Abyssal Lapidary",
-        "name_cn": null,
-        "description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
-        "genres": [
-          "独立",
-          "角色扮演",
-          "模拟"
-        ],
-        "developer": "Light Worm",
-        "publisher": "XD",
-        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
-        "product_family_identity": "appid:3797790",
-        "product_family_appid": "3797790",
-        "product_family_role": "full"
-      },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
-      "star_dates": [
-        "2026-12-18"
-      ],
-      "member_appids": [
-        "3797790"
-      ],
-      "article_count": 0,
-      "latest_star_date": "2026-12-18"
     },
     {
       "game": {

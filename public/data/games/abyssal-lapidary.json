@@ -24,9 +24,9 @@
     "Steam 云",
     "家庭共享"
   ],
-  "review_score": null,
-  "review_ratio": null,
-  "review_total": 0,
+  "review_score": "Very Positive",
+  "review_ratio": 87.92207792207792,
+  "review_total": 1540,
   "developer": "Light Worm",
   "publisher": "XD",
   "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
@@ -66,6 +66,14 @@
     {
       "date": "2026-12-18",
       "peak": 6219
+    },
+    {
+      "date": "2026-12-19",
+      "peak": 8184
+    },
+    {
+      "date": "2026-12-20",
+      "peak": 8285
     }
   ]
 }
