@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T20:46:15",
+  "generated_at": "2026-12-21T23:51:34",
   "games": [
+    {
+      "game": {
+        "slug": "standard-procedures",
+        "appid": "3585490",
+        "name": "Standard Procedures",
+        "name_cn": null,
+        "description": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
+        "genres": [
+          "动作",
+          "休闲",
+          "独立"
+        ],
+        "developer": "Hipton",
+        "publisher": "Hipton",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+        "product_family_identity": "appid:3585490",
+        "product_family_appid": "3585490",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-21",
+        "2026-12-19"
+      ],
+      "member_appids": [
+        "3585490"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-21"
+    },
     {
       "game": {
         "slug": "abyssal-lapidary",
@@ -33,37 +65,6 @@
       ],
       "article_count": 0,
       "latest_star_date": "2026-12-20"
-    },
-    {
-      "game": {
-        "slug": "standard-procedures",
-        "appid": "3585490",
-        "name": "Standard Procedures",
-        "name_cn": null,
-        "description": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
-        "genres": [
-          "动作",
-          "休闲",
-          "独立"
-        ],
-        "developer": "Hipton",
-        "publisher": "Hipton",
-        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
-        "product_family_identity": "appid:3585490",
-        "product_family_appid": "3585490",
-        "product_family_role": "full"
-      },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
-      "star_dates": [
-        "2026-12-19"
-      ],
-      "member_appids": [
-        "3585490"
-      ],
-      "article_count": 0,
-      "latest_star_date": "2026-12-19"
     },
     {
       "game": {

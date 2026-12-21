@@ -17,9 +17,9 @@
     "Steam 成就",
     "家庭共享"
   ],
-  "review_score": null,
-  "review_ratio": null,
-  "review_total": 0,
+  "review_score": "Very Positive",
+  "review_ratio": 92.55452494359488,
+  "review_total": 3989,
   "developer": "Hipton",
   "publisher": "Hipton",
   "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
@@ -47,6 +47,14 @@
     {
       "date": "2026-12-19",
       "peak": 6806
+    },
+    {
+      "date": "2026-12-20",
+      "peak": 7501
+    },
+    {
+      "date": "2026-12-21",
+      "peak": 7253
     }
   ]
 }
