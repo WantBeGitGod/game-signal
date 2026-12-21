@@ -93,6 +93,7 @@
         </aside>
       </div>
       <section v-else-if="tab === 'all'">
+        <p class="finder-link"><NuxtLink to="/find">按人数、玩法和上手难度找游戏 ↗</NuxtLink></p>
         <div class="switches catalog">
           <input type="search" :value="query.get('q')" placeholder="游戏、文章或开发团队" aria-label="搜索游戏" @input="query.set({ q: ($event.target as HTMLInputElement).value || undefined, page: undefined })">
           <select aria-label="筛选玩法" :value="query.get('play')" @change="query.set({ play: ($event.target as HTMLSelectElement).value || undefined, page: undefined })">

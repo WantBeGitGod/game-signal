@@ -14,7 +14,7 @@
 
 <script setup lang="ts">
 const sections = [
-  ["/news", "资讯"], ["/timeline", "时间轴"], ["/cases", "趋势档案"],
+  ["/find", "找游戏"], ["/news", "资讯"], ["/timeline", "时间轴"], ["/cases", "趋势档案"],
   ["/issues", "往日之星"], ["/articles", "文章"]
 ] as const
 const route = useRoute()
