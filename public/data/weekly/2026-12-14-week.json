@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0.0",
+  "slug": "2026-12-14-week",
+  "issue_number": 30,
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "title": "这把刀用来回气\n这颗宝石专改招式",
+  "summary": "周五收榜，《流放之路 2》已经连拿四个第一，手里有 24 分。《影之刃零》天天排在它后面，攒了 18 分。还剩两天，差 6 分，怎么追？周六、周日，《影之刃零》把两个第一全拿了，《流放之路 2》两天都没进前五。再翻到在线曲线，最有意思的一笔来了，周末回来的刷宝人还真不少。",
+  "editorial": {
+    "title_lines": [
+      "这把刀用来回气",
+      "这颗宝石专改招式"
+    ],
+    "intro": "周五收榜，《流放之路 2》已经连拿四个第一，手里有 24 分。《影之刃零》天天排在它后面，攒了 18 分。还剩两天，差 6 分，怎么追？周六、周日，《影之刃零》把两个第一全拿了，《流放之路 2》两天都没进前五。再翻到在线曲线，最有意思的一笔来了，周末回来的刷宝人还真不少。",
+    "features": {
+      "4115450": {
+        "heading": "刀都换了，这一招还没完",
+        "paragraphs": [
+          "只剩六十六天可活的剑客，打起架来还得惦记下一口气。玩《影之刃零》，我觉得最值得盯着看的是两把兵器交接的那一下。刚顶住一轮进攻，煞气吃紧，偏偏对面也露了破绽。想追上去打，手里这把刀用得再顺，也有理由把它收起来。换刀能补回煞气。",
+          "这就给挑兵器添了点麻烦。单独试一把刀，出招漂亮，打着趁手，当然喜欢。可把它放在第二把的位置上，还得多问一句，上一把刀把我带到了哪儿？到我最需要换手的时候，这把刀的起手招接不接得上？从强敌手里夺来的兵器，正好拿来试这一段。",
+          "上周问它能不能再守七天前五，这周它还多走了两步。周一、周二排第三，周三起连拿三个第二，周末登顶。周日观测到的同时在线峰值为 52,557，低于周一的 60,719。它能以 28 分翻盘，靠的是连排第三的两天也各挣了 3 分。少了这两天，周末全赢也追不上。"
+        ]
+      },
+      "2694490": {
+        "heading": "给招式装个零件，再去找刚才那只怪",
+        "paragraphs": [
+          "《流放之路 2》里有一件很适合拉着朋友一起干的事。让他看看你一直在用的那招，再把辅助宝石嵌进技能宝石，回去打一遍。武器还在手上，按的还是那个键，招式本身却可以变个样。两个人这下有得聊了，刚才没打过去，到底是伤害差一点，还是这招用起来跟下一招总接不上？",
+          "刷宝最容易讲给别人听的故事，是昨晚掉了件好东西。我更爱听后半截，谁把它装到了哪儿，拆掉了什么，又跑回哪场打输的仗里验货。尤其是刚趁免费上线进来的朋友，能自己动手改成一招，下一回捡到宝石就有了盼头。",
+          "上期担心周末的热闹带不到工作日。周一观测峰值还有 598,458，日榜第二，接下来四天全是第一，峰值却逐日降到周五的 482,668。周六回到 540,774，周日又到 570,562，偏偏两天都没挤进前五。要是光看名次，恐怕会把这一周里最热闹的几个晚上漏掉。"
+        ]
+      }
+    },
+    "notes": {
+      "4150720": "《酒鬼女神的酒诡》这桌酒局又摆满七天。上期问它还能拿几天前二，答案是两天，周一第一、周二第二。周日在线观测峰值从周一的 63,089 降到 37,368，周榜仍只差 1 分就能追平亚军。",
+      "5589670": "Stuck On Me 里，额头上的牌只有自己看不见。它的周榜第四也藏了半数分数，四次入榜只攒下 6 分，周一、周二两次摘星又添了 6 分。全周前五里，只有这桌人摘到了星。",
+      "4348910": "《深空当铺：可能是偷的》要拿来路不明的货物挣房租。留给这家店攒分的时间只有三天，周五第三，周末两次第二，11 分就挤进了周榜，离第四只差 1 分。"
+    },
+    "next_watch": [
+      "《影之刃零》周末拿到的两个第一，到了工作日还能守住几天？",
+      "《流放之路 2》周末在线回升后，周一的观测峰值还能超过 50 万吗？哪天能重返前五？",
+      "《深空当铺：可能是偷的》能把连续两天第二延长到下周吗？"
+    ]
+  },
+  "published_days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "status": "published",
+  "published_at": "2026-12-21 14:09:11",
+  "signals": [
+    {
+      "rank": 1,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 28.0,
+      "selection_reason": "Phantom Blade Zero 在 7 个已保存日榜中进入前五 7 天、前二 5 天，实际摘星 0 次，周复选分 28。",
+      "metrics": {
+        "product_family_identity": "appid:4115450",
+        "actual_star_count": 0,
+        "first_place_days": 2,
+        "second_place_days": 3,
+        "top_two_days": 5,
+        "top_five_days": 7,
+        "average_rank": 2.0,
+        "weekly_score": 28,
+        "trial_only": false,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-14",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 1,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-20"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-14-week/4115450.json",
+      "game": {
+        "slug": "phantom-blade-zero",
+        "appid": "4115450",
+        "name": "Phantom Blade Zero",
+        "description": "由灵游坊自主研发及发行，虚幻5引擎打造的暗黑武侠动作冒险游戏。 你将化身心脏遭受重创的剑客，在仅余六十六天的生命里，逃亡于刀光剑影和腥风血雨之间，并粉碎一桩笼罩在整个武林上方的惊天阴谋。在失序末法的武林中以身证道，以命寻心。",
+        "developer": "S-GAME Studio",
+        "publisher": "S-GAME Publishing",
+        "release_date": "2026-10-28",
+        "review_ratio": 96.16887417218543,
+        "review_total": 271800,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+        "steam_url": "https://store.steampowered.com/app/4115450",
+        "product_family_identity": "appid:4115450",
+        "product_family_appid": "4115450",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 2,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 24.0,
+      "selection_reason": "Path of Exile 2 在 7 个已保存日榜中进入前五 5 天、前二 5 天，实际摘星 0 次，周复选分 24。",
+      "metrics": {
+        "product_family_identity": "appid:2694490",
+        "actual_star_count": 0,
+        "first_place_days": 4,
+        "second_place_days": 1,
+        "top_two_days": 5,
+        "top_five_days": 5,
+        "average_rank": 1.2,
+        "weekly_score": 24,
+        "trial_only": false,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-14",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 1,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-18"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-14-week/2694490.json",
+      "game": {
+        "slug": "path-of-exile-2",
+        "appid": "2694490",
+        "name": "Path of Exile 2",
+        "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+        "developer": "Grinding Gear Games",
+        "publisher": "Grinding Gear Games",
+        "release_date": "2026-12-11",
+        "review_ratio": 74.0,
+        "review_total": 213765,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
+        "steam_url": "https://store.steampowered.com/app/2694490",
+        "product_family_identity": "appid:2694490",
+        "product_family_appid": "2694490",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 3,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 23.0,
+      "selection_reason": "Drunken Goddess Reflux 在 7 个已保存日榜中进入前五 7 天、前二 2 天，实际摘星 0 次，周复选分 23。",
+      "metrics": {
+        "product_family_identity": "appid:4150720",
+        "actual_star_count": 0,
+        "first_place_days": 1,
+        "second_place_days": 1,
+        "top_two_days": 2,
+        "top_five_days": 7,
+        "average_rank": 2.71,
+        "weekly_score": 23,
+        "trial_only": false,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-14",
+            "rank": 1,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 4,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 3,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-20"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-14-week/4150720.json",
+      "game": {
+        "slug": "drunken-goddess-reflux",
+        "appid": "4150720",
+        "name": "Drunken Goddess Reflux",
+        "description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+        "developer": "Alliance Arts, WHO YOU",
+        "publisher": " Alliance Arts",
+        "release_date": "2026-12-08",
+        "review_ratio": 95.60829442258907,
+        "review_total": 54398,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1797536596",
+        "steam_url": "https://store.steampowered.com/app/4150720",
+        "product_family_identity": "appid:4150720",
+        "product_family_appid": "4150720",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 4,
+      "signal_type": "new_release_rise",
+      "label": "新作起量",
+      "score": 12.0,
+      "selection_reason": "Stuck On Me 在 7 个已保存日榜中进入前五 4 天、前二 0 天，实际摘星 2 次，周复选分 12。",
+      "metrics": {
+        "product_family_identity": "appid:5589670",
+        "actual_star_count": 2,
+        "first_place_days": 0,
+        "second_place_days": 0,
+        "top_two_days": 0,
+        "top_five_days": 4,
+        "average_rank": 4.5,
+        "weekly_score": 12,
+        "trial_only": false,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-14",
+            "rank": 4,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 5,
+            "actual_star": true
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 5,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 4,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-20"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-14-week/5589670.json",
+      "game": {
+        "slug": "stuck-on-me",
+        "appid": "5589670",
+        "name": "Stuck On Me",
+        "description": "围坐在桌旁的每个人都能看到贴在你额头上的卡牌，唯独你看不到。用语音大声问出“是或否”的问题，翻倒排除不可能的卡牌，抢先猜出答案。这是一款适合2到8位好友的毛毡玩偶派对游戏，温馨又热闹，自带语音聊天。",
+        "developer": "Flintfeather",
+        "publisher": "Flintfeather",
+        "release_date": "2026-12-10",
+        "review_ratio": 86.71875,
+        "review_total": 128,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797528386",
+        "steam_url": "https://store.steampowered.com/app/5589670",
+        "product_family_identity": "appid:5589670",
+        "product_family_appid": "5589670",
+        "product_family_role": "full"
+      }
+    },
+    {
+      "rank": 5,
+      "signal_type": "release_event_rise",
+      "label": "发行节点起量",
+      "score": 11.0,
+      "selection_reason": "Probably Stolen - Cyberpunk Shopkeeper Sim 在 7 个已保存日榜中进入前五 3 天、前二 2 天，实际摘星 0 次，周复选分 11。",
+      "metrics": {
+        "product_family_identity": "appid:4348910",
+        "actual_star_count": 0,
+        "first_place_days": 0,
+        "second_place_days": 2,
+        "top_two_days": 2,
+        "top_five_days": 3,
+        "average_rank": 2.33,
+        "weekly_score": 11,
+        "trial_only": false,
+        "coverage_days": 7,
+        "coverage_total_days": 7,
+        "daily_ranks": [
+          {
+            "date": "2026-12-18",
+            "rank": 3,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 2,
+            "actual_star": false
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 2,
+            "actual_star": false
+          }
+        ],
+        "triple_star": false,
+        "triple_star_date": null,
+        "last_appearance": "2026-12-20"
+      },
+      "chart_status": "ready",
+      "article_selected": false,
+      "article_slug": null,
+      "chart_path": "/data/charts/2026-12-14-week/4348910.json",
+      "game": {
+        "slug": "probably-stolen-cyberpunk-shopkeeper-sim",
+        "appid": "4348910",
+        "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+        "description": "《深空当铺：可能是偷的》是一款设定在反乌托邦空间站内的赛博朋克店铺经营模拟游戏。制造、交易并走私来路不明的货物，在各方派系势力间周旋；看看为了维持生计，你愿意突破多少底线。在不断上涨的租金将你逼入走投无路的绝境之前，赚取足够的利润来彻底买下这间店铺。",
+        "developer": "Questing Goose Studio",
+        "publisher": "tinyBuild",
+        "release_date": "2026-10-28",
+        "review_ratio": 95.34816693566982,
+        "review_total": 52044,
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/dae2e6887b68066fd6ba46d17ffc77a79844487b/header_alt_assets_3_schinese.jpg?t=1797226482",
+        "steam_url": "https://store.steampowered.com/app/4348910",
+        "product_family_identity": "appid:4348910",
+        "product_family_appid": "4348910",
+        "product_family_role": "full"
+      }
+    }
+  ]
+}
