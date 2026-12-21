@@ -1,7 +1,116 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T10:14:05.163282+00:00",
+  "generated_at": "2026-12-21T13:24:19.881114+00:00",
   "events": [
+    {
+      "id": 277,
+      "title": "《Raft》大型扩展包“The Deep”公布，计划 2027 年初推出",
+      "summary": "Redbeet Interactive 宣布，开放世界海上生存游戏《Raft》将推出大型扩展包“The Deep”，计划于 2027 年初发布，并已公开预告片。扩展包以深海海底为舞台，预告片中可见海底楼群、神秘设施与袭来的生物，官方称将带来不同于本篇海底建筑探索区域的海洋恐怖体验。游戏现有版本支持 PC、PS5 与 Xbox Series X|S。",
+      "topics": [
+        "Raft",
+        "Redbeet Interactive"
+      ],
+      "kind": "dlc",
+      "created_at": "2026-12-21T13:24:07.035959+00:00",
+      "updated_at": "2026-12-21T13:24:07.035959+00:00",
+      "content_updated_at": "2026-12-21T13:24:07.035959+00:00",
+      "reported_at": "2026-12-21T12:34:26+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.4gamer.net/games/639/G063953/20261221055/",
+          "title": "いかだ漂流サバイバルゲーム「Raft」，海底に沈む施設を舞台にした拡張パック“The Deep”を2027年初頭にリリース予定",
+          "published_at": "2026-12-21T12:34:26+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 291,
+          "text": "Redbeet Interactive 宣布，Raft 的大型扩展包“The Deep”将于 2027 年初推出，并公开了预告片。该扩展包以深海海底为舞台，预告片中可见海底楼群、神秘设施和袭来的生物；官方称其带来与本篇现有海底建筑探索区域不同的海洋恐怖体验。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.4gamer.net/games/639/G063953/20261221055/",
+          "action": "create_event",
+          "recorded_at": "2026-12-21T13:24:07.036665+00:00",
+          "source_published_at": "2026-12-21T12:34:26+00:00"
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "title": "《Mass Effect》Hackett 配音者 Lance Henriksen 逝世",
+      "summary": "演员 Lance Henriksen 去世，享年86岁。他在《Mass Effect》三部曲中为 Admiral Steven Hackett 配音，也曾在《Call of Duty: Modern Warfare 2》饰演 Shepherd，并参与《The Quarry》《Detroit: Become Human》等多款游戏，是玩家熟悉的配音与表演者。",
+      "topics": [
+        "Lance Henriksen",
+        "Mass Effect",
+        "Call of Duty: Modern Warfare 2",
+        "The Quarry",
+        "Detroit: Become Human"
+      ],
+      "kind": "people",
+      "created_at": "2026-12-21T13:23:57.262890+00:00",
+      "updated_at": "2026-12-21T13:23:57.262890+00:00",
+      "content_updated_at": "2026-12-21T13:23:57.262890+00:00",
+      "reported_at": "2026-12-21T13:04:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+          "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+          "published_at": "2026-12-21T13:04:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 290,
+          "text": "演员 Lance Henriksen 去世，享年86岁；他曾在《Mass Effect》三部曲为 Admiral Steven Hackett 配音，也在《Call of Duty: Modern Warfare 2》《The Quarry》《Detroit: Become Human》等多款游戏中演出或配音。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+          "action": "create_event",
+          "recorded_at": "2026-12-21T13:23:57.263670+00:00",
+          "source_published_at": "2026-12-21T13:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "title": "《Destiny: Rising》宣布将于 2027 年 2 月 21 日停止运营",
+      "summary": "Bungie 与 NetEase 合作的移动游戏《Destiny: Rising》通过游戏内通知宣布，将于 2027 年 2 月 21 日正式停止运营。报道称，通知发布当天游戏已停止游戏内充值和新用户注册，并据称正从各平台撤下应用，但截至撰稿时仍可在 iOS App Store 和 Google Play 商店看到。该作于 2025 年 8 月推出，是原版射击游戏的前传，角色抽取采用扭蛋机制。",
+      "topics": [
+        "Destiny: Rising",
+        "Bungie",
+        "NetEase"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-21T13:23:53.746677+00:00",
+      "updated_at": "2026-12-21T13:23:53.746677+00:00",
+      "content_updated_at": "2026-12-21T13:23:53.746677+00:00",
+      "reported_at": "2026-12-21T13:05:45+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gamesradar.com/games/destiny/months-after-destiny-2s-final-content-update-destiny-rising-is-shutting-down-and-is-already-impossible-for-new-users-to-play/",
+          "title": "Months after Destiny 2's final content update, Destiny: Rising is shutting down",
+          "published_at": "2026-12-21T13:05:45+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 289,
+          "text": "Bungie 与 NetEase 合作的移动游戏《Destiny: Rising》在游戏内通知中宣布将于 2027 年 2 月 21 日停止运营；报道称游戏当天已停止游戏内充值和新增用户注册，并据称从各平台撤下应用，但截至撰稿时仍可在 iOS App Store 和 Google Play 商店看到。",
+          "evidence_kind": "original_reporting",
+          "source_url": "https://www.gamesradar.com/games/destiny/months-after-destiny-2s-final-content-update-destiny-rising-is-shutting-down-and-is-already-impossible-for-new-users-to-play/",
+          "action": "create_event",
+          "recorded_at": "2026-12-21T13:23:53.747252+00:00",
+          "source_published_at": "2026-12-21T13:05:45+00:00"
+        }
+      ]
+    },
     {
       "id": 272,
       "title": "GTMF 2026 游戏海外合规演讲",
