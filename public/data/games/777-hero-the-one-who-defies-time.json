@@ -1,0 +1,55 @@
+{
+  "slug": "777-hero-the-one-who-defies-time",
+  "appid": "5457010",
+  "name": "777 HERO ~The One Who Defies Time~",
+  "name_cn": null,
+  "description": "发射弹珠，转轮飞转，三个相同数字连成一线的瞬间，时间静止，主角冲向BOSS。只留下帕青哥心跳感的放置像素RPG。不花真钱，没有抽卡。",
+  "release_date": "2026-12-17",
+  "genres": [
+    "休闲",
+    "独立",
+    "角色扮演",
+    "模拟"
+  ],
+  "tags": [
+    "单人",
+    "Steam 成就",
+    "视角舒适度",
+    "自定义音量控制",
+    "无需应对快速反应事件",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": "Very Positive",
+  "review_ratio": 92.54498714652956,
+  "review_total": 389,
+  "developer": "Deadcat123",
+  "publisher": "DOPAMINE GAMES",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/561bb29d8d1b2c1e7c40375499b4a0e30eaf7530/header_schinese.jpg?t=1797498189",
+  "steam_url": "https://store.steampowered.com/app/5457010",
+  "product_family_identity": "appid:5457010",
+  "product_family_appid": "5457010",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-18",
+      "peak": 2107
+    },
+    {
+      "date": "2026-12-19",
+      "peak": 3102
+    },
+    {
+      "date": "2026-12-20",
+      "peak": 4095
+    },
+    {
+      "date": "2026-12-21",
+      "peak": 4257
+    },
+    {
+      "date": "2026-12-22",
+      "peak": 4153
+    }
+  ]
+}
