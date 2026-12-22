@@ -1,0 +1,35 @@
+{
+  "slug": "game-of-thrones-kingsroad",
+  "appid": "4214820",
+  "name": "Game of Thrones Kingsroad",
+  "name_cn": null,
+  "description": "《Game of Thrones: Kingsroad》是基于HBO电视剧创作的动作RPG游戏，以史无前例的规模，惊人的细节，生动展现了维斯特洛的风貌。 在冰冷的阴谋与火热的战争共存的这片土地上，你将不得不在荣誉和生存的危险边缘游走。当塞外的黑暗苏醒，王国礼崩乐坏，你当下的选择将成为维斯特洛新的历史篇章。",
+  "release_date": "2026-05-14",
+  "genres": [
+    "动作",
+    "免费"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "合作",
+    "在线合作",
+    "跨平台多人",
+    "应用内购买",
+    "视角舒适度",
+    "自定义音量控制",
+    "无需应对快速反应事件",
+    "部分支持控制器"
+  ],
+  "review_score": "多半好评",
+  "review_ratio": 76.0,
+  "review_total": 931,
+  "developer": "Netmarble Neo",
+  "publisher": "Netmarble",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4214820/ec0d5c522bc0f9bf8e935127725b1b9c2acf3ca0/header.jpg?t=1778835317",
+  "steam_url": "https://store.steampowered.com/app/4214820",
+  "product_family_identity": "appid:4214820",
+  "product_family_appid": "4214820",
+  "product_family_role": "full",
+  "trend": []
+}

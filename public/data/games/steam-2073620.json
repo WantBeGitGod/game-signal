@@ -1,0 +1,30 @@
+{
+  "slug": "steam-2073620",
+  "appid": "2073620",
+  "name": "Arena Breakout: Infinite",
+  "name_cn": null,
+  "description": "带着自选装备进入封锁区，搜集物资，在交火中决定何时撤离。",
+  "release_date": "2025-09-15",
+  "genres": [
+    "动作"
+  ],
+  "tags": [
+    "多人",
+    "大型多人在线",
+    "玩家对战",
+    "线上玩家对战",
+    "合作",
+    "在线合作"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Morefun Studios",
+  "publisher": "Morefun Studios",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1797596315",
+  "steam_url": "https://store.steampowered.com/app/2073620",
+  "product_family_identity": "appid:2073620",
+  "product_family_appid": "2073620",
+  "product_family_role": "full",
+  "trend": []
+}

@@ -1,3 +1,4 @@
+import { finderDefaults } from "../../utils/finderDefaults"
 import { readFile } from "node:fs/promises"
 import { resolve } from "node:path"
 import type { GameArchiveManifest, PublicGame } from "../../types/public"
@@ -21,16 +22,14 @@ export default defineEventHandler(async () => {
   const items = await Promise.all(entries.map(async ({game, article_slugs}) => {
     const id = String(game.appid)
     const d = await read<PublicGame>("public/data/games/" + game.slug)
-    const solo = d.tags?.includes("单人")
-    const multi = d.tags?.includes("多人")
+    if (String(d.appid) !== id) throw new Error("Archive ID mismatch for " + game.slug)
     const fallback = {
-      name: d.name_cn || d.name, game: [], exp: [], legacy: [], cycles: "", score: "-",
-      rooms: [...(solo ? [[1,1,"","","单人"]] : []), ...(multi ? [[0,0,"","","组局信息待核实"]] : [])],
+      name: d.name_cn || d.name, exp: [], legacy: [], cycles: "", score: "-",
       summary: (d.description || "").slice(0, 75) + ((d.description?.length || 0) > 75 ? "…" : ""),
       why: "暂无上手难度判断。"
     }
     return {
-      ...fallback, ...labels[id], id, slug: game.slug, en: d.name, dev: d.developer || "",
+      ...fallback, ...(labels[id] || finderDefaults({tags:d.tags || [], description:d.description || "", genres:d.genres || []})), id, slug: game.slug, en: d.name, dev: d.developer || "",
       cover: game.cover_image_url || d.cover_image_url || "",
       day: d.release_date || "", ratio: d.review_total ? d.review_ratio ?? null : null,
       total: d.review_total || 0, trial: /\bbeta\b/i.test(d.name),

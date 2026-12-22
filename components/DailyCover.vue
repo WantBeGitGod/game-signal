@@ -1,7 +1,7 @@
 <template>
   <section class="daily-cover" :class="{ 'home-poster': home }">
     <div class="cover-spread">
-      <header class="daily-dateline"><strong><Star :size="18" fill="currentColor" aria-hidden="true" />今日之星</strong><time :datetime="issue.date">{{ issue.date }}</time></header>
+      <header class="daily-dateline"><strong><Star :size="18" fill="currentColor" aria-hidden="true" />今日之星</strong><DiscoveryLine v-if="home" /><time :datetime="issue.date">{{ issue.date }}</time></header>
       <div class="daily-lead">
         <figure v-if="!home || (art && !mainCoverFailed)" class="lead-art">
           <NuxtLink :to="home ? '/issues/' + issue.date : '/games/' + starSignal.game.slug">

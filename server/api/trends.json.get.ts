@@ -45,7 +45,7 @@ export default defineEventHandler(async () => {
     const override = game.appid && editorialLabels[game.appid]
     const shortTitle = titleParts(article_title || "").kicker
     const printedName = shortTitle.includes("：") && !shortTitle.match(/[一-龥]/) ? shortTitle.split("：")[0] : shortTitle
-    const first = [...stars, ...(article_published_at ? [article_published_at.slice(0,10)] : [])].sort()[0] || ""
+    const first = [...stars, ...(entry.finder_since ? [entry.finder_since] : []), ...(article_published_at ? [article_published_at.slice(0,10)] : [])].sort()[0] || ""
     const genres = game.genres.filter(t => !["独立","免费","抢先体验"].includes(t))
     return {
       ids, articleEvidence, slug: game.slug, first, stars, genres, labels: override || labels,

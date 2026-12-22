@@ -1,0 +1,35 @@
+{
+  "slug": "hololive-dreams",
+  "appid": "4282500",
+  "name": "hololive Dreams",
+  "name_cn": null,
+  "description": "【hololive官方】节奏&amp;RPG游戏“hololive dreams (holodori)”登陆Steam平台！ 玩法以节奏游戏为中心，玩家需着手建造主题乐园，还有丰富多彩的迷你游戏等要素！ 总计超过50名hololive成员将在游戏中出场，初始收录乐曲超过150首！ 不论是hololive粉丝还是节奏游戏新手，都可以享受到游戏的乐趣。游玩的方式由你决定！",
+  "release_date": "2026-07-22",
+  "genres": [
+    "动作",
+    "冒险",
+    "角色扮演",
+    "免费"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "玩家对战",
+    "线上玩家对战",
+    "合作",
+    "在线合作",
+    "应用内购买",
+    "家庭共享"
+  ],
+  "review_score": "Mixed",
+  "review_ratio": 64.0,
+  "review_total": 2062,
+  "developer": "QualiArts, Inc.",
+  "publisher": "QualiArts, Inc.",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282500/21d618af6bdb3be75a8b923bf8d38328aaba1820/header.jpg?t=1785119575",
+  "steam_url": "https://store.steampowered.com/app/4282500",
+  "product_family_identity": "appid:4282500",
+  "product_family_appid": "4282500",
+  "product_family_role": "full",
+  "trend": []
+}

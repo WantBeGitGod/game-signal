@@ -4225,6 +4225,1327 @@
       ],
       "article_count": 1,
       "latest_star_date": null
+    },
+    {
+      "game": {
+        "slug": "solarpunk",
+        "appid": "1805110",
+        "name": "Solarpunk",
+        "name_cn": null,
+        "description": "《太阳朋克：浮岛家园 Solarpunk》是一款生存游戏，背景设定在一个科技先进、由漂浮岛屿组成的世界。你可以独自一人或与朋友一起建造建筑、种植食物、制作工具，并驾驶飞船探索遥远的天空之岛。 可以利用太阳能、风能和水利打造能源系统，并进行自动化生产作业，如收集资源和灌溉植物。",
+        "genres": [
+          "冒险",
+          "独立",
+          "模拟"
+        ],
+        "developer": "Cyberwave",
+        "publisher": "rokaplay, Metaroot",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805110/d70ac947ca77bdf9b5a1a3ca2bb03737471c9d1e/header_schinese.jpg?t=1781774673",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "1805110"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "minecraft-dungeons-ii",
+        "appid": "1912410",
+        "name": "Minecraft Dungeons II",
+        "name_cn": null,
+        "description": "新的威胁降临主世界...",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演"
+        ],
+        "developer": "Mojang Studios, Double Eleven",
+        "publisher": "Xbox Game Studios",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/86cbba83c1aaffa0b0efa4197ce29c2264ea9dc2/header.jpg?t=1790998164",
+        "product_family_identity": "appid:1912410",
+        "product_family_appid": "1912410",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "1912410"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "escape-the-backrooms",
+        "appid": "1943950",
+        "name": "Escape the Backrooms",
+        "name_cn": null,
+        "description": "《逃离后室》是一款支持1至4名玩家联机的恐怖探索游戏。穿越30多个诡异的后室关卡，同时躲避各种异怪和其他危险。尝试逃离，但请谨记：生死难料。",
+        "genres": [
+          "动作",
+          "独立"
+        ],
+        "developer": "Fancy Games, Blackbird Interactive",
+        "publisher": "Secret Mode",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f3dac53a5d3e68a4bb67786872b4693260049b26/header.jpg?t=1780394865",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "1943950"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "voidling-bound",
+        "appid": "2004680",
+        "name": "Voidling Bound",
+        "name_cn": null,
+        "description": "在这款第三人称射击+生物收集游戏中，你将潜入沃德灵的思维，亲自上阵对抗神秘的寄生疫病 。孵化、进化并升级你强大的太空生物，在主线任务关卡和深渊竞技场中，战胜不断升级的挑战。",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演"
+        ],
+        "developer": "Hatchery Games",
+        "publisher": "Hatchery Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004680/78f0bcda22c6d49b81831aa41e4831ed52893c19/header_alt_assets_0.jpg?t=1781263470",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2004680"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "steam-2073620",
+        "appid": "2073620",
+        "name": "Arena Breakout: Infinite",
+        "name_cn": null,
+        "description": "带着自选装备进入封锁区，搜集物资，在交火中决定何时撤离。",
+        "genres": [
+          "动作"
+        ],
+        "developer": "Morefun Studios",
+        "publisher": "Morefun Studios",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073620/eccc13f9398a6af599a78ec7a437d6540f43a3c5/header.jpg?t=1797596315",
+        "product_family_identity": "appid:2073620",
+        "product_family_appid": "2073620",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2073620"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "fatekeeper",
+        "appid": "2186990",
+        "name": "Fatekeeper",
+        "name_cn": null,
+        "description": "踏入一个精心打造的世界，这里的残垣断壁低语诉说着昔日的剧变。精通剑术与魔法技艺，利用各种神器和咒语，并通过一系列的抉择，来开创你的道路，在这款第一人称角色扮演游戏中塑造属于你的传奇。",
+        "genres": [
+          "动作",
+          "角色扮演",
+          "抢先体验"
+        ],
+        "developer": "Paraglacial",
+        "publisher": "THQ Nordic",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186990/4a98bac064656da89ddf8dedee1acd39405cac14/header_alt_assets_0.jpg?t=1780424266",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2186990"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "path-of-exile",
+        "appid": "238960",
+        "name": "Path of Exile",
+        "name_cn": null,
+        "description": "用技能宝石、装备和天赋塑造角色，在战斗中收集战利品，逐步调整自己的构筑。",
+        "genres": [
+          "动作",
+          "角色扮演"
+        ],
+        "developer": "Grinding Gear Games",
+        "publisher": "Grinding Gear Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224",
+        "product_family_identity": "appid:238960",
+        "product_family_appid": "238960",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "238960"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "dimraeth",
+        "appid": "2402680",
+        "name": "Dimraeth",
+        "name_cn": null,
+        "description": "一款支持 1–8 人游玩的奇幻像素RPG。 在八大种族与六种职业中塑造你的角色，自由成长并搭配技能。探索古老大陆、精通元素战斗、与伙伴建立羁绊，打造属于你的家园。在 迪姆雷斯的命运之战中，无论独自踏上征程还是与朋友同行，你都能找到属于自己的乐趣。",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演",
+          "抢先体验"
+        ],
+        "developer": "Mudtek",
+        "publisher": "Mudtek",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2402680/8fe3923c10dfda28e5a41c5a501aedc4909966a7/header.jpg?t=1789631916",
+        "product_family_identity": "appid:2402680",
+        "product_family_appid": "2402680",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2402680"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "the-lord-of-the-rings-war-in-the-north-legacy-edition",
+        "appid": "2523770",
+        "name": "The Lord of the Rings: War in the North™ - Legacy Edition",
+        "name_cn": null,
+        "description": "北方阴影再起。踏入一个更加黑暗与残酷的中土大陆吧。战火已蔓延至远离护戒使者旅途的疆域。《指环王™：北境之战™》传世版扩展了托尔金的史诗传说，揭示了阿甘达尔的残酷秘史——这个黑暗努门诺尔人也是索伦的仆从，如今在佛诺斯特的废墟中集结起了一支庞大军队。当佛罗多与山姆怀斯踏上末日山之旅时，新的同盟也必须崛起，保卫北境。这一刻，让我们拔剑并肩作战吧！",
+        "genres": [
+          "动作",
+          "角色扮演"
+        ],
+        "developer": "Aspyr Media",
+        "publisher": "Aspyr Media",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523770/ce49411b23ef7bfe8dd88c1c58f29a4584cf961e/header.jpg?t=1786466870",
+        "product_family_identity": "appid:2523770",
+        "product_family_appid": "2523770",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2523770"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "the-mound-omen-of-cthulhu",
+        "appid": "2569760",
+        "name": "The Mound: Omen of Cthulhu",
+        "name_cn": null,
+        "description": "最多可四人合作，组建探险者小队，踏上寻宝之旅。这片被诅咒的丛林危机四伏，怪物扭曲了现实。保持冷静，在丛林吞噬你之前征服它……",
+        "genres": [
+          "动作",
+          "冒险"
+        ],
+        "developer": "ACE Team",
+        "publisher": "Nacon",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569760/cefd63a1434b8a43790c7ea49a69b400257ef4cd/header_alt_assets_0.jpg?t=1788530496",
+        "product_family_identity": "appid:2569760",
+        "product_family_appid": "2569760",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2569760"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "resonance-a-plague-tale-legacy",
+        "appid": "2713000",
+        "name": "Resonance: A Plague Tale Legacy",
+        "name_cn": null,
+        "description": "本作的原创剧情在时间线上早于获奖作品《瘟疫传说》的故事，你将化身索菲亚，前往米诺陶岛，智取强敌，揭晓古老的秘密，直面凶煞诅咒之源的神话生物。",
+        "genres": [
+          "动作",
+          "冒险"
+        ],
+        "developer": "Asobo Studio",
+        "publisher": "Focus Entertainment",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713000/6dfa1d9ef7205356c608c8ec59122dc6d71716e4/header_schinese.jpg?t=1788365423",
+        "product_family_identity": "appid:2713000",
+        "product_family_appid": "2713000",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2713000"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "goals",
+        "appid": "2753000",
+        "name": "GOALS",
+        "name_cn": null,
+        "description": "GOALS是一款快节奏、反应灵敏的足球游戏，为纯粹技术、真实竞技和全球玩家社区而生。玩法至上，免费畅玩，跨平台联机，每位球员都独一无二。没有借口——只有足球！",
+        "genres": [
+          "动作",
+          "冒险",
+          "休闲",
+          "模拟",
+          "体育",
+          "免费"
+        ],
+        "developer": "GOALS ",
+        "publisher": "GOALS ",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753000/405d7345805bd5bf1bfb6126edb233266fe3db61/header.jpg?t=1780765647",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "2753000"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "no-more-room-in-hell-2",
+        "appid": "292000",
+        "name": "No More Room in Hell 2",
+        "name_cn": null,
+        "description": "《No More Room in Hell 2》是一款惊险刺激的 8 人丧尸射击游戏。 冲破无穷无尽的亡灵尸潮，严防感染，与同伴在炼狱之中艰难求生。",
+        "genres": [
+          "动作",
+          "独立"
+        ],
+        "developer": "Torn Banner Studios",
+        "publisher": "Torn Banner Studios",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/ba33a8aef67d6a1e3b17b0f1689731334c1ec541/header.jpg?t=1789565204",
+        "product_family_identity": "appid:292000",
+        "product_family_appid": "292000",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "292000"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "marathon",
+        "appid": "3065800",
+        "name": "Marathon",
+        "name_cn": null,
+        "description": "《光环》和《命运》创作者推出高风险生存第一人称射击游戏，玩家将探索失落的天仓五IV殖民地并搜寻物资。",
+        "genres": [
+          "动作"
+        ],
+        "developer": "Bungie",
+        "publisher": "Bungie",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/4b7961273ef37ef82119c804ae6087fbbed69dfd/header_schinese.jpg?t=1781731674",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3065800"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "reap-and-rush",
+        "appid": "3116700",
+        "name": "Reap and Rush",
+        "name_cn": null,
+        "description": "《地府有点忙》是一款荒诞又上头的动作肉鸽游戏。你是个小有点道行的幽界鬼差，本该风光无限，谁知冥司生变，为保住饭碗，你只得一头扎进阴曹地府，在群魔围猎中杀出重围。自由搭配技能与命石，化身无情的恶魂收割机；于无尽轮回中抽丝剥茧，可一个更大的惊天阴谋，正悄然浮出水面……",
+        "genres": [
+          "动作",
+          "冒险",
+          "独立",
+          "角色扮演"
+        ],
+        "developer": "Beijing Pacifier Technology",
+        "publisher": "Beijing Pacifier Technology, Mecrew Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116700/22a85920c96757f63944648840cceb8b486a7463/header_schinese.jpg?t=1785124708",
+        "product_family_identity": "appid:3116700",
+        "product_family_appid": "3116700",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3116700"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "far-far-west",
+        "appid": "3124540",
+        "name": "Far Far West",
+        "name_cn": null,
+        "description": "大吼咿哈快上马，西部牛仔英姿飒！《遥遥西土》是一款热闹非凡的4人合作射击游戏，你将踏上西行旅途，一路斩妖杀怪、施法念咒、完成任务、领取赏金。召集队友，完成任务，然后趁你还活着（大多数时候）赶紧拿钱走人。",
+        "genres": [
+          "动作",
+          "冒险",
+          "独立",
+          "抢先体验"
+        ],
+        "developer": "Evil Raptor",
+        "publisher": "Fireshine Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/584d539800958040b08013c125126c1eb2a8c0c7/header_schinese.jpg?t=1787841818",
+        "product_family_identity": "appid:3124540",
+        "product_family_appid": "3124540",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3124540"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "halloween-the-game",
+        "appid": "3219630",
+        "name": "Halloween: The Game",
+        "name_cn": null,
+        "description": "1978 年的万圣节之夜，没人能从迈克尔·迈尔斯的手中逃脱。在 Halloween 中，化身“面具杀手”，或者直面邪恶奋起反抗。",
+        "genres": [
+          "动作"
+        ],
+        "developer": "IllFonic",
+        "publisher": "IllFonic Publishing, Co-Publisher: Gun Interactive",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219630/153ed105c4b409fe689783e4f9b6aad72c152646/header.jpg?t=1789433204",
+        "product_family_identity": "appid:3219630",
+        "product_family_appid": "3219630",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3219630"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "waterpark-simulator",
+        "appid": "3293260",
+        "name": "Waterpark Simulator",
+        "name_cn": null,
+        "description": "建造并经营属于你的水上乐园。设计滑水道，在布偶物理的加持下让游客漫天飞舞，管理员工，并全面自定义你的乐园。进入这款第一人称经营模拟游戏，在一片混乱中打造出五星级帝国吧！",
+        "genres": [
+          "休闲",
+          "独立",
+          "模拟"
+        ],
+        "developer": "CayPlay",
+        "publisher": "CayPlay",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3293260/d777414ab68027db0399200587fd78d409cc9602/header_alt_assets_5.jpg?t=1785859866",
+        "product_family_identity": "appid:3293260",
+        "product_family_appid": "3293260",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3293260"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "steam-3313720",
+        "appid": "3313720",
+        "name": "今古群侠传",
+        "name_cn": null,
+        "description": "玩腻了开局小虾米的江湖世界？ 来试试无敌流武侠爽游！ 纵横江湖，恩怨情仇！ 无需开挂，只求念头通达！ 念头通达！！！！ RPG玩法，回合制战斗，搜集武学当武侠世界的掌门，招募弟子，修炼武功，争霸天下。",
+        "genres": [
+          "独立",
+          "角色扮演"
+        ],
+        "developer": "金十四工作室",
+        "publisher": "噪点游戏 SERICA GAMES",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3313720/07a461558451f3cbbc1e7e7a9c21b7e0186bdb5a/header_schinese.jpg?t=1778812686",
+        "product_family_identity": "appid:3313720",
+        "product_family_appid": "3313720",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3313720"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "crimson-desert-enhanced",
+        "appid": "3321460",
+        "name": "Crimson Desert Enhanced",
+        "name_cn": null,
+        "description": "以帕卫尔大陆为背景展开的开放世界动作冒险游戏——《红色沙漠》。 你将化身灰鬃的克里夫，踏上夺回失去的一切、从迫近的威胁中拯救世界的旅程。 驰骋广袤的野生大陆、深入隐藏的古代遗迹、行走于神秘的阿比斯领域，在战斗、探险与发现中开辟只属于你的道路。",
+        "genres": [
+          "动作",
+          "冒险"
+        ],
+        "developer": "Pearl Abyss",
+        "publisher": "Pearl Abyss",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/72caf7e120e63fcf25b92e3b4b6477b76baffa45/header_schinese.jpg?t=1789020763",
+        "product_family_identity": "appid:3321460",
+        "product_family_appid": "3321460",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3321460"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "soul-s-remnant",
+        "appid": "3451980",
+        "name": "Soul's Remnant",
+        "name_cn": null,
+        "description": "《Soul's Remnant》是一款专注于社交游戏和探索的 2D 平台 MMORPG！定制你的角色，征服这个神秘世界中的地下城和头目。与朋友一起玩耍或结交新朋友 - 夜幕降临时请小心！",
+        "genres": [
+          "冒险",
+          "休闲",
+          "独立",
+          "大型多人在线",
+          "角色扮演",
+          "免费",
+          "抢先体验"
+        ],
+        "developer": "Chaomoon",
+        "publisher": "Chaomoon",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3451980/header.jpg?t=1786618773",
+        "product_family_identity": "appid:3451980",
+        "product_family_appid": "3451980",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3451980"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "sudden-attack-zero-point",
+        "appid": "3576070",
+        "name": "Sudden Attack Zero Point",
+        "name_cn": null,
+        "description": "20年来深受喜爱的《突击风暴》，如今迎将开启一段无尽的旅程。 升级版本保留了经典拆弹模式的快节奏战斗和策略性游戏玩法，同时引入了更精美的画面和全新的游戏系统。现在，赶紧加入这场动作盛宴，探索全新维度的刺激体验吧！",
+        "genres": [
+          "动作",
+          "免费",
+          "抢先体验"
+        ],
+        "developer": "NEXON Games Co., Ltd.",
+        "publisher": "NEXON",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576070/a49df50ab2d45bac938ec8c6f01d9a362da6c034/header.jpg?t=1785384406",
+        "product_family_identity": "appid:3576070",
+        "product_family_appid": "3576070",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3576070"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "warhammer-survivors",
+        "appid": "3669620",
+        "name": "Warhammer Survivors",
+        "name_cn": null,
+        "description": "《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战锤：西格玛时代》宇宙的角色供你选择，尽情消灭那些捍卫死亡与毁灭的敌人吧。",
+        "genres": [
+          "动作",
+          "休闲",
+          "独立",
+          "角色扮演"
+        ],
+        "developer": "Auroch Digital",
+        "publisher": "Auroch Digital",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669620/dc61fccdeec6b05a58fbcdd7b1d0bbbe1f6999ea/header.jpg?t=1794485359",
+        "product_family_identity": "appid:3669620",
+        "product_family_appid": "3669620",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3669620"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "boba-cafe-simulator",
+        "appid": "3683770",
+        "name": "Boba Cafe Simulator",
+        "name_cn": null,
+        "description": "你重生了，重生在创业之初，上一世你因经营不善，最终奶茶店被对手碾碎；这一世，炼乳的甜香在血液里翻滚，你立志只做一件事——让「冰堡甜城」成为行业巅峰！最多8人合作经营奶茶店，亲手制作饮品、设计菜单与定价、摆放设备、装修店铺，应对客流与外卖平台，打造你的奶茶帝国。",
+        "genres": [
+          "休闲",
+          "角色扮演",
+          "模拟"
+        ],
+        "developer": "Caikemi",
+        "publisher": "Caikemi, Erabit",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3683770/30eaf83654acb1188379662c0499c04f5ec15acc/header_schinese.jpg?t=1785312394",
+        "product_family_identity": "appid:3683770",
+        "product_family_appid": "3683770",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3683770"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "funnel-runners",
+        "appid": "3712080",
+        "name": "Funnel Runners",
+        "name_cn": null,
+        "description": "被困在一座注定失败的城市中，您和最多 7 位朋友必须清理零件、修理您的货车，并逃离即将逼近的残酷龙卷风。一款第一人称合作生存游戏，灾难不断升级，环境遭到全面破坏。",
+        "genres": [
+          "动作",
+          "独立",
+          "模拟",
+          "抢先体验"
+        ],
+        "developer": "Supernova Studios LLC",
+        "publisher": "Supernova Studios LLC",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3712080/5e03554f7fd68edf54813a8d5a576a8791672227/header.jpg?t=1784567934",
+        "product_family_identity": "appid:3712080",
+        "product_family_appid": "3712080",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3712080"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "marvel-t-kon-fighting-souls",
+        "appid": "3787240",
+        "name": "MARVEL Tōkon: Fighting Souls",
+        "name_cn": null,
+        "description": "集结传奇漫威角色组建战队，激战终极4v4团队格斗游戏。",
+        "genres": [
+          "动作",
+          "休闲"
+        ],
+        "developer": "ARC SYSTEM WORKS CO., LTD",
+        "publisher": "PlayStation Publishing LLC",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/82b30184ef30af41cf3c6eb93b5b3423f8f1c2c5/header_schinese.jpg?t=1786097849",
+        "product_family_identity": "appid:3787240",
+        "product_family_appid": "3787240",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3787240"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "pathogenic",
+        "appid": "3808690",
+        "name": "Pathogenic",
+        "name_cn": null,
+        "description": "你，就是病原体。在这款细胞肉鸽射击游戏中，化身孤独的寄生者感染人体。收集细胞器，进化自身，在这场与宿主免疫系统的微观军备竞赛中脱颖而出。征服这片瑰丽而精巧、程序生成的微小世界。",
+        "genres": [
+          "动作",
+          "独立",
+          "角色扮演",
+          "模拟"
+        ],
+        "developer": "Aberrant Labs",
+        "publisher": "Slug Disco",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/669768c01c73ab352f1e640de14fccf5171ab379/header_schinese.jpg?t=1788378187",
+        "product_family_identity": "appid:3808690",
+        "product_family_appid": "3808690",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3808690"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "dynasty-warriors-3-complete-edition-remastered",
+        "appid": "3841510",
+        "name": "DYNASTY WARRIORS 3: Complete Edition Remastered",
+        "name_cn": null,
+        "description": "震撼重现，一骑当千的极致体验。《真・三国无双２》与《真・三国无双２ 猛将传》经典重现，重磅回归！更爽快的动作体验，挑战一骑当千的极致境界！",
+        "genres": [
+          "动作",
+          "角色扮演",
+          "策略"
+        ],
+        "developer": "KOEI TECMO GAMES CO., LTD.",
+        "publisher": "KOEI TECMO GAMES CO., LTD.",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3841510/78b59986938202a50113def292c1bff6052c6862/header_schinese.jpg?t=1790817204",
+        "product_family_identity": "appid:3841510",
+        "product_family_appid": "3841510",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3841510"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "burglin-gnomes",
+        "appid": "3844970",
+        "name": "Burglin' Gnomes",
+        "name_cn": null,
+        "description": "这是一款在线合作游戏，你将化身为一只小地精，闯入民宅制造混乱。躲避各种危险，改造偷来的家居物品，通过完成任务满足地精王的要求。制作装备并升级家园——让任务越做越顺手，捣蛋越来越成功。",
+        "genres": [
+          "动作",
+          "冒险"
+        ],
+        "developer": "Fobri",
+        "publisher": "Fobri",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/d44e878d08426747cab87cd465ad1667fba5a6f8/header_schinese.jpg?t=1781100001",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3844970"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "how-many-dudes",
+        "appid": "3934270",
+        "name": "How Many Dudes?",
+        "name_cn": null,
+        "description": "这是一款以“兄弟养成”为主题的肉鸽自走棋游戏。招募一支兄弟大军征战荒谬战场，解开人类史上最古老的谜题：需要多少兄弟才能揍趴大猩猩？打赢一千个熊孩子？干翻像马一样大的鸭子？击败神明？走进你的兄弟营地，寻找答案吧！",
+        "genres": [
+          "休闲",
+          "独立",
+          "策略"
+        ],
+        "developer": "Butterscotch Shenanigans",
+        "publisher": "Butterscotch Shenanigans",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934270/4109803407c1f5e78c3a3d721478a7db0b10422e/header_schinese.jpg?t=1785901232",
+        "product_family_identity": "appid:3934270",
+        "product_family_appid": "3934270",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "3934270"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "angels-online-global",
+        "appid": "4018020",
+        "name": "Angels Online Global",
+        "name_cn": null,
+        "description": "《天使之恋Online 国际版》是一款2D可爱奇幻风格的线上 MMORPG，主打高度自由的养成、多样玩法与跨国共玩体验，让新旧玩家都能轻松投入、长久游玩。可自由选择阵营、搭配技能来培养角色，创造出专属于个人的游戏风格。国际版更提供四倍速练等，加速角色成长，优化背包空间，让收集与探索更无负担。同时支援即时聊天翻译，可与全球玩家一同冒险。游戏装扮可由副本直接掉落，并追加分解、融合系统，将外观转化为实力。",
+        "genres": [
+          "冒险",
+          "大型多人在线",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "USERJOY Technology Co.,Ltd.",
+        "publisher": "USERJOY Technology Co.,Ltd.",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018020/6c712c5ca3f34291e596a2d60f2b3961a168c851/header.jpg?t=1782272656",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4018020"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "nuclear-epoch",
+        "appid": "4049910",
+        "name": "Nuclear Epoch",
+        "name_cn": null,
+        "description": "《核纪元》是一款融合建造与战术射击的开放世界生存游戏。在这个后末世的世界中，玩家可以与好友一起探索广阔的废土，建设属于自己的庇护所基地，收集资源打造独特的武器装备。 游戏的核心玩法围绕高风险高回报的副本挑战展开：组建小队深入随机生成的危险区域，搜集珍稀物资并安全撤离。但要小心——死亡意味着失去所携带的全部装备，每一次探险都是勇气与策略的考验。 游戏最大的特色在于完全自定义的装备系统：所有武器的性能数值都由玩家亲手打造决定，没有固定的装备模板，每把武器都是独一无二的。",
+        "genres": [
+          "冒险",
+          "休闲",
+          "独立"
+        ],
+        "developer": "Cat Play Studio",
+        "publisher": "Cat Play Studio",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4049910/f959f0236c9c4e2af316c9464ac418aea9ed8ff0/header.jpg?t=1782800794",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4049910"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "ragnarok-the-new-world",
+        "appid": "4212480",
+        "name": "Ragnarok: The New World",
+        "name_cn": null,
+        "description": "&lt;Ragnarok: The New World&gt;是一款由Gravity授权的旗舰级大世界冒险游戏。本作在保留经典Q萌画风的基础上，利用次世代引擎重塑了宏大的米德加兹大陆。开服8大职业可选！全新职业「德鲁伊」首发登场！你可以收服MVP作为坐骑，也可以随性摆摊，上百种外观任你DIY。这一次，让我们在新世界重逢最初的感动，开启全新的征程！",
+        "genres": [
+          "动作",
+          "冒险",
+          "大型多人在线",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "Gravity Game Vision Limited",
+        "publisher": "Gravity Game Vision Limited",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212480/95dc4b582f4d09290a50f6ea717136df91247be6/header_schinese.jpg?t=1785128432",
+        "product_family_identity": "appid:4212480",
+        "product_family_appid": "4212480",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4212480"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "game-of-thrones-kingsroad",
+        "appid": "4214820",
+        "name": "Game of Thrones Kingsroad",
+        "name_cn": null,
+        "description": "《Game of Thrones: Kingsroad》是基于HBO电视剧创作的动作RPG游戏，以史无前例的规模，惊人的细节，生动展现了维斯特洛的风貌。 在冰冷的阴谋与火热的战争共存的这片土地上，你将不得不在荣誉和生存的危险边缘游走。当塞外的黑暗苏醒，王国礼崩乐坏，你当下的选择将成为维斯特洛新的历史篇章。",
+        "genres": [
+          "动作",
+          "免费"
+        ],
+        "developer": "Netmarble Neo",
+        "publisher": "Netmarble",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4214820/ec0d5c522bc0f9bf8e935127725b1b9c2acf3ca0/header.jpg?t=1778835317",
+        "product_family_identity": "appid:4214820",
+        "product_family_appid": "4214820",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4214820"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "hololive-dreams",
+        "appid": "4282500",
+        "name": "hololive Dreams",
+        "name_cn": null,
+        "description": "【hololive官方】节奏&amp;RPG游戏“hololive dreams (holodori)”登陆Steam平台！ 玩法以节奏游戏为中心，玩家需着手建造主题乐园，还有丰富多彩的迷你游戏等要素！ 总计超过50名hololive成员将在游戏中出场，初始收录乐曲超过150首！ 不论是hololive粉丝还是节奏游戏新手，都可以享受到游戏的乐趣。游玩的方式由你决定！",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "QualiArts, Inc.",
+        "publisher": "QualiArts, Inc.",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282500/21d618af6bdb3be75a8b923bf8d38328aaba1820/header.jpg?t=1785119575",
+        "product_family_identity": "appid:4282500",
+        "product_family_appid": "4282500",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4282500"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "shao-song-i",
+        "appid": "4292950",
+        "name": "Shao Song I",
+        "name_cn": null,
+        "description": "这是一款沉浸式真人互动历史权谋影视游戏！你将化身赵玖，魂穿南宋最具争议的皇帝赵构，每次抉择都将左右王朝气运、定夺天下兴亡！面对靖康之变后的山河破碎，你能否打破宿命再造山河？真人互动影视游戏《绍宋：还我河山》邀你于乱世绝境之中，一起喊出宋可亡，天下不可亡的怒吼！",
+        "genres": [
+          "角色扮演",
+          "模拟",
+          "策略"
+        ],
+        "developer": "互动之星, 猫眼娱乐",
+        "publisher": "猫眼娱乐, 互动之星",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4292950/dfd52caf6453e43b4d613a662064aca4924a7858/header.jpg?t=1787201131",
+        "product_family_identity": "appid:4292950",
+        "product_family_appid": "4292950",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4292950"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "hearth-and-hamlet",
+        "appid": "4315040",
+        "name": "Hearth and Hamlet",
+        "name_cn": null,
+        "description": "收集资源，轻松规划，自动运转，持续成长，建立属于你的财富之城。从一处篝火营地开始，分配工人，扩大领地，与其他城邦进行贸易，不断解锁新的建筑、技术、政策，甚至神秘魔法，逐渐发展为大陆上最强大的王国。",
+        "genres": [
+          "休闲",
+          "模拟",
+          "策略"
+        ],
+        "developer": "Phorust Studios",
+        "publisher": "Runic Forge, Gamersky Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4315040/569674f749bfd131d9f4daa1dbb97e4a8573d54b/header_schinese.jpg?t=1787170538",
+        "product_family_identity": "appid:4315040",
+        "product_family_appid": "4315040",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4315040"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "shadow-dungeon",
+        "appid": "4423580",
+        "name": "Shadow Dungeon",
+        "name_cn": null,
+        "description": "梦魇般的怪物自黑暗中爬行而出，魔王潜伏于深渊之下。踏入暗影地牢，杀出一条血路，书写属于你的传奇史诗。",
+        "genres": [
+          "动作",
+          "冒险",
+          "角色扮演"
+        ],
+        "developer": "OO Cat",
+        "publisher": "OO Cat",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4423580/c7169de56a893cba3b8dba5674f6c4fe34ca96ab/header.jpg?t=1787744876",
+        "product_family_identity": "appid:4423580",
+        "product_family_appid": "4423580",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4423580"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "grain-rot",
+        "appid": "4450620",
+        "name": "GRAIN ROT",
+        "name_cn": null,
+        "description": "一款设定于焦土废土世界中的恐怖合作撤离建造游戏，在这里，万物皆会燃烧。与你的好友一同深入不断变化的地下遗迹，搬走家具、搜刮战利品，并在被腐化者逼近之前逃出生天。活着返回哨站，重建据点，为下一次出征做好准备。",
+        "genres": [
+          "动作",
+          "独立",
+          "模拟"
+        ],
+        "developer": "Beck & Branch Games",
+        "publisher": "Neem Interactive",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450620/4731734487b93af4b7edaecab28a6ac348ee5f02/header_alt_assets_0.jpg?t=1786114521",
+        "product_family_identity": "appid:4450620",
+        "product_family_appid": "4450620",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4450620"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "godius",
+        "appid": "4559140",
+        "name": "Godius",
+        "name_cn": null,
+        "description": "一款经典的 2D 像素大型多人在线角色扮演游戏，灵感源自在线角色扮演游戏的黄金时代。加入国家战争，探索开放的多人游戏世界，与玩家进行交易，在 PvP 中战斗，并体验自 1999 年以来一直持续的社区驱动的冒险。",
+        "genres": [
+          "动作",
+          "冒险",
+          "独立",
+          "大型多人在线",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "playinworld",
+        "publisher": "playinworld",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559140/d0dc52625c604bf57727545666bd29e766e7a4d9/header.jpg?t=1782989516",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "4559140"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "tom-clancy-s-ghost-recon-wildlands",
+        "appid": "460930",
+        "name": "Tom Clancy's Ghost Recon® Wildlands",
+        "name_cn": null,
+        "description": "在这款战术第三人称射击游戏中，率领你的精英幽灵小队。你将探索广阔的开放世界，渗透并摧毁致命的圣塔布兰卡贩毒集团，拯救玻利维亚及其人民。",
+        "genres": [
+          "动作",
+          "冒险"
+        ],
+        "developer": "Ubisoft Paris, Ubisoft Annecy, Ubisoft Bucharest, Ubisoft Montpellier, Ubisoft Milan, Reflections, Ubisoft Belgrade",
+        "publisher": "Ubisoft",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460930/cc80a9523282bfd2914e7c7493b71351bb7e6404/header_alt_assets_0_schinese.jpg?t=1786116240",
+        "product_family_identity": "appid:460930",
+        "product_family_appid": "460930",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "460930"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "hood-warfare-2",
+        "appid": "5155360",
+        "name": "Hood Warfare 2",
+        "name_cn": null,
+        "description": "Rival gangs fight for control of Chicago. Pick a side, customize your weapons, and fight other players across a variety of action-packed game modes. Spin the block and take over the streets in this chaotic multiplayer FPS.",
+        "genres": [
+          "动作"
+        ],
+        "developer": "Trapstar Games",
+        "publisher": "Trapstar Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5155360/73c77dc5efdbffef90c2d32324d518e68a18fc4b/header.jpg?t=1791686243",
+        "product_family_identity": "appid:5155360",
+        "product_family_appid": "5155360",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "5155360"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "33-immortals",
+        "appid": "958520",
+        "name": "33 Immortals",
+        "name_cn": null,
+        "description": "33不朽灵魂 是一款支持33位玩家一齐上阵的动作Roguelike合作游戏。立即开启冒险，既可单人作战，也可与好友组队。迎战狱魔大军，击败强大头目，在冒险中不断成长强大。使用游戏内表情与其他反抗者协力作战，共同直面神的怒火。",
+        "genres": [
+          "动作",
+          "独立",
+          "大型多人在线"
+        ],
+        "developer": "Thunder Lotus",
+        "publisher": "Thunder Lotus, Kepler Ghost",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/958520/cb394a0b80c864bf75087390090dc212b3cbbc17/header_schinese.jpg?t=1781193618",
+        "product_family_identity": null,
+        "product_family_appid": null,
+        "product_family_role": null
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "958520"
+      ],
+      "finder_since": "2026-12-22"
+    },
+    {
+      "game": {
+        "slug": "space-haven",
+        "appid": "979110",
+        "name": "Space Haven",
+        "name_cn": null,
+        "description": "率领一群身份复杂的下层社会平民，乘坐飞船踏上太空之旅，寻找新的家园。在这款太空船殖民地模拟经营类游戏中，你可以一砖一瓦地建造太空船，创造最佳的气体条件，管理船员的各种需求和情绪，并尽情探索广袤的宇宙。",
+        "genres": [
+          "独立",
+          "角色扮演",
+          "模拟",
+          "策略"
+        ],
+        "developer": "Bugbyte Ltd.",
+        "publisher": "Bugbyte Ltd.",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/73529f7afc14ec281cad99fe0284cbed06c552f0/header.jpg?t=1779957549",
+        "product_family_identity": "appid:979110",
+        "product_family_appid": "979110",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "article_count": 0,
+      "star_dates": [],
+      "latest_star_date": null,
+      "member_appids": [
+        "979110"
+      ],
+      "finder_since": "2026-12-22"
     }
   ]
 }

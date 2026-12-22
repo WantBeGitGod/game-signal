@@ -121,7 +121,7 @@ function matches(x,st){
   const query=norm(st.q),key=alias.get(query)
   const byMode=Object.hasOwn(multiQueries,query)
   if((st.mode||st.size||st.link||st.exp.length||expKeys.includes(key)||byMode)&&!x.rooms.some(m=>supports(m,st,x)))return false
-  const g=st.core?x.game.slice(0,1):x.game
+  const g=st.core?(x.noPrimary?[]:x.game.slice(0,1)):x.game
   const has=k=>{
     const selected=st[menuByParent[k]]
     return g.includes(k)&&(!selected||x.game.includes(selected))

@@ -1,0 +1,37 @@
+{
+  "slug": "ragnarok-the-new-world",
+  "appid": "4212480",
+  "name": "Ragnarok: The New World",
+  "name_cn": null,
+  "description": "&lt;Ragnarok: The New World&gt;是一款由Gravity授权的旗舰级大世界冒险游戏。本作在保留经典Q萌画风的基础上，利用次世代引擎重塑了宏大的米德加兹大陆。开服8大职业可选！全新职业「德鲁伊」首发登场！你可以收服MVP作为坐骑，也可以随性摆摊，上百种外观任你DIY。这一次，让我们在新世界重逢最初的感动，开启全新的征程！",
+  "release_date": "2026-07-26",
+  "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "免费"
+  ],
+  "tags": [
+    "多人",
+    "大型多人在线",
+    "跨平台多人",
+    "应用内购买",
+    "视角舒适度",
+    "可以仅用键盘",
+    "可以仅用鼠标",
+    "随时保存",
+    "家庭共享"
+  ],
+  "review_score": "Mostly Negative",
+  "review_ratio": 28.0,
+  "review_total": 486,
+  "developer": "Gravity Game Vision Limited",
+  "publisher": "Gravity Game Vision Limited",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4212480/95dc4b582f4d09290a50f6ea717136df91247be6/header_schinese.jpg?t=1785128432",
+  "steam_url": "https://store.steampowered.com/app/4212480",
+  "product_family_identity": "appid:4212480",
+  "product_family_appid": "4212480",
+  "product_family_role": "full",
+  "trend": []
+}

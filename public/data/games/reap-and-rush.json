@@ -1,0 +1,37 @@
+{
+  "slug": "reap-and-rush",
+  "appid": "3116700",
+  "name": "Reap and Rush",
+  "name_cn": null,
+  "description": "《地府有点忙》是一款荒诞又上头的动作肉鸽游戏。你是个小有点道行的幽界鬼差，本该风光无限，谁知冥司生变，为保住饭碗，你只得一头扎进阴曹地府，在群魔围猎中杀出重围。自由搭配技能与命石，化身无情的恶魂收割机；于无尽轮回中抽丝剥茧，可一个更大的惊天阴谋，正悄然浮出水面……",
+  "release_date": "2026-07-21",
+  "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+  ],
+  "tags": [
+    "单人",
+    "Steam 成就",
+    "完全支持控制器",
+    "自定义音量控制",
+    "可调整难度",
+    "无需应对快速反应事件",
+    "立体声",
+    "Steam 云",
+    "统计数据",
+    "家庭共享"
+  ],
+  "review_score": "Very Positive",
+  "review_ratio": 83.0,
+  "review_total": 432,
+  "developer": "Beijing Pacifier Technology",
+  "publisher": "Beijing Pacifier Technology, Mecrew Games",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3116700/22a85920c96757f63944648840cceb8b486a7463/header_schinese.jpg?t=1785124708",
+  "steam_url": "https://store.steampowered.com/app/3116700",
+  "product_family_identity": "appid:3116700",
+  "product_family_appid": "3116700",
+  "product_family_role": "full",
+  "trend": []
+}

@@ -254,6 +254,7 @@ export type WeeklyManifest = {
 }
 
 export type GameArchiveEntry = {
+  finder_since?: string
   game: Pick<PublicGame, "slug" | "appid" | "name" | "name_cn" | "description" | "genres" | "developer" | "publisher" | "cover_image_url" | "product_family_identity" | "product_family_appid" | "product_family_role">
   article_slugs: string[]
   article_title?: string | null

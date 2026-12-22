@@ -1,0 +1,32 @@
+{
+  "slug": "tom-clancy-s-ghost-recon-wildlands",
+  "appid": "460930",
+  "name": "Tom Clancy's Ghost Recon® Wildlands",
+  "name_cn": null,
+  "description": "在这款战术第三人称射击游戏中，率领你的精英幽灵小队。你将探索广阔的开放世界，渗透并摧毁致命的圣塔布兰卡贩毒集团，拯救玻利维亚及其人民。",
+  "release_date": "2017-03-06",
+  "genres": [
+    "动作",
+    "冒险"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "合作",
+    "Steam 成就",
+    "Steam 集换式卡牌",
+    "应用内购买",
+    "部分支持控制器"
+  ],
+  "review_score": "Mostly Positive",
+  "review_ratio": 79.0,
+  "review_total": 109573,
+  "developer": "Ubisoft Paris, Ubisoft Annecy, Ubisoft Bucharest, Ubisoft Montpellier, Ubisoft Milan, Reflections, Ubisoft Belgrade",
+  "publisher": "Ubisoft",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460930/cc80a9523282bfd2914e7c7493b71351bb7e6404/header_alt_assets_0_schinese.jpg?t=1786116240",
+  "steam_url": "https://store.steampowered.com/app/460930",
+  "product_family_identity": "appid:460930",
+  "product_family_appid": "460930",
+  "product_family_role": "full",
+  "trend": []
+}

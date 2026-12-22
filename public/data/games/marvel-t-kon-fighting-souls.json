@@ -1,0 +1,41 @@
+{
+  "slug": "marvel-t-kon-fighting-souls",
+  "appid": "3787240",
+  "name": "MARVEL Tōkon: Fighting Souls",
+  "name_cn": null,
+  "description": "集结传奇漫威角色组建战队，激战终极4v4团队格斗游戏。",
+  "release_date": "2026-08-06",
+  "genres": [
+    "动作",
+    "休闲"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "玩家对战",
+    "线上玩家对战",
+    "同屏/分屏玩家对战",
+    "同屏/分屏",
+    "跨平台多人",
+    "Steam 成就",
+    "DUALSHOCK 控制器支持",
+    "DUALSHOCK 控制器支持",
+    "DualSense 控制器支持",
+    "DualSense 控制器支持",
+    "部分支持控制器",
+    "Steam 云",
+    "统计数据",
+    "家庭共享"
+  ],
+  "review_score": "Mixed",
+  "review_ratio": 49.0,
+  "review_total": 5115,
+  "developer": "ARC SYSTEM WORKS CO., LTD",
+  "publisher": "PlayStation Publishing LLC",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/82b30184ef30af41cf3c6eb93b5b3423f8f1c2c5/header_schinese.jpg?t=1786097849",
+  "steam_url": "https://store.steampowered.com/app/3787240",
+  "product_family_identity": "appid:3787240",
+  "product_family_appid": "3787240",
+  "product_family_role": "full",
+  "trend": []
+}

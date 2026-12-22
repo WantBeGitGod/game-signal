@@ -1,0 +1,32 @@
+{
+  "slug": "path-of-exile",
+  "appid": "238960",
+  "name": "Path of Exile",
+  "name_cn": null,
+  "description": "用技能宝石、装备和天赋塑造角色，在战斗中收集战利品，逐步调整自己的构筑。",
+  "release_date": "2013-10-23",
+  "genres": [
+    "动作",
+    "角色扮演"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "大型多人在线",
+    "玩家对战",
+    "线上玩家对战",
+    "合作",
+    "在线合作"
+  ],
+  "review_score": null,
+  "review_ratio": null,
+  "review_total": 0,
+  "developer": "Grinding Gear Games",
+  "publisher": "Grinding Gear Games",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224",
+  "steam_url": "https://store.steampowered.com/app/238960",
+  "product_family_identity": "appid:238960",
+  "product_family_appid": "238960",
+  "product_family_role": "full",
+  "trend": []
+}

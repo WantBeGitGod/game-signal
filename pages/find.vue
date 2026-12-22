@@ -157,7 +157,10 @@ onBeforeUnmount(()=>{
 <template>
   <div class="finder wrap">
     <section class="title">
-      <div class="wordmark"><h1>找游戏</h1><span>GAME FINDER</span></div>
+      <div class="finder-heading">
+        <div class="wordmark"><h1>找游戏</h1><span>GAME FINDER</span></div>
+        <DiscoveryLine />
+      </div>
       <div class="actions">
         <label class="search"><Search/><input ref="search" type="search" placeholder="搜索游戏、团队或标签" aria-label="搜索游戏、团队或标签" :value="state.q" maxlength="100" @input="change('q',$event.target.value)"><kbd>/</kbd></label>
         <button class="outline" @click="open('saved')"><Bookmark/>我的收藏 {{ memory.stars.length+memory.saved.length||'' }}</button>
@@ -257,6 +260,7 @@ onBeforeUnmount(()=>{
             <button v-for="t in finder.tagset(game,state,true)" :key="t.key" class="tag" :title="t.title" @click="tag(t.key)">{{ t.label }}</button>
           </div>
           <p class="intro">{{ game.summary }}</p>
+          <small v-if="game.provisional">按商店资料初步归类，推荐体验待复核。</small>
           <div class="facts">
             <div>Steam 好评率<strong>{{ percent(game.ratio) }}</strong><small>{{ game.total?fmt(game.total)+' 条评价':'暂无记录' }}</small></div>
             <div>档案观测峰值<strong>{{ fmt(game.peak?.peak) }}</strong><small>{{ game.peak?.date }}</small></div>

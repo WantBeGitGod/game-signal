@@ -19,7 +19,7 @@
           <div><dt>开发团队</dt><dd>{{ game.developer || "待核验" }}</dd></div>
           <div><dt>发行团队</dt><dd>{{ game.publisher || "待核验" }}</dd></div>
           <div><dt>发行日期</dt><dd>{{ game.release_date || "待核验" }}</dd></div>
-          <div><dt>玩家评价</dt><dd>{{ game.review_ratio != null && game.review_total != null ? `${game.review_ratio}% · ${game.review_total.toLocaleString()} 条` : "待核验" }}</dd></div>
+          <div><dt>玩家评价</dt><dd>{{ game.review_ratio != null && game.review_total ? `${Number(game.review_ratio.toFixed(1))}% · ${game.review_total.toLocaleString()} 条` : "待核验" }}</dd></div>
         </dl>
         <div class="game-profile-actions">
         <NuxtLink v-for="team in teams" :key="team._path" :to="team._path" class="text-link">{{ team.title }} 团队档案 ↗</NuxtLink>
@@ -34,7 +34,7 @@
         </div>
       </div>
     </header>
-    <section class="trend-panel">
+    <section v-if="game.trend?.length" class="trend-panel">
       <div>
         <h2>在线人数记录</h2>
         <p>仅显示今日之星或周刊采用的观测数据。</p>

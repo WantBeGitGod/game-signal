@@ -1,0 +1,39 @@
+{
+  "slug": "boba-cafe-simulator",
+  "appid": "3683770",
+  "name": "Boba Cafe Simulator",
+  "name_cn": null,
+  "description": "你重生了，重生在创业之初，上一世你因经营不善，最终奶茶店被对手碾碎；这一世，炼乳的甜香在血液里翻滚，你立志只做一件事——让「冰堡甜城」成为行业巅峰！最多8人合作经营奶茶店，亲手制作饮品、设计菜单与定价、摆放设备、装修店铺，应对客流与外卖平台，打造你的奶茶帝国。",
+  "release_date": "2026-07-24",
+  "genres": [
+    "休闲",
+    "角色扮演",
+    "模拟"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "合作",
+    "在线合作",
+    "Steam 成就",
+    "视角舒适度",
+    "自定义音量控制",
+    "无需应对快速反应事件",
+    "随时保存",
+    "立体声",
+    "部分支持控制器",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": "Very Positive",
+  "review_ratio": 95.0,
+  "review_total": 1059,
+  "developer": "Caikemi",
+  "publisher": "Caikemi, Erabit",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3683770/30eaf83654acb1188379662c0499c04f5ec15acc/header_schinese.jpg?t=1785312394",
+  "steam_url": "https://store.steampowered.com/app/3683770",
+  "product_family_identity": "appid:3683770",
+  "product_family_appid": "3683770",
+  "product_family_role": "full",
+  "trend": []
+}

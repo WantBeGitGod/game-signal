@@ -70,3 +70,25 @@ test("difficulty, casual play and competitive modes are independent", () => {
     assert.ok(!ids("exp=sv").includes(id))
   }
 })
+
+import { finderDefaults } from "../utils/finderDefaults.ts"
+
+test("store-only arrivals infer explicit features and leave unconfirmed judgements open", () => {
+  const auto = finderDefaults({tags:["单人","在线合作"], description:"经营模拟游戏，生产自动化。"})
+  assert.deepEqual(auto.game, ["simulation","sim"])
+  assert.equal(auto.rooms[1][2], "c")
+  assert.equal(auto.rooms[1][1], 0)
+  assert.equal(auto.rooms[1][3], "n")
+  assert.equal(auto.service, null)
+  assert.equal(auto.horror, null)
+  assert.equal(auto.pick, undefined)
+  assert.equal(auto.score, undefined)
+  assert.deepEqual(finderDefaults({description:"与好友开黑"}).game, [])
+})
+
+test("older rediscoveries stay searchable and secondary genres do not imply the main activity", () => {
+  assert.ok(ids("q=流放之路").includes("238960"))
+  assert.ok(ids("q=节奏游戏").includes("4282500"))
+  assert.ok(ids("game=mini").includes("4282500"))
+  assert.ok(!ids("game=rpg&core=1").includes("4282500"))
+})

@@ -146,3 +146,5 @@ footer{padding-bottom:82px}#toast{bottom:76px}
 .extra{padding-inline:2px}
 [data-row=exp] .chips{grid-template-columns:auto 1fr 1fr}
 }
+.finder-heading .discovery-line{margin-top:6px;color:var(--soft)}
+@media(max-width:730px){.finder-heading .discovery-line{font-size:12px;letter-spacing:0}}
