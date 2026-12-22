@@ -24,6 +24,7 @@ const urls = []
 for (const relative of readdirSync(root, { recursive: true })) {
   const file = relative.split(sep).join("/")
   if (!/(^|\/)index\.html$/.test(file) || file.startsWith("cases/") && file !== "cases/index.html") continue
+  if (file === "timeline/index.html") continue // Static redirect, excluded from the sitemap.
   const path = "/" + file.slice(0, -"index.html".length)
   const html = read(file)
   checkPage(parse(html), file)

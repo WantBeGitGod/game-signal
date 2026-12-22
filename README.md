@@ -24,7 +24,6 @@ The logo returns to the homepage with the complete two-minute game fit. Header n
 
 - 找游戏（按最佳人数、玩法、多人体验及口碑筛选）
 - 资讯
-- 时间轴
 - 趋势档案（类型月报、每周追踪、全部游戏）
 - 往日之星
 - 文章

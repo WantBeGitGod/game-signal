@@ -25,6 +25,17 @@ test('release dates stay out of news and homepage even when featured; substantiv
   assert.deepEqual(homeRecent(items).map(e => e.id), [3, 2])
   assert.equal(items.length, 3)
 })
+test('material release news is ordinary news and old date evidence stays out of history', () => {
+  const items = [
+    event(1, '2030-01-03T00:00:00Z', { kind: 'release_impact', prominence: 'featured', recommendation: '延期' }),
+    event(2, '2029-01-03T00:00:00Z', { kind: 'release_schedule' }),
+    event(3, '2029-01-03T00:00:00Z', { kind: 'release_impact' })
+  ]
+  assert.deepEqual(selectRecent(items, { category: 'updates' }), [items[0]])
+  assert.deepEqual(homeRecent(items), [items[0]])
+  assert.deepEqual(selectRecent(items, { view: 'history' }), [items[2]])
+  assert.deepEqual(selectRecent(items, { view: 'featured' }), [])
+})
 test('homepage prioritizes actual featured events and excludes archive without inventing picks', () => {
   const items = [event(1, '2030-01-03T00:00:00Z'), event(2, '2030-01-01T00:00:00Z', { prominence: 'featured', recommendation: 'New gameplay' }), event(3, '2030-01-04T00:00:00Z', { prominence: 'archive' })]
   assert.deepEqual(homeRecent(items).map(e => e.id), [2, 1])

@@ -9,13 +9,4 @@ export interface NewsEvent {
   reported_at?: string | null; content_updated_at?: string; prominence?: 'featured' | 'normal' | 'archive'; recommendation?: string
   corrections?: { text: string; recorded_at: string }[]
 }
-export interface TimelineNode {
-  id: number; event_id: number; game_name: string; label: string; kind: string
-  date_value: string; date_precision: string; platform: string; region: string | null
-  source_url: string; updated_at: string
-}
-export interface WatchedGame {
-  name: string; aliases: string[]; developers: string[]; publishers: string[]
-  selection_reason: string; official_url: string | null
-}
-export interface NewsFeed { schema_version: string; generated_at: string; events: NewsEvent[]; timeline: TimelineNode[]; watched_games?: WatchedGame[] }
+export interface NewsFeed { schema_version: string; generated_at: string; events: NewsEvent[] }

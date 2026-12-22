@@ -70,7 +70,6 @@ export default defineNuxtConfig({
         "/api/finder.json",
         "/find",
         "/news",
-        "/timeline",
         "/weekly",
         "/issues",
         "/articles",

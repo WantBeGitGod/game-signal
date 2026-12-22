@@ -1,11 +1,11 @@
 import type { NewsEvent } from '../types/news'
 
 export const newsKinds: Record<string, string> = {
-  announcement: '新作与宣发', release_schedule: '发售安排', dlc: '扩展内容',
+  announcement: '新作与宣发', release_schedule: '发售安排', release_impact: '发售动态', dlc: '扩展内容',
   major_update: '体验与更新', business: '厂商与行业', development: '游戏体验技术', review: '口碑与评测', industry_event: '展会与发布会'
 }
 export const newsCategories = [
-  { value: 'updates', label: '新作与更新', kinds: ['announcement', 'dlc', 'major_update'] },
+  { value: 'updates', label: '新作与更新', kinds: ['announcement', 'release_impact', 'dlc', 'major_update'] },
   { value: 'experience', label: '口碑与体验', kinds: ['review', 'development'] },
   { value: 'industry', label: '厂商与行业', kinds: ['business'] },
   { value: 'events', label: '展会与发布会', kinds: ['industry_event'] }
@@ -21,7 +21,7 @@ export function newsTime(event: NewsEvent) {
   return [initial[0] || '', ...updates].sort().at(-1) || ''
 }
 export function isFeatured(event: NewsEvent) {
-  return event.prominence === 'featured' && Boolean(event.recommendation?.trim())
+  return event.kind !== 'release_impact' && event.prominence === 'featured' && Boolean(event.recommendation?.trim())
 }
 export function newsDay(value: string) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(value))
@@ -41,7 +41,7 @@ export function selectNews(events: NewsEvent[], filters: { view?: string; search
   const clock = filters.now ?? Date.now()
   const category = newsCategories.find(c => c.value === filters.category)
   return events.filter(e => {
-    // Date evidence remains available to the timeline and its source detail pages.
+    // Legacy date-only reports retain their direct links without entering the feed.
     if (e.prominence === 'archive' || e.kind === 'release_schedule') return false
     const stamp = Date.parse(newsTime(e))
     if (!Number.isFinite(stamp) || stamp > clock) return false
