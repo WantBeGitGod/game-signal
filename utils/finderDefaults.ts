@@ -1,5 +1,6 @@
 // Only infer searchable facts from explicit store terminology. Editorial labels win.
 const patterns: [RegExp,string[]][] = [
+  [/(?<!配)音游|音乐游戏|(?<![快慢高低中变])节奏游戏|\brhythm[ -]games?\b/i, ["rhythm"]],
   [/派对游戏|party game/i, ["party"]],
   [/生存建造|生存建造沙盒|survival craft/i, ["wild"]],
   [/模拟经营|经营模拟|management sim/i, ["simulation", "sim"]],

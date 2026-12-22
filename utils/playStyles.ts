@@ -40,7 +40,9 @@ export function classify(position: string, loop: string[], description = "") {
 }
 
 // Deliberate corrections are keyed by the canonical AppID. [] suppresses an incorrect match.
-export const editorialLabels: Record<string, string[]> = {}
+export const editorialLabels: Record<string, string[]> = {
+  "4282500": ["音游"]
+}
 
 // A published passage may supply a missing mechanism. Require corroboration of the
 // existing premise, never infer a genre from a named comparison in the article.

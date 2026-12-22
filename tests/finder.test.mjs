@@ -88,7 +88,13 @@ test("store-only arrivals infer explicit features and leave unconfirmed judgemen
 
 test("older rediscoveries stay searchable and secondary genres do not imply the main activity", () => {
   assert.ok(ids("q=流放之路").includes("238960"))
-  assert.ok(ids("q=节奏游戏").includes("4282500"))
+  assert.ok(ids("game=rhythm&core=1").includes("4282500"))
+  for (const term of ["音游","节奏游戏","音乐游戏","Rhythm Game"]) {
+    assert.deepEqual(ids("q="+encodeURIComponent(term)), ids("game=rhythm"))
+    assert.ok(finderDefaults({description:term}).game.includes("rhythm"))
+  }
+  assert.deepEqual(finderDefaults({description:"快节奏游戏，可自选背景音乐。"}).game, [])
+  assert.ok(ids("game=rpg").includes("4282500"))
   assert.ok(ids("game=mini").includes("4282500"))
   assert.ok(!ids("game=rpg&core=1").includes("4282500"))
 })
