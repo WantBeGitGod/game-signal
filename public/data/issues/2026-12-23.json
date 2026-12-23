@@ -1,0 +1,557 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-23",
+  "title": "12.23 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "new_release_rise",
+    "label": "新作起量",
+    "score": 4.36,
+    "fact_summary": "777 HERO ~The One Who Defies Time~ 今日观测峰值 4,360，较过往最高峰值提升 +2%，被识别为「新作起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-12",
+      "current_release_date": "2026-12-17",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-23 17:50:27",
+      "current_peak": 4360,
+      "previous_peak": 4257,
+      "previous_record_peak": 4257,
+      "growth_rate": 0.0242,
+      "record_growth_rate": 0.0242,
+      "scoring_peak": 4360,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 3.92,
+      "raw_record_growth_score": 0.85,
+      "growth_score_multiplier": 0.029,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.029,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.02,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 3.95,
+      "event_adjusted_score": 3.95,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.3,
+      "review_adjusted_score": 5.13,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "very_positive",
+      "review_observation_date": "2026-12-23",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.105,
+      "base_score": 4.36,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 92.1760391198044,
+      "review_total": 409,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": true,
+      "release_age_days": 41,
+      "steam_release_age_days": 6,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 342,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-11-12",
+      "release_event_age_days": 41,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 342,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 10,
+      "trend": [
+        {
+          "date": "2026-12-18",
+          "peak": 2107
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 3102
+        },
+        {
+          "date": "2026-12-20",
+          "peak": 4095
+        },
+        {
+          "date": "2026-12-21",
+          "peak": 4257
+        },
+        {
+          "date": "2026-12-22",
+          "peak": 4153
+        },
+        {
+          "date": "2026-12-23",
+          "peak": 4360
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5457010"
+      }
+    ],
+    "game": {
+      "slug": "777-hero-the-one-who-defies-time",
+      "appid": "5457010",
+      "name": "777 HERO ~The One Who Defies Time~",
+      "name_cn": null,
+      "description": "发射弹珠，转轮飞转，三个相同数字连成一线的瞬间，时间静止，主角冲向BOSS。只留下帕青哥心跳感的放置像素RPG。不花真钱，没有抽卡。",
+      "release_date": "2026-12-17",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "视角舒适度",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": "Very Positive",
+      "review_ratio": 92.1760391198044,
+      "review_total": 409,
+      "developer": "Deadcat123",
+      "publisher": "DOPAMINE GAMES",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/561bb29d8d1b2c1e7c40375499b4a0e30eaf7530/header_schinese.jpg?t=1798016835",
+      "steam_url": "https://store.steampowered.com/app/5457010",
+      "product_family_identity": "appid:5457010",
+      "product_family_appid": "5457010",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-18",
+          "peak": 2107
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 3102
+        },
+        {
+          "date": "2026-12-20",
+          "peak": 4095
+        },
+        {
+          "date": "2026-12-21",
+          "peak": 4257
+        },
+        {
+          "date": "2026-12-22",
+          "peak": 4153
+        },
+        {
+          "date": "2026-12-23",
+          "peak": 4360
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《777勇者 ～逆时之人～》是款能挂在桌面角落的像素 RPG。勇者拔剑打头目，你负责在弹珠机中大奖后，朝右边补打一发。",
+      "reference_frame": "玩《挂币英雄》，隔一会儿切回来，就能把攒下来的同类物品拿去合成。《777勇者》也能放着自己打，可你听见提示音切回来，正好赶上最想亲眼看的那几秒。",
+      "for_players": "要是你开宝箱就爱看最后一刻翻盘，这里连箱子都得踢三脚。头两脚没动静，第三脚还有机会变色。",
+      "not_for_players": "如果你指望练准落点就能稳定中奖，恐怕会失望。每次抽选互相独立，连着落空也攒不出一次必中。",
+      "star_reason": "12 月 23 日同时在线峰值达到 4,360 人，比昨天多了 207 人，刷新此前纪录。当天记录的 409 条评价里约 92% 是好评，游戏连续第二天摘星。",
+      "core_loop": [
+        "开着自动发射，留意转轮旁边闪光的颜色。从绿到紫再到红，你大概就舍不得把窗口缩小了。",
+        "三个相同数字排成一行，画面变成黑白。往右打一发，接下来看勇者动手。连庄时从三个能力里挑一个，能一直用到这场头目战结束。",
+        "打完再看看技能树。想看一剑解决对手，就走剑士路线。更喜欢满屏弹幕，下一步就往弹幕流上点。"
+      ],
+      "content_length": 429
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-23T11:03:31+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 5,
+          "inspected_count": 18,
+          "top_views": 5387,
+          "search_url": "https://www.youtube.com/results?search_query=777%20HERO%20~The%20One%20Who%20Defies%20Time~",
+          "sources": [
+            {
+              "title": "777 HERO ~The One Who Defies Time~ Gameplay Walkthrough FULL GAME [4K 60FPS PC] - No Commentary",
+              "url": "https://www.youtube.com/watch?v=ncUrvMfttpk",
+              "published_on": "2026-12-19"
+            },
+            {
+              "title": "777 HERO ~The One Who Defies Time~ Việt Hoá By Thuyết",
+              "url": "https://www.youtube.com/watch?v=C6aEc39XaAs",
+              "published_on": "2026-12-23"
+            },
+            {
+              "title": "777 HERO ~The One Who Defies Time~ - Gameplay (PC)",
+              "url": "https://www.youtube.com/watch?v=d8yDWpS6q0c",
+              "published_on": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=777%20HERO%20~The%20One%20Who%20Defies%20Time~",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 10。",
+    "selection_context": {
+      "model_rank": 10,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.8,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "new_release_rise",
+    "label": "新作起量",
+    "score": 4.36,
+    "fact_summary": "777 HERO ~The One Who Defies Time~ 今日观测峰值 4,360，较过往最高峰值提升 +2%，被识别为「新作起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-11-12",
+      "current_release_date": "2026-12-17",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-23 17:50:27",
+      "current_peak": 4360,
+      "previous_peak": 4257,
+      "previous_record_peak": 4257,
+      "growth_rate": 0.0242,
+      "record_growth_rate": 0.0242,
+      "scoring_peak": 4360,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 3.92,
+      "raw_record_growth_score": 0.85,
+      "growth_score_multiplier": 0.029,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.029,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.02,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 3.95,
+      "event_adjusted_score": 3.95,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.3,
+      "review_adjusted_score": 5.13,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "very_positive",
+      "review_observation_date": "2026-12-23",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.105,
+      "base_score": 4.36,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 92.1760391198044,
+      "review_total": 409,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": true,
+      "release_age_days": 41,
+      "steam_release_age_days": 6,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 342,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-11-12",
+      "release_event_age_days": 41,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 342,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 10,
+      "trend": [
+        {
+          "date": "2026-12-18",
+          "peak": 2107
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 3102
+        },
+        {
+          "date": "2026-12-20",
+          "peak": 4095
+        },
+        {
+          "date": "2026-12-21",
+          "peak": 4257
+        },
+        {
+          "date": "2026-12-22",
+          "peak": 4153
+        },
+        {
+          "date": "2026-12-23",
+          "peak": 4360
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5457010"
+      }
+    ],
+    "game": {
+      "slug": "777-hero-the-one-who-defies-time",
+      "appid": "5457010",
+      "name": "777 HERO ~The One Who Defies Time~",
+      "name_cn": null,
+      "description": "发射弹珠，转轮飞转，三个相同数字连成一线的瞬间，时间静止，主角冲向BOSS。只留下帕青哥心跳感的放置像素RPG。不花真钱，没有抽卡。",
+      "release_date": "2026-12-17",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "单人",
+        "Steam 成就",
+        "视角舒适度",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": "Very Positive",
+      "review_ratio": 92.1760391198044,
+      "review_total": 409,
+      "developer": "Deadcat123",
+      "publisher": "DOPAMINE GAMES",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457010/561bb29d8d1b2c1e7c40375499b4a0e30eaf7530/header_schinese.jpg?t=1798016835",
+      "steam_url": "https://store.steampowered.com/app/5457010",
+      "product_family_identity": "appid:5457010",
+      "product_family_appid": "5457010",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-18",
+          "peak": 2107
+        },
+        {
+          "date": "2026-12-19",
+          "peak": 3102
+        },
+        {
+          "date": "2026-12-20",
+          "peak": 4095
+        },
+        {
+          "date": "2026-12-21",
+          "peak": 4257
+        },
+        {
+          "date": "2026-12-22",
+          "peak": 4153
+        },
+        {
+          "date": "2026-12-23",
+          "peak": 4360
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《777勇者 ～逆时之人～》是款能挂在桌面角落的像素 RPG。勇者拔剑打头目，你负责在弹珠机中大奖后，朝右边补打一发。",
+      "reference_frame": "玩《挂币英雄》，隔一会儿切回来，就能把攒下来的同类物品拿去合成。《777勇者》也能放着自己打，可你听见提示音切回来，正好赶上最想亲眼看的那几秒。",
+      "for_players": "要是你开宝箱就爱看最后一刻翻盘，这里连箱子都得踢三脚。头两脚没动静，第三脚还有机会变色。",
+      "not_for_players": "如果你指望练准落点就能稳定中奖，恐怕会失望。每次抽选互相独立，连着落空也攒不出一次必中。",
+      "star_reason": "12 月 23 日同时在线峰值达到 4,360 人，比昨天多了 207 人，刷新此前纪录。当天记录的 409 条评价里约 92% 是好评，游戏连续第二天摘星。",
+      "core_loop": [
+        "开着自动发射，留意转轮旁边闪光的颜色。从绿到紫再到红，你大概就舍不得把窗口缩小了。",
+        "三个相同数字排成一行，画面变成黑白。往右打一发，接下来看勇者动手。连庄时从三个能力里挑一个，能一直用到这场头目战结束。",
+        "打完再看看技能树。想看一剑解决对手，就走剑士路线。更喜欢满屏弹幕，下一步就往弹幕流上点。"
+      ],
+      "content_length": 429
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-23T11:03:31+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 5,
+          "inspected_count": 18,
+          "top_views": 5387,
+          "search_url": "https://www.youtube.com/results?search_query=777%20HERO%20~The%20One%20Who%20Defies%20Time~",
+          "sources": [
+            {
+              "title": "777 HERO ~The One Who Defies Time~ Gameplay Walkthrough FULL GAME [4K 60FPS PC] - No Commentary",
+              "url": "https://www.youtube.com/watch?v=ncUrvMfttpk",
+              "published_on": "2026-12-19"
+            },
+            {
+              "title": "777 HERO ~The One Who Defies Time~ Việt Hoá By Thuyết",
+              "url": "https://www.youtube.com/watch?v=C6aEc39XaAs",
+              "published_on": "2026-12-23"
+            },
+            {
+              "title": "777 HERO ~The One Who Defies Time~ - Gameplay (PC)",
+              "url": "https://www.youtube.com/watch?v=d8yDWpS6q0c",
+              "published_on": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=777%20HERO%20~The%20One%20Who%20Defies%20Time~",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 10。",
+    "selection_context": {
+      "model_rank": 10,
+      "leader": {
+        "name": "Phantom Blade Zero",
+        "appid": "4115450",
+        "score": 30.8,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4115450/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
