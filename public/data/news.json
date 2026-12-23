@@ -1,7 +1,45 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T15:57:43.226380+00:00",
+  "generated_at": "2026-12-23T11:11:43.304529+00:00",
   "events": [
+    {
+      "id": 279,
+      "title": "Intel Arc B580 驱动成熟实测：平均提升约 30%，《控制：Resonant》光追帧率提升约 136%",
+      "summary": "ComputerBase 对比 Intel Arc B580 三版驱动，在 19 款游戏中实测：关闭光追时平均帧率约提升 16%，开启光追时约提升 29%，《控制：Resonant》光追场景约提升 136%。测试同时指出，NVIDIA 与 AMD 同期的旧驱动对比提升仅约 1～2%，Intel 的进步也反映其发售初期驱动未充分释放性能。",
+      "topics": [
+        "Intel",
+        "Arc B580",
+        "控制：Resonant",
+        "ARC Raiders",
+        "ComputerBase"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-23T11:11:36.107481+00:00",
+      "updated_at": "2026-12-23T11:11:36.107481+00:00",
+      "content_updated_at": "2026-12-23T11:11:36.107481+00:00",
+      "reported_at": "2026-12-23T10:38:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://automaton-media.com/articles/newsjp/20261223-486719/",
+          "title": "インテルのグラボ「Arc B580」、ドライバー成熟で初期よりも「平均30％」fps向上との検証。NVIDIAやAMDを横目に、“第3の選択肢”がひっそり強化か",
+          "published_at": "2026-12-23T10:38:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 293,
+          "text": "ComputerBase 对比 Intel Arc B580 的 6257、8425、9175 三版驱动，在 19 款游戏中实测：关闭光追时平均帧率由 68.3fps 升至 79.1fps（约 16%），开启光追时由 45.2fps 升至 58.5fps（约 29%）；《控制：Resonant》光追场景提升约 136%，《ARC Raiders》约 45%。该文将其称为驱动成熟带来的性能提升。",
+          "evidence_kind": "syndication",
+          "source_url": "https://automaton-media.com/articles/newsjp/20261223-486719/",
+          "action": "create_event",
+          "recorded_at": "2026-12-23T11:11:36.108100+00:00",
+          "source_published_at": "2026-12-23T10:38:00+00:00"
+        }
+      ]
+    },
     {
       "id": 278,
       "title": "《The Witcher 4》总监称已有方案处理《The Witcher 3》多结局",
