@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T19:05:30",
+  "generated_at": "2026-12-23T22:50:27",
   "games": [
     {
       "game": {
@@ -54,9 +54,11 @@
         "product_family_appid": "3585490",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "standard-procedures"
+      ],
+      "article_title": "Standard Procedures-赎金也能砍一刀",
+      "article_published_at": "2026-12-23",
       "star_dates": [
         "2026-12-21",
         "2026-12-19"
@@ -64,7 +66,7 @@
       "member_appids": [
         "3585490"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-21"
     },
     {
