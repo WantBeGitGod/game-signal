@@ -1,0 +1,39 @@
+{
+  "slug": "task-bar-dragons",
+  "appid": "5099520",
+  "name": "TASK BAR & DRAGONS",
+  "name_cn": null,
+  "description": "宠物在电脑桌面上横冲直撞！不影响电脑操作的桌面常驻型放置类防线防御游戏！所有战斗均自动进行。通过蛋的掉落、合成与严选，打造最强大的宠物军团吧！",
+  "release_date": "2026-12-22",
+  "genres": [
+    "休闲",
+    "角色扮演",
+    "免费",
+    "抢先体验"
+  ],
+  "tags": [
+    "单人",
+    "应用内购买",
+    "可以仅用鼠标",
+    "#category_playable_at_your_own_pace",
+    "无需应对快速反应事件",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": "Mixed",
+  "review_ratio": 43.333333333333336,
+  "review_total": 150,
+  "developer": "GungHo Online Entertainment, Inc.",
+  "publisher": "GungHo Online Entertainment, Inc.",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099520/db258c092a91a0c353ad7cec9e6cb8298a2ae17d/header.jpg?t=1798083073",
+  "steam_url": "https://store.steampowered.com/app/5099520",
+  "product_family_identity": "appid:5099520",
+  "product_family_appid": "5099520",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-24",
+      "peak": 9891
+    }
+  ]
+}
