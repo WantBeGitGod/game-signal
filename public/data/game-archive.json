@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T19:05:41",
+  "generated_at": "2026-12-24T21:09:41",
   "games": [
     {
       "game": {
@@ -22,16 +22,18 @@
         "product_family_appid": "5099520",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "task-bar-dragons"
+      ],
+      "article_title": "TASK BAR & DRAGONS-带薪孵蛋",
+      "article_published_at": "2026-12-24",
       "star_dates": [
         "2026-12-24"
       ],
       "member_appids": [
         "5099520"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-24"
     },
     {
