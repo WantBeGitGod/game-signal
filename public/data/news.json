@@ -1,7 +1,80 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T11:11:43.304529+00:00",
+  "generated_at": "2026-12-24T11:11:57.760308+00:00",
   "events": [
+    {
+      "id": 281,
+      "title": "卡普空社长重申AI仅作效率化辅助，创造性工作由人承担",
+      "summary": "据共同通信对卡普空社长辻本春弘的采访，公司不打算以AI取代角色设计、操作手感等创造性工作，AI仅用于错误检查等定型业务的效率化辅助，且不将AI生成素材用于商品。Game*Spark 在报道中指出，这一立场与公司6月公布的说明一致。",
+      "topics": [
+        "カプコン",
+        "辻本春弘"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-24T11:11:37.894503+00:00",
+      "updated_at": "2026-12-24T11:11:37.894503+00:00",
+      "content_updated_at": "2026-12-24T11:11:37.894503+00:00",
+      "reported_at": "2026-12-24T10:45:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/24/176496.html",
+          "title": "カプコン社長「クリエーティブな部分はしっかり人間がやるべきだ」―AIは業務効率化に活用、6月に示した方針を改めて強調",
+          "published_at": "2026-12-24T10:45:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 295,
+          "text": "Game*Spark 2026年12月24日报道，据共同通信当日刊出的采访，卡普空社长辻本春弘重申游戏开发中的创造性工作应由人类承担，不打算以AI取代角色设计、操作手感等需要创作者创造力的环节；AI仍用于错误检查等效率化辅助，公司也未将生成素材用于商品。Game*Spark 报道中提及公司此前在6月曾作出过类似说明。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176496.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-24T11:11:37.895208+00:00",
+          "source_published_at": "2026-12-24T10:45:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "title": "美国 FTC 与宾夕法尼亚州、犹他州起诉 Roblox 及 CEO，指儿童安全说明误导",
+      "summary": "美国 FTC 与宾夕法尼亚州、犹他州起诉 Roblox 及 CEO David Baszucki，指其儿童安全措施不足、向家长说明聊天安全功能时存在误导，并提出永久禁令、民事制裁金及消费者退款等14项请求。Roblox 反驳称诉状存在法律缺陷，并批评 FTC 单独针对该公司属“选择性的执行”。",
+      "topics": [
+        "Roblox",
+        "David Baszucki",
+        "FTC",
+        "宾夕法尼亚州",
+        "犹他州"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-24T11:11:29.214313+00:00",
+      "updated_at": "2026-12-24T11:11:29.214313+00:00",
+      "content_updated_at": "2026-12-24T11:11:29.214313+00:00",
+      "reported_at": "2026-12-24T11:00:03+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "http://www.gamespark.jp/article/2026/12/24/176497.html",
+          "title": "米FTCと2州が『Roblox』とCEOを提訴、子どもの安全対策の説明巡り―会社側は「選択的な執行」と反論",
+          "published_at": "2026-12-24T11:00:03+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 294,
+          "text": "美国联邦贸易委员会（FTC）与宾夕法尼亚州、犹他州共同起诉 Roblox 及其 CEO David Baszucki，指控其儿童安全防护不足、对家长关于聊天安全功能的说明存在误导，并提出14项请求，包括永久禁令、民事制裁金和消费者退款；Roblox 反驳称 FTC 的主张存在法律缺陷，属于“选择性的执行”。",
+          "evidence_kind": "syndication",
+          "source_url": "http://www.gamespark.jp/article/2026/12/24/176497.html",
+          "action": "create_event",
+          "recorded_at": "2026-12-24T11:11:29.215001+00:00",
+          "source_published_at": "2026-12-24T11:00:03+00:00"
+        }
+      ]
+    },
     {
       "id": 279,
       "title": "Intel Arc B580 驱动成熟实测：平均提升约 30%，《控制：Resonant》光追帧率提升约 136%",
