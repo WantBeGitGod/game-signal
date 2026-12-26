@@ -1,0 +1,449 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-26",
+  "title": "12.26 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "established_release_rise",
+    "label": "老游起量",
+    "score": 41.83,
+    "fact_summary": "Dub Night Live 今日观测峰值 26,829，较过往最高峰值提升 +151%，被识别为「老游起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-10-13",
+      "current_release_date": "2026-10-13",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-26 18:01:36",
+      "current_peak": 26829,
+      "previous_peak": 10702,
+      "previous_record_peak": 10702,
+      "growth_rate": 1.5069,
+      "record_growth_rate": 1.5069,
+      "scoring_peak": 26829,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 20.5,
+      "raw_record_growth_score": 35.0,
+      "growth_score_multiplier": 0.3515,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1833,
+      "growth_scale_crossing_component": 0.1683,
+      "record_growth_score": 12.3,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 32.81,
+      "event_adjusted_score": 32.81,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.5,
+      "review_adjusted_score": 49.21,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "overwhelmingly_positive",
+      "review_observation_date": "2026-12-26",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.275,
+      "base_score": 41.83,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 95.5123911587408,
+      "review_total": 1493,
+      "days_seen": 2,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 74,
+      "steam_release_age_days": 74,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 1384,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-10-13",
+      "release_event_age_days": 74,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 1384,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 10702
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 26829
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5099290"
+      }
+    ],
+    "game": {
+      "slug": "dub-night-live",
+      "appid": "5099290",
+      "name": "Dub Night Live",
+      "name_cn": null,
+      "description": "拿起麦克风，为全网视频重新配音。Dub Night Live 会将短片原声静音，并把各个角色分配给你和最多8位好友。所有人同时进行录音，期间彼此听不见对方的声音，随后全员一起观看最终剪辑的成片。你还可以使用内置编辑器制作属于自己的短片素材。",
+      "release_date": "2026-10-13",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "自定义音量控制",
+        "可以仅用鼠标",
+        "无需应对快速反应事件",
+        "随时保存",
+        "字幕选项",
+        "Steam 云",
+        "包含关卡编辑器",
+        "家庭共享"
+      ],
+      "review_score": "Overwhelmingly Positive",
+      "review_ratio": 95.5123911587408,
+      "review_total": 1493,
+      "developer": "Dubster Games",
+      "publisher": "Dubster Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
+      "steam_url": "https://store.steampowered.com/app/5099290",
+      "product_family_identity": "appid:5099290",
+      "product_family_appid": "5099290",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 10702
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 26829
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Dub Night Live》是一款大家互相听不见的配音派对游戏。画面里，一个人掏出戒指，另一个人捂住了嘴。你对着麦克风深情地问：“你愿意嫁给我吗？”回放时，朋友接了一句：“这玩意儿我找了三天了！”",
+      "reference_frame": "玩《你画我猜》，你画得越认真，朋友猜得越离谱，大家笑得越开心。这里也能碰上这种误会，只是没人知道标准答案。你俩看着同一个动作，各自编了一场戏，最后还得在同一段视频里把话接上。",
+      "for_players": "如果你平时刷短视频就爱替路人加戏，拉上几个脑回路完全不同的朋友，连一句普通的问候都可能成了笑点。",
+      "not_for_players": "如果你最享受的是听搭档说完，立刻顺着他的话往下编，录音时这段沉默可能让你有点难受。",
+      "star_reason": "12 月 26 日，观测到的同时在线峰值从昨天的 10,702 人涨到 26,829 人，增幅约 151%。1,493 条评价中约 96% 为好评，《Dub Night Live》连续第二天摘星。",
+      "core_loop": [
+        "挑段短片，游戏消掉原声，给大家分好角色。先认准自己那张脸，看看他在跟谁说话。",
+        "大家同时录音。听不见对方的台词，就盯着画面找机会，趁他一愣神，赶紧把包袱抖出来。",
+        "一起看成片，听听朋友怎么接的。换你来出题，还可以用编辑器把喜欢的视频做成配音素材。"
+      ],
+      "content_length": 478
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-26T11:03:21+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Dub%20Night%20Live",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Dub%20Night%20Live",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "established_release_rise",
+    "label": "老游起量",
+    "score": 41.83,
+    "fact_summary": "Dub Night Live 今日观测峰值 26,829，较过往最高峰值提升 +151%，被识别为「老游起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.0,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-10-13",
+      "current_release_date": "2026-10-13",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-26 18:01:36",
+      "current_peak": 26829,
+      "previous_peak": 10702,
+      "previous_record_peak": 10702,
+      "growth_rate": 1.5069,
+      "record_growth_rate": 1.5069,
+      "scoring_peak": 26829,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 20.5,
+      "raw_record_growth_score": 35.0,
+      "growth_score_multiplier": 0.3515,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.1833,
+      "growth_scale_crossing_component": 0.1683,
+      "record_growth_score": 12.3,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 32.81,
+      "event_adjusted_score": 32.81,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.5,
+      "review_adjusted_score": 49.21,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "overwhelmingly_positive",
+      "review_observation_date": "2026-12-26",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.275,
+      "base_score": 41.83,
+      "score_multiplier": 0.85,
+      "score_multiplier_reasons": [
+        "repeat_score_window_star_1x"
+      ],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 1,
+      "repeat_window_star_count": 1,
+      "app_repeat_window_star_count": 1,
+      "app_prior_total_star_count": 1,
+      "family_repeat_window_star_count": 1,
+      "family_prior_total_star_count": 1,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 1,
+      "total_star_count": 2,
+      "star_appearance_count": 2,
+      "cumulative_star_count": 1,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 95.5123911587408,
+      "review_total": 1493,
+      "days_seen": 2,
+      "comeback_gap_days": 0,
+      "is_new_release": false,
+      "release_age_days": 74,
+      "steam_release_age_days": 74,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 1384,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-10-13",
+      "release_event_age_days": 74,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 1384,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 1,
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 10702
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 26829
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 2,
+      "prior_count": 1,
+      "repeat_window_prior_count": 1
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5099290"
+      }
+    ],
+    "game": {
+      "slug": "dub-night-live",
+      "appid": "5099290",
+      "name": "Dub Night Live",
+      "name_cn": null,
+      "description": "拿起麦克风，为全网视频重新配音。Dub Night Live 会将短片原声静音，并把各个角色分配给你和最多8位好友。所有人同时进行录音，期间彼此听不见对方的声音，随后全员一起观看最终剪辑的成片。你还可以使用内置编辑器制作属于自己的短片素材。",
+      "release_date": "2026-10-13",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "Steam 创意工坊",
+        "自定义音量控制",
+        "可以仅用鼠标",
+        "无需应对快速反应事件",
+        "随时保存",
+        "字幕选项",
+        "Steam 云",
+        "包含关卡编辑器",
+        "家庭共享"
+      ],
+      "review_score": "Overwhelmingly Positive",
+      "review_ratio": 95.5123911587408,
+      "review_total": 1493,
+      "developer": "Dubster Games",
+      "publisher": "Dubster Games",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
+      "steam_url": "https://store.steampowered.com/app/5099290",
+      "product_family_identity": "appid:5099290",
+      "product_family_appid": "5099290",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 10702
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 26829
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Dub Night Live》是一款大家互相听不见的配音派对游戏。画面里，一个人掏出戒指，另一个人捂住了嘴。你对着麦克风深情地问：“你愿意嫁给我吗？”回放时，朋友接了一句：“这玩意儿我找了三天了！”",
+      "reference_frame": "玩《你画我猜》，你画得越认真，朋友猜得越离谱，大家笑得越开心。这里也能碰上这种误会，只是没人知道标准答案。你俩看着同一个动作，各自编了一场戏，最后还得在同一段视频里把话接上。",
+      "for_players": "如果你平时刷短视频就爱替路人加戏，拉上几个脑回路完全不同的朋友，连一句普通的问候都可能成了笑点。",
+      "not_for_players": "如果你最享受的是听搭档说完，立刻顺着他的话往下编，录音时这段沉默可能让你有点难受。",
+      "star_reason": "12 月 26 日，观测到的同时在线峰值从昨天的 10,702 人涨到 26,829 人，增幅约 151%。1,493 条评价中约 96% 为好评，《Dub Night Live》连续第二天摘星。",
+      "core_loop": [
+        "挑段短片，游戏消掉原声，给大家分好角色。先认准自己那张脸，看看他在跟谁说话。",
+        "大家同时录音。听不见对方的台词，就盯着画面找机会，趁他一愣神，赶紧把包袱抖出来。",
+        "一起看成片，听听朋友怎么接的。换你来出题，还可以用编辑器把喜欢的视频做成配音素材。"
+      ],
+      "content_length": 478
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-26T11:03:21+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 20,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Dub%20Night%20Live",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Dub%20Night%20Live",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}
