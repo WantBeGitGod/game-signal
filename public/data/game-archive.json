@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T19:06:02",
+  "generated_at": "2026-12-28T21:09:27",
   "games": [
     {
       "game": {
@@ -86,9 +86,11 @@
         "product_family_appid": "5099290",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "dub-night-live"
+      ],
+      "article_title": "Dub Night Live-全剧组只有进度条对过戏",
+      "article_published_at": "2026-12-28",
       "star_dates": [
         "2026-12-26",
         "2026-12-25"
@@ -96,7 +98,7 @@
       "member_appids": [
         "5099290"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-26"
     },
     {
