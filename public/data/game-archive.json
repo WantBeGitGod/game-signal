@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T18:34:06",
+  "generated_at": "2026-12-29T20:35:31",
   "games": [
     {
       "game": {
@@ -353,9 +353,11 @@
         "product_family_appid": "5275590",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "dirt-town"
+      ],
+      "article_title": "Dirt Town-第二趟车是来验收的",
+      "article_published_at": "2026-12-28",
       "star_dates": [
         "2026-12-11",
         "2026-12-08"
@@ -363,7 +365,7 @@
       "member_appids": [
         "5275590"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-11"
     },
     {
