@@ -1,7 +1,41 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T21:09:27",
+  "generated_at": "2026-12-29T18:34:06",
   "games": [
+    {
+      "game": {
+        "slug": "citystate-metropolis",
+        "appid": "2828020",
+        "name": "Citystate Metropolis",
+        "name_cn": null,
+        "description": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
+        "genres": [
+          "休闲",
+          "独立",
+          "模拟",
+          "策略",
+          "免费",
+          "抢先体验"
+        ],
+        "developer": "Andy Sztark",
+        "publisher": "Andy Sztark",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796990855",
+        "product_family_identity": "appid:2828020",
+        "product_family_appid": "2828020",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-29"
+      ],
+      "member_appids": [
+        "2828020"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-29"
+    },
     {
       "game": {
         "slug": "starlit-archive-idle-collector",

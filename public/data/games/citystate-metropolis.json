@@ -1,0 +1,115 @@
+{
+  "slug": "citystate-metropolis",
+  "appid": "2828020",
+  "name": "Citystate Metropolis",
+  "name_cn": null,
+  "description": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
+  "release_date": "2026-12-10",
+  "genres": [
+    "休闲",
+    "独立",
+    "模拟",
+    "策略",
+    "免费",
+    "抢先体验"
+  ],
+  "tags": [
+    "单人",
+    "Steam 成就",
+    "Steam 创意工坊",
+    "视角舒适度",
+    "自定义音量控制",
+    "可以仅用鼠标",
+    "#category_playable_at_your_own_pace",
+    "无需应对快速反应事件",
+    "随时保存",
+    "立体声",
+    "Steam 云",
+    "包含关卡编辑器",
+    "家庭共享"
+  ],
+  "review_score": "Very Positive",
+  "review_ratio": 88.23529411764706,
+  "review_total": 1666,
+  "developer": "Andy Sztark",
+  "publisher": "Andy Sztark",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796990855",
+  "steam_url": "https://store.steampowered.com/app/2828020",
+  "product_family_identity": "appid:2828020",
+  "product_family_appid": "2828020",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-12",
+      "peak": 1325
+    },
+    {
+      "date": "2026-12-13",
+      "peak": 1978
+    },
+    {
+      "date": "2026-12-14",
+      "peak": 2335
+    },
+    {
+      "date": "2026-12-15",
+      "peak": 1746
+    },
+    {
+      "date": "2026-12-16",
+      "peak": 1275
+    },
+    {
+      "date": "2026-12-17",
+      "peak": 1345
+    },
+    {
+      "date": "2026-12-18",
+      "peak": 1259
+    },
+    {
+      "date": "2026-12-19",
+      "peak": 1081
+    },
+    {
+      "date": "2026-12-20",
+      "peak": 1249
+    },
+    {
+      "date": "2026-12-21",
+      "peak": 1114
+    },
+    {
+      "date": "2026-12-22",
+      "peak": 942
+    },
+    {
+      "date": "2026-12-23",
+      "peak": 997
+    },
+    {
+      "date": "2026-12-24",
+      "peak": 920
+    },
+    {
+      "date": "2026-12-25",
+      "peak": 1051
+    },
+    {
+      "date": "2026-12-26",
+      "peak": 1225
+    },
+    {
+      "date": "2026-12-27",
+      "peak": 1275
+    },
+    {
+      "date": "2026-12-28",
+      "peak": 1274
+    },
+    {
+      "date": "2026-12-29",
+      "peak": 1224
+    }
+  ]
+}
