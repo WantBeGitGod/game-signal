@@ -1,7 +1,79 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T11:11:57.760308+00:00",
+  "generated_at": "2026-12-29T10:13:19.838667+00:00",
   "events": [
+    {
+      "id": 284,
+      "title": "Saber Interactive 表示曾内部讨论接手《Mass Effect》系列",
+      "summary": "据 Game File 采访，Saber Interactive CEO Matt Karch 称公司在 EA 于 2026 年 10 月取消新的《Mass Effect》项目后，内部讨论过接手该系列。他表示有兴趣因品牌的文化意义继续相关工作，并称若实施此类项目会希望引入熟悉该系列的资深人士；他未透露 EA 是否参与。报道同时指出，EA 通常保留授权而不出售。",
+      "topics": [
+        "Saber Interactive",
+        "Electronic Arts",
+        "Mass Effect",
+        "Matt Karch"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-29T10:13:07.574697+00:00",
+      "updated_at": "2026-12-29T10:13:07.574697+00:00",
+      "content_updated_at": "2026-12-29T10:13:07.574697+00:00",
+      "reported_at": "2026-12-29T09:23:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.gameswelt.de/mass-effect-universe/news/nach-star-wars-kotor-sorgt-saber-fuer-weiteres-comeback-335886",
+          "title": "Mass Effect - Nach Star Wars KotOR: Sorgt Saber für weiteres Comeback?",
+          "published_at": "2026-12-29T09:23:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 298,
+          "text": "Saber Interactive CEO Matt Karch 在接受 Game File 采访时表示，公司在 EA 于 2026 年 10 月取消新《Mass Effect》项目后，内部讨论过接手《Mass Effect》系列，因该系列具有“巨大的文化重要性”而有意继续相关工作，并表示若开展此类项目会希望引入熟悉该品牌的资深人士；他未透露 EA 是否参与相关讨论。报道称 EA 常保留授权而不出售，故 Saber 接手仍属可能性一说。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.gameswelt.de/mass-effect-universe/news/nach-star-wars-kotor-sorgt-saber-fuer-weiteres-comeback-335886",
+          "action": "create_event",
+          "recorded_at": "2026-12-29T10:13:07.575406+00:00",
+          "source_published_at": "2026-12-29T09:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "title": "《原子之心：The CUBE》公布首支实机演示",
+      "summary": "《原子之心：The CUBE》公布首支实机演示。据视频描述，这是一款以PvE体验优先的RPG射击游戏，包含不断旋转的世界、多人协作探索，以及远征之外的社交生活，展示了《原子之心》宇宙的全新玩法方向。",
+      "topics": [
+        "Mundfish",
+        "《原子之心：The CUBE》"
+      ],
+      "kind": "announcement",
+      "created_at": "2026-12-29T10:13:01.826391+00:00",
+      "updated_at": "2026-12-29T10:13:01.826391+00:00",
+      "content_updated_at": "2026-12-29T10:13:01.826391+00:00",
+      "reported_at": "2026-12-29T10:00:00+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1pT2KzREKa/",
+          "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
+          "published_at": "2026-12-29T10:00:00+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 297,
+          "text": "《原子之心：The CUBE》公布首支实机演示，是一款以PvE体验优先的RPG射击游戏，包含不断旋转的世界、多人协作探索，以及远征之外的社交生活。",
+          "evidence_kind": "syndication",
+          "source_url": "https://www.bilibili.com/video/BV1pT2KzREKa/",
+          "action": "create_event",
+          "recorded_at": "2026-12-29T10:13:01.827093+00:00",
+          "source_published_at": "2026-12-29T10:00:00+00:00"
+        }
+      ]
+    },
     {
       "id": 281,
       "title": "卡普空社长重申AI仅作效率化辅助，创造性工作由人承担",
