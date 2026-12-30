@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-30",
+  "title": "12.30 今日之星",
+  "summary": "今日从 Steam 趋势中选出 1 个最值得继续追问的游戏。",
+  "status": "published",
+  "hero_image": null,
+  "hero_state": "data-cover",
+  "star_signal": {
+    "rank": 1,
+    "type": "new_release_rise",
+    "label": "新作起量",
+    "score": 2.01,
+    "fact_summary": "Ballpark Champions — Japanese Baseball Club Manager 今日观测峰值 1,362，较过往最高峰值提升 +17%，被识别为「新作起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.25,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-23",
+      "current_release_date": "2026-12-23",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-30 17:50:24",
+      "current_peak": 1362,
+      "previous_peak": 1164,
+      "previous_record_peak": 1164,
+      "growth_rate": 0.1701,
+      "record_growth_rate": 0.1701,
+      "scoring_peak": 1362,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 1.23,
+      "raw_record_growth_score": 5.95,
+      "growth_score_multiplier": 0.0022,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0022,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.01,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 1.24,
+      "event_adjusted_score": 1.24,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.3,
+      "review_adjusted_score": 2.01,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "very_positive",
+      "review_observation_date": "2026-12-30",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.625,
+      "base_score": 2.01,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 88.88888888888889,
+      "review_total": 54,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": true,
+      "release_age_days": 7,
+      "steam_release_age_days": 7,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 7,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "模拟",
+        "体育",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-12-23",
+      "release_event_age_days": 7,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 7,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 12,
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 258
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 527
+        },
+        {
+          "date": "2026-12-27",
+          "peak": 934
+        },
+        {
+          "date": "2026-12-28",
+          "peak": 1087
+        },
+        {
+          "date": "2026-12-29",
+          "peak": 1164
+        },
+        {
+          "date": "2026-12-30",
+          "peak": 1362
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5274480"
+      }
+    ],
+    "game": {
+      "slug": "ballpark-champions-japanese-baseball-club-manager",
+      "appid": "5274480",
+      "name": "Ballpark Champions — Japanese Baseball Club Manager",
+      "name_cn": null,
+      "description": "从弱小球队到开创时代的豪门。通过选秀、球员培养、自由球员签约、交易和球场经营，在这款深度球队经营模拟游戏中，书写属于你的职业棒球历史。挑战投打双修，见证无名球员的觉醒与意想不到的转会——每一年，都有新的故事上演。",
+      "release_date": "2026-12-23",
+      "genres": [
+        "独立",
+        "模拟",
+        "体育",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": "Very Positive",
+      "review_ratio": 88.88888888888889,
+      "review_total": 54,
+      "developer": "Optiory Studio",
+      "publisher": "Optiory Studio",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274480/fbcc34d5b54ea065d9028be9e53911005ae5fd02/header.jpg?t=1798038022",
+      "steam_url": "https://store.steampowered.com/app/5274480",
+      "product_family_identity": "appid:5274480",
+      "product_family_appid": "5274480",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 258
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 527
+        },
+        {
+          "date": "2026-12-27",
+          "peak": 934
+        },
+        {
+          "date": "2026-12-28",
+          "peak": 1087
+        },
+        {
+          "date": "2026-12-29",
+          "peak": 1164
+        },
+        {
+          "date": "2026-12-30",
+          "peak": 1362
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Ballpark Champions》让你接手一支日本职业棒球弱队。队里缺个能赢球的投手，你愿意等新人练出来，还是拿手里的好打者去换？",
+      "reference_frame": "玩过《EA SPORTS FC 27》的经理生涯，你大概也纠结过，转会期要不要买个主力，把自己带出来的小将挤到替补席上。换到这里，选秀时看中的新人可能既能投又能打。你可以试着让他两边都练。万一他真能投打双修，明年要补的位置就变了。",
+      "for_players": "如果你能记住几年前选来的无名小卒，还会追着看他转会后打得怎么样，这种一季接一季的建队过程很容易让你惦记。",
+      "not_for_players": "如果你看棒球最想亲自猜下一球的球路，掐准时机挥棒，花大把时间翻名单、谈交易可能会让你嫌慢。",
+      "star_reason": "12 月 30 日的在线峰值达到 1,362 人，比昨天刚创下的纪录又多了 198 人，涨幅约 17%。当天记录的 54 条评价中约 89% 为好评。连续刷新峰值和玩家好评让这款新作首次摘星。",
+      "core_loop": [
+        "翻看球队阵容，找出最薄弱的位置，选秀时挑个有潜力的新人。",
+        "跟着赛季看他的投球和打击表现，再决定接下来重点练哪一项。",
+        "到了休赛期，看看还有哪些缺口，找自由球员签约，或跟别队谈交易。"
+      ],
+      "content_length": 447
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-30T11:03:19+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 18,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Ballpark%20Champions%20%E2%80%94%20Japanese%20Baseball%20Club%20Manager",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Ballpark%20Champions%20%E2%80%94%20Japanese%20Baseball%20Club%20Manager",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 12。",
+    "selection_context": {
+      "model_rank": 12,
+      "leader": {
+        "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+        "appid": "4348910",
+        "score": 28.89,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4348910/"
+      }
+    }
+  },
+  "main_signal": {
+    "rank": 1,
+    "type": "new_release_rise",
+    "label": "新作起量",
+    "score": 2.01,
+    "fact_summary": "Ballpark Champions — Japanese Baseball Club Manager 今日观测峰值 1,362，较过往最高峰值提升 +17%，被识别为「新作起量」。",
+    "metrics": {
+      "major_expansion": null,
+      "ccu_scope": null,
+      "new_game_score_multiplier": 1.25,
+      "watched_games_scoring": true,
+      "first_playable_date": "2026-12-23",
+      "current_release_date": "2026-12-23",
+      "release_cycle_start": null,
+      "release_observation_start": null,
+      "ea_formal_gap_days": null,
+      "inherits_ea_history": null,
+      "returning_historical_record": null,
+      "observation_cutoff_at": "2026-12-30 17:50:24",
+      "current_peak": 1362,
+      "previous_peak": 1164,
+      "previous_record_peak": 1164,
+      "growth_rate": 0.1701,
+      "record_growth_rate": 0.1701,
+      "scoring_peak": 1362,
+      "player_discount": 1.0,
+      "discount_reasons": [],
+      "peak_score": 1.23,
+      "raw_record_growth_score": 5.95,
+      "growth_score_multiplier": 0.0022,
+      "growth_score_curve": "previous_scale_quadratic_with_threshold_crossing",
+      "growth_scale_base_component": 0.0022,
+      "growth_scale_crossing_component": 0.0,
+      "record_growth_score": 0.01,
+      "days_seen_score": 0.0,
+      "signal_type_score": 0.0,
+      "score_before_multiplier": 1.24,
+      "event_adjusted_score": 1.24,
+      "event_multiplier": 1.0,
+      "review_ratio_multiplier": 1.3,
+      "review_adjusted_score": 2.01,
+      "review_penalty_reason": null,
+      "review_ratio_scoring_version": "v3",
+      "review_tier": "very_positive",
+      "review_observation_date": "2026-12-30",
+      "review_observation_age_days": 0,
+      "review_ratio_carried_forward": false,
+      "secondary_labels": [],
+      "combined_score_multiplier": 1.625,
+      "base_score": 2.01,
+      "score_multiplier": 1.0,
+      "score_multiplier_reasons": [],
+      "repeat_score_window_days": 365,
+      "repeat_score_prior_star_count": 0,
+      "repeat_window_star_count": 0,
+      "app_repeat_window_star_count": 0,
+      "app_prior_total_star_count": 0,
+      "family_repeat_window_star_count": 0,
+      "family_prior_total_star_count": 0,
+      "repeat_window_days": 90,
+      "repeat_window_max_wins": 2,
+      "repeat_window_limit_reached": false,
+      "repeat_old_star_blocked": false,
+      "prior_total_star_count": 0,
+      "total_star_count": 1,
+      "star_appearance_count": 1,
+      "cumulative_star_count": 0,
+      "unstarred_runner_up_streak_days": 0,
+      "unstarred_runner_up_bonus": 0.0,
+      "review_ratio": 88.88888888888889,
+      "review_total": 54,
+      "days_seen": 6,
+      "comeback_gap_days": 1,
+      "is_new_release": true,
+      "release_age_days": 7,
+      "steam_release_age_days": 7,
+      "release_age_basis": "confirmed_identity",
+      "release_verification_required": false,
+      "release_verification": {
+        "source": "initial_review_observation",
+        "initial_review_total": 7,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "all_platform_release_date": null,
+      "is_comeback_age": false,
+      "comeback_reason": "not_comeback_age",
+      "comeback_evidence": null,
+      "genres": [
+        "独立",
+        "模拟",
+        "体育",
+        "抢先体验"
+      ],
+      "scoring_version": "watched_games_v1",
+      "release_event_type": "true_new",
+      "release_event_date": "2026-12-23",
+      "release_event_age_days": 7,
+      "release_event_window_days": 180,
+      "release_event_multiplier": 1.0,
+      "release_event_evidence": {
+        "source": "initial_review_observation",
+        "initial_review_total": 7,
+        "verification_threshold": 5000,
+        "verification_status": "confirmed_true_new"
+      },
+      "release_event_date_basis": "confirmed_identity",
+      "pre_bonus_model_rank": 12,
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 258
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 527
+        },
+        {
+          "date": "2026-12-27",
+          "peak": 934
+        },
+        {
+          "date": "2026-12-28",
+          "peak": 1087
+        },
+        {
+          "date": "2026-12-29",
+          "peak": 1164
+        },
+        {
+          "date": "2026-12-30",
+          "peak": 1362
+        }
+      ]
+    },
+    "star_appearance": {
+      "count": 1,
+      "prior_count": 0,
+      "repeat_window_prior_count": 0
+    },
+    "sources": [
+      {
+        "title": "Steam 商店",
+        "url": "https://store.steampowered.com/app/5274480"
+      }
+    ],
+    "game": {
+      "slug": "ballpark-champions-japanese-baseball-club-manager",
+      "appid": "5274480",
+      "name": "Ballpark Champions — Japanese Baseball Club Manager",
+      "name_cn": null,
+      "description": "从弱小球队到开创时代的豪门。通过选秀、球员培养、自由球员签约、交易和球场经营，在这款深度球队经营模拟游戏中，书写属于你的职业棒球历史。挑战投打双修，见证无名球员的觉醒与意想不到的转会——每一年，都有新的故事上演。",
+      "release_date": "2026-12-23",
+      "genres": [
+        "独立",
+        "模拟",
+        "体育",
+        "抢先体验"
+      ],
+      "tags": [
+        "单人",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "review_score": "Very Positive",
+      "review_ratio": 88.88888888888889,
+      "review_total": 54,
+      "developer": "Optiory Studio",
+      "publisher": "Optiory Studio",
+      "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274480/fbcc34d5b54ea065d9028be9e53911005ae5fd02/header.jpg?t=1798038022",
+      "steam_url": "https://store.steampowered.com/app/5274480",
+      "product_family_identity": "appid:5274480",
+      "product_family_appid": "5274480",
+      "product_family_role": "full",
+      "trend": [
+        {
+          "date": "2026-12-25",
+          "peak": 258
+        },
+        {
+          "date": "2026-12-26",
+          "peak": 527
+        },
+        {
+          "date": "2026-12-27",
+          "peak": 934
+        },
+        {
+          "date": "2026-12-28",
+          "peak": 1087
+        },
+        {
+          "date": "2026-12-29",
+          "peak": 1164
+        },
+        {
+          "date": "2026-12-30",
+          "peak": 1362
+        }
+      ]
+    },
+    "quick_take": {
+      "schema_version": "1.0",
+      "positioning": "《Ballpark Champions》让你接手一支日本职业棒球弱队。队里缺个能赢球的投手，你愿意等新人练出来，还是拿手里的好打者去换？",
+      "reference_frame": "玩过《EA SPORTS FC 27》的经理生涯，你大概也纠结过，转会期要不要买个主力，把自己带出来的小将挤到替补席上。换到这里，选秀时看中的新人可能既能投又能打。你可以试着让他两边都练。万一他真能投打双修，明年要补的位置就变了。",
+      "for_players": "如果你能记住几年前选来的无名小卒，还会追着看他转会后打得怎么样，这种一季接一季的建队过程很容易让你惦记。",
+      "not_for_players": "如果你看棒球最想亲自猜下一球的球路，掐准时机挥棒，花大把时间翻名单、谈交易可能会让你嫌慢。",
+      "star_reason": "12 月 30 日的在线峰值达到 1,362 人，比昨天刚创下的纪录又多了 198 人，涨幅约 17%。当天记录的 54 条评价中约 89% 为好评。连续刷新峰值和玩家好评让这款新作首次摘星。",
+      "core_loop": [
+        "翻看球队阵容，找出最薄弱的位置，选秀时挑个有潜力的新人。",
+        "跟着赛季看他的投球和打击表现，再决定接下来重点练哪一项。",
+        "到了休赛期，看看还有哪些缺口，找自由球员签约，或跟别队谈交易。"
+      ],
+      "content_length": 447
+    },
+    "platform_attention": {
+      "sampled_at": "2026-12-30T11:03:19+00:00",
+      "window_days": 7,
+      "basis": "搜索样本",
+      "platforms": [
+        {
+          "id": "youtube",
+          "sampled_count": 0,
+          "inspected_count": 18,
+          "top_views": null,
+          "search_url": "https://www.youtube.com/results?search_query=Ballpark%20Champions%20%E2%80%94%20Japanese%20Baseball%20Club%20Manager",
+          "sources": []
+        },
+        {
+          "id": "bilibili",
+          "sampled_count": 0,
+          "inspected_count": 30,
+          "top_views": null,
+          "search_url": "https://search.bilibili.com/all?keyword=Ballpark%20Champions%20%E2%80%94%20Japanese%20Baseball%20Club%20Manager",
+          "sources": []
+        }
+      ],
+      "controversies": []
+    },
+    "selection_note": "本期为递补入选，原评分排名第 12。",
+    "selection_context": {
+      "model_rank": 12,
+      "leader": {
+        "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+        "appid": "4348910",
+        "score": 28.89,
+        "reason": "过去 90 天已摘星 2 次。",
+        "url": "https://store.steampowered.com/app/4348910/"
+      }
+    }
+  },
+  "secondary_signals": [],
+  "candidate_signals": []
+}

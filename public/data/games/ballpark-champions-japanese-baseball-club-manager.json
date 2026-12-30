@@ -1,0 +1,55 @@
+{
+  "slug": "ballpark-champions-japanese-baseball-club-manager",
+  "appid": "5274480",
+  "name": "Ballpark Champions — Japanese Baseball Club Manager",
+  "name_cn": null,
+  "description": "从弱小球队到开创时代的豪门。通过选秀、球员培养、自由球员签约、交易和球场经营，在这款深度球队经营模拟游戏中，书写属于你的职业棒球历史。挑战投打双修，见证无名球员的觉醒与意想不到的转会——每一年，都有新的故事上演。",
+  "release_date": "2026-12-23",
+  "genres": [
+    "独立",
+    "模拟",
+    "体育",
+    "抢先体验"
+  ],
+  "tags": [
+    "单人",
+    "Steam 云",
+    "家庭共享"
+  ],
+  "review_score": "Very Positive",
+  "review_ratio": 88.88888888888889,
+  "review_total": 54,
+  "developer": "Optiory Studio",
+  "publisher": "Optiory Studio",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274480/fbcc34d5b54ea065d9028be9e53911005ae5fd02/header.jpg?t=1798038022",
+  "steam_url": "https://store.steampowered.com/app/5274480",
+  "product_family_identity": "appid:5274480",
+  "product_family_appid": "5274480",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-25",
+      "peak": 258
+    },
+    {
+      "date": "2026-12-26",
+      "peak": 527
+    },
+    {
+      "date": "2026-12-27",
+      "peak": 934
+    },
+    {
+      "date": "2026-12-28",
+      "peak": 1087
+    },
+    {
+      "date": "2026-12-29",
+      "peak": 1164
+    },
+    {
+      "date": "2026-12-30",
+      "peak": 1362
+    }
+  ]
+}
