@@ -1,7 +1,44 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T10:13:19.838667+00:00",
+  "generated_at": "2026-12-30T11:12:06.424420+00:00",
   "events": [
+    {
+      "id": 285,
+      "title": "三星公布 2027 年 Odyssey 游戏显示器阵容",
+      "summary": "三星在 CES 2027 前公布 2027 年 Odyssey 游戏显示器阵容，共六款新机，包括 57 英寸 Odyssey Neo G9 和最高 720Hz 的 Odyssey OLED G9。Neo G9 支持在 7,680 x 2,160、240Hz 与 3,840 x 1,080、最高 360Hz 之间切换，并采用旨在减少运动模糊的新背光技术。产品澳大利亚售价与发售日期尚未公布。",
+      "topics": [
+        "Samsung",
+        "Odyssey Neo G9",
+        "Odyssey OLED G9",
+        "CES 2027"
+      ],
+      "kind": "business",
+      "created_at": "2026-12-30T11:12:02.618543+00:00",
+      "updated_at": "2026-12-30T11:12:02.618543+00:00",
+      "content_updated_at": "2026-12-30T11:12:02.618543+00:00",
+      "reported_at": "2026-12-30T08:54:47+00:00",
+      "prominence": "normal",
+      "recommendation": "",
+      "corrections": [],
+      "sources": [
+        {
+          "url": "https://press-start.com.au/news/tech-news/2026/12/30/samsungs-2027-odyssey-monitor-line-up-includes-bigger-oleds-with-faster-refresh-rates/",
+          "title": "Samsung’s 2027 Odyssey Monitor Line-Up Includes Bigger OLEDs With Faster Refresh Rates",
+          "published_at": "2026-12-30T08:54:47+00:00"
+        }
+      ],
+      "progress": [
+        {
+          "id": 299,
+          "text": "三星公布 2027 年 Odyssey 游戏显示器阵容，CES 2027 前共公布六款型号，其中包括新款 57 英寸 Odyssey Neo G9，以及一款最高 720Hz 的 OLED 显示器。Neo G9 可在 7,680 x 2,160、240Hz 与 3,840 x 1,080、最高 360Hz 之间切换，并加入旨在减少运动模糊同时尽量不损失亮度的新背光技术；澳大利亚售价与发售日期尚未公布。",
+          "evidence_kind": "syndication",
+          "source_url": "https://press-start.com.au/news/tech-news/2026/12/30/samsungs-2027-odyssey-monitor-line-up-includes-bigger-oleds-with-faster-refresh-rates/",
+          "action": "create_event",
+          "recorded_at": "2026-12-30T11:12:02.619111+00:00",
+          "source_published_at": "2026-12-30T08:54:47+00:00"
+        }
+      ]
+    },
     {
       "id": 284,
       "title": "Saber Interactive 表示曾内部讨论接手《Mass Effect》系列",
