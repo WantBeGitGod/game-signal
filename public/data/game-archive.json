@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T19:05:32",
+  "generated_at": "2026-12-30T21:07:39",
   "games": [
     {
       "game": {
@@ -87,16 +87,18 @@
         "product_family_appid": "4433840",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "starlit-archive-idle-collector"
+      ],
+      "article_title": "Starlit Archive: Idle Collector-同桌的你",
+      "article_published_at": "2026-12-30",
       "star_dates": [
         "2026-12-28"
       ],
       "member_appids": [
         "4433840"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-28"
     },
     {
