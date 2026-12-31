@@ -1,7 +1,39 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T21:07:39",
+  "generated_at": "2026-12-31T21:05:17",
   "games": [
+    {
+      "game": {
+        "slug": "afk-throne",
+        "appid": "5588000",
+        "name": "AFK Throne",
+        "name_cn": null,
+        "description": "常驻桌面底部的Q版暗黑风格小队放置刷宝游戏，解放双手也能享受养成和收获的乐趣！工作学习之余，使用挂机获取的丰富资源提升战斗力推进副本！幸运之神眷顾时，还可获取可交易的珍贵道具，通过游戏内交易行和 Steam 社区市场进行出售。挂机王座的世界欢迎你的加入！",
+        "genres": [
+          "休闲",
+          "独立",
+          "角色扮演",
+          "免费"
+        ],
+        "developer": "Ascending Games",
+        "publisher": "Ascending Games",
+        "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/395d57f670627aacffde9c8a14fdf17a7579a1f6/header_schinese.jpg?t=1798676053",
+        "product_family_identity": "appid:5588000",
+        "product_family_appid": "5588000",
+        "product_family_role": "full"
+      },
+      "article_slugs": [],
+      "article_title": null,
+      "article_published_at": null,
+      "star_dates": [
+        "2026-12-31"
+      ],
+      "member_appids": [
+        "5588000"
+      ],
+      "article_count": 0,
+      "latest_star_date": "2026-12-31"
+    },
     {
       "game": {
         "slug": "ballpark-champions-japanese-baseball-club-manager",

@@ -1,0 +1,39 @@
+{
+  "slug": "afk-throne",
+  "appid": "5588000",
+  "name": "AFK Throne",
+  "name_cn": null,
+  "description": "常驻桌面底部的Q版暗黑风格小队放置刷宝游戏，解放双手也能享受养成和收获的乐趣！工作学习之余，使用挂机获取的丰富资源提升战斗力推进副本！幸运之神眷顾时，还可获取可交易的珍贵道具，通过游戏内交易行和 Steam 社区市场进行出售。挂机王座的世界欢迎你的加入！",
+  "release_date": "2026-12-30",
+  "genres": [
+    "休闲",
+    "独立",
+    "角色扮演",
+    "免费"
+  ],
+  "tags": [
+    "单人",
+    "多人",
+    "合作",
+    "在线合作",
+    "Steam 成就",
+    "应用内购买",
+    "家庭共享"
+  ],
+  "review_score": "Mostly Positive",
+  "review_ratio": 72.72727272727273,
+  "review_total": 77,
+  "developer": "Ascending Games",
+  "publisher": "Ascending Games",
+  "cover_image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/395d57f670627aacffde9c8a14fdf17a7579a1f6/header_schinese.jpg?t=1798676053",
+  "steam_url": "https://store.steampowered.com/app/5588000",
+  "product_family_identity": "appid:5588000",
+  "product_family_appid": "5588000",
+  "product_family_role": "full",
+  "trend": [
+    {
+      "date": "2026-12-31",
+      "peak": 11363
+    }
+  ]
+}

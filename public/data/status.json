@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T19:05:32",
+  "generated_at": "2026-12-31T21:05:17",
   "data_state": "live",
-  "latest_collection_at": "2026-12-30 18:00:00",
-  "latest_live_collection_at": "2026-12-30 18:00:00",
-  "latest_issue_date": "2026-12-30",
-  "latest_publish_at": "2026-12-30 19:05:32",
+  "latest_collection_at": "2026-12-31 18:00:00",
+  "latest_live_collection_at": "2026-12-31 18:00:00",
+  "latest_issue_date": "2026-12-31",
+  "latest_publish_at": "2026-12-31 21:05:17",
   "latest_publish_status": "completed",
-  "continuous_live_days": 87,
+  "continuous_live_days": 88,
   "is_delayed": false,
   "collection_window": null
 }
