@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T21:05:17",
+  "generated_at": "2026-12-31T21:15:34",
   "games": [
     {
       "game": {
@@ -22,16 +22,18 @@
         "product_family_appid": "5588000",
         "product_family_role": "full"
       },
-      "article_slugs": [],
-      "article_title": null,
-      "article_published_at": null,
+      "article_slugs": [
+        "afk-throne"
+      ],
+      "article_title": "挂机王座-舍不得鉴定",
+      "article_published_at": "2026-12-31",
       "star_dates": [
         "2026-12-31"
       ],
       "member_appids": [
         "5588000"
       ],
-      "article_count": 0,
+      "article_count": 1,
       "latest_star_date": "2026-12-31"
     },
     {
